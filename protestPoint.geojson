@@ -13404,10 +13404,60 @@
         "createdAt": "2026-11-17T14:45:16.365Z",
         "updatedAt": "2026-11-17T23:03:21.106Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118654,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.36389747464912,
+          34.19020447516721
+        ]
+      },
+      "properties": {
+        "name:fa": "آتش زدن بنر خامنه‌ای",
+        "city": "نهاوند",
+        "province": "استان همدان",
+        "date": 1795811400,
+        "description": "بر اساس گزارش، شهروندی در نهاوند استان همدان، ضمن سر دادن شعار «جاوید شاه»، بنرهای حکومتی حاوی تصویر دیکتاتور سابق رژیم فاسد جمهوری اسلامی، علی خامنه‌ای را به آتش کشید.",
+        "sources": "https://x.com/IranIntl/status/2126670830805585984",
+        "name:en": "Burning of Khamenei Banner",
+        "description:en": "According to reports, a citizen in Nahavand, Hamadan Province, while chanting the slogan 'Javid Shah', set fire to government banners containing the image of the dictator of the corrupt regime of the Islamic Republic, Ali Khamenei.",
+        "city:en": "Nahavand",
+        "province:en": "Hamadan",
+        "name:ar": "إحراق لافتة خامنئي",
+        "description:ar": "بحسب تقرير، قام مواطن في نهاوند بمحافظة همدان، وسط ترديد شعار \"عاش الملك\"، بإحراق لافتات حكومية تحمل صورة الديكتاتور السابق لنظام الجمهورية الإسلامية الفاسد، علي خامنئي.",
+        "city:ar": "نهاوند",
+        "province:ar": "همدان",
+        "name:he": "שריפת כרזה של ח'אמנאי",
+        "description:he": "על פי הדיווח, אזרח בנהאוונד שבמחוז המדאן, תוך קריאת הסיסמה \"ג'אוויד שאה\" (יחי המלך), הצית כרזות שללטון המכילות את תמונתו של הדיקטטור לשעבר של משטר הרפובליקה האסלאמית המושחתת, עלי ח'אמנאי.",
+        "city:he": "נהאוונד",
+        "province:he": "המדאן",
+        "name:tr": "Hamaney'in Puanı Yakılması",
+        "description:tr": "Raporlara göre Hemedan eyaletinin Nahavend şehrinde bir vatandaş, \"Cavid Şah\" sloganları atarak yolsuz İslam Cumhuriyeti rejiminin eski diktatörü Ali Hamaney'in resmini içeren hükümet afişlerini ateşe verdi.",
+        "city:tr": "Nahavend",
+        "province:tr": "Hemedan",
+        "name:ckb": "ئاگرتێدانی پۆستەری خامنەیی",
+        "description:ckb": "بەپێی ڕاپۆرت، هاووڵاتییەک لە نەهاوەند لە پارێزگای همدان، لەگەڵ وتنی دروشمی «جاوید شاه»، پۆستەری حوکوومی کە وێنەی دیکتاتۆری پێشووی رژیمی گەندەڵی کۆماری ئیسلامی، عەلی خامنەیی تێدا بوو، ئاگر تێبەرداد.",
+        "city:ckb": "نەهاوەند",
+        "province:ckb": "ھەمەدان",
+        "id": "MTU6YmNlZmQzZWE3YzFj",
+        "publicId": "MTU6YmNlZmQzZWE3YzFj",
+        "sourceId": "bcefd3ea7c1c",
+        "layerId": 15,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-29T00:22:07.895Z",
+        "updatedAt": "2026-11-29T00:22:49.653Z"
+      }
     }
   ],
   "metadata": {
-    "total": 290,
+    "total": 291,
     "layerId": 15,
     "clustered": false,
     "simplified": false

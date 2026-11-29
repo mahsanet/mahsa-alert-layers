@@ -266432,10 +266432,102 @@
         "createdAt": "2026-11-21T11:20:29.356Z",
         "updatedAt": "2026-11-21T11:20:29.356Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118648,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              63.188537606627534,
+              26.727468804656425
+            ],
+            [
+              63.18855185363287,
+              26.727729105166844
+            ],
+            [
+              63.18863474530289,
+              26.72786330430918
+            ],
+            [
+              63.188764263537394,
+              26.728154839830594
+            ],
+            [
+              63.18882931363885,
+              26.728176207040406
+            ],
+            [
+              63.18955651967232,
+              26.728006825544796
+            ],
+            [
+              63.189593731948634,
+              26.72797358666969
+            ],
+            [
+              63.18943777417138,
+              26.72738422527088
+            ],
+            [
+              63.18939114760687,
+              26.72734951846536
+            ],
+            [
+              63.189091960484035,
+              26.727149375679986
+            ],
+            [
+              63.188860122841845,
+              26.72735183225238
+            ],
+            [
+              63.188537606627534,
+              26.727468804656425
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "پاسگاه مرزی",
+        "description": "",
+        "date": "",
+        "city": "شهرستان سراوان",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Border Post",
+        "city:en": "Saravan County",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "المخفر الحدودي",
+        "city:ar": "مقاطعة سراوان",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "מוצב גבול",
+        "city:he": "מחוז משנה סראואן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Sınır Karakolu",
+        "city:tr": "Seravan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "پۆلیسگەی سنووری",
+        "city:ckb": "سراوان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MzoyNzYwYmUyMjA2MWI",
+        "publicId": "MzoyNzYwYmUyMjA2MWI",
+        "sourceId": "2760be22061b",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-11-28T20:51:07.261Z",
+        "updatedAt": "2026-11-28T20:51:07.261Z"
+      }
     }
   ],
   "metadata": {
-    "total": 6116,
+    "total": 6117,
     "layerId": 3,
     "clustered": false,
     "simplified": false

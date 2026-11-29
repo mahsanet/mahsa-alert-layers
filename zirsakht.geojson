@@ -93191,6 +93191,46 @@
     },
     {
       "type": "Feature",
+      "id": 94390,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.1855125547045,
+          26.650088414416572
+        ]
+      },
+      "properties": {
+        "name:fa": "",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "شهرستان سراوان",
+        "province": "استان سیستان و بلوچستان",
+        "city:en": "Saravan County",
+        "province:en": "Sistan and Baluchestan",
+        "city:ar": "مقاطعة سراوان",
+        "province:ar": "سيستان وبلوشستان",
+        "city:he": "סראואן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "city:tr": "Saravan",
+        "province:tr": "Sistan ve Belucistan",
+        "city:ckb": "شارستانی سەراوان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MzU6ZjU3NWUyY2NmMWUy",
+        "publicId": "MzU6ZjU3NWUyY2NmMWUy",
+        "sourceId": "f575e2ccf1e2",
+        "layerId": 35,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-08-10T04:34:07.696Z",
+        "updatedAt": "2026-11-29T00:33:29.943Z"
+      }
+    },
+    {
+      "type": "Feature",
       "id": 94607,
       "geometry": {
         "type": "Polygon",
@@ -94284,10 +94324,49 @@
         "createdAt": "2026-11-18T00:51:56.490Z",
         "updatedAt": "2026-11-18T00:51:56.490Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118649,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.189127504008724,
+          26.727483880886254
+        ]
+      },
+      "properties": {
+        "name": "دکل",
+        "description": "",
+        "date": "",
+        "city": "شهرستان سراوان",
+        "province": "استان سیستان و بلوچستان",
+        "city:en": "Saravan County",
+        "province:en": "Sistan and Baluchestan",
+        "city:ar": "مقاطعة سراوان",
+        "province:ar": "سيستان وبلوشستان",
+        "city:he": "מחוז סראוואן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "city:tr": "Seravan",
+        "province:tr": "Sistan ve Belucistan",
+        "city:ckb": "سەراوان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MzU6MzcwODRmYWZiYjlm",
+        "publicId": "MzU6MzcwODRmYWZiYjlm",
+        "sourceId": "37084fafbb9f",
+        "layerId": 35,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-11-28T20:51:35.121Z",
+        "updatedAt": "2026-11-28T20:51:35.121Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2036,
+    "total": 2038,
     "layerId": 35,
     "clustered": false,
     "simplified": false

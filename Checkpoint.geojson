@@ -14216,56 +14216,6 @@
     },
     {
       "type": "Feature",
-      "id": 115805,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.30876833572984,
-          35.7123717298128
-        ]
-      },
-      "properties": {
-        "name:fa": "ایست بازرسی",
-        "city": "تهران",
-        "province": "استان تهران",
-        "date": 1794174035,
-        "description": "ایست بازرسی",
-        "sources": "",
-        "name:en": "Checkpoint",
-        "description:en": "Checkpoint",
-        "city:en": "Tehran",
-        "province:en": "Tehran",
-        "name:ar": "نقطة تفتيش",
-        "description:ar": "نقطة تفتيش",
-        "city:ar": "طهران",
-        "province:ar": "طهران",
-        "name:he": "מחסום בדיקה",
-        "description:he": "מחסום בדיקה",
-        "city:he": "טהראן",
-        "province:he": "טהראן",
-        "name:tr": "Kontrol Noktası",
-        "description:tr": "Kontrol noktası",
-        "city:tr": "Tahran",
-        "province:tr": "Tahran",
-        "name:ckb": "خاڵی پشکنین",
-        "description:ckb": "خاڵی پشکنین",
-        "city:ckb": "تاران",
-        "province:ckb": "تاران",
-        "id": "Mzk6OTQ1OWU3ZTQ1Mjlk",
-        "publicId": "Mzk6OTQ1OWU3ZTQ1Mjlk",
-        "sourceId": "9459e7e4529d",
-        "layerId": 39,
-        "type": "event",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": "verified",
-        "expirationDate": null,
-        "createdAt": "2026-11-09T01:05:57.612Z",
-        "updatedAt": "2026-11-09T01:05:57.612Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 115822,
       "geometry": {
         "type": "Point",
@@ -14900,6 +14850,56 @@
         "expirationDate": null,
         "createdAt": "2026-11-25T15:50:19.757Z",
         "updatedAt": "2026-11-25T15:50:19.757Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118633,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.30883824080229,
+          35.71233320926309
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1795812750,
+        "description": "ایجاد راه بند توسط نیروهای بسیج زیر پل و ایجاد ترافیک در محدوده اکباتان",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "Roadblock established by Basij forces under the bridge, causing traffic congestion in the Ekbatan area",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "إقامة حاجز طريق من قبل قوات البسيج تحت الجسر وتسبب في ازدحام مروري في منطقة إكباتان",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מחסום דרכים",
+        "description:he": "הקמת מחסום דרכים על ידי כוחות הבסיג' מתחת לגשר ויצירת עומסי תנועה באזור אקבאתאן",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Köprünün altında Besic güçleri tarafından yol barikatı oluşturulması ve Ekbatan bölgesinde trafik oluşturulması",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "خاڵێکی پشکنتن",
+        "description:ckb": "دروستکردنی ڕێبەند لەلایەن هێزەکانی بەسیجەوە لەژێر پردەکەدا و دروستکردنی قەرەباڵغی لە دەورووبەری اکباتان",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "Mzk6MGNlMGEwNDAyMDFk",
+        "publicId": "Mzk6MGNlMGEwNDAyMDFk",
+        "sourceId": "0ce0a040201d",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-28T18:13:01.252Z",
+        "updatedAt": "2026-11-28T18:13:01.252Z"
       }
     }
   ],

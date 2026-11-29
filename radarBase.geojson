@@ -4987,46 +4987,6 @@
     },
     {
       "type": "Feature",
-      "id": 94390,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          63.1855125547045,
-          26.650088414416572
-        ]
-      },
-      "properties": {
-        "name:fa": "",
-        "unofficial_name:fa": "",
-        "description": "",
-        "date": "",
-        "city": "شهرستان سراوان",
-        "province": "استان سیستان و بلوچستان",
-        "city:en": "Saravan County",
-        "province:en": "Sistan and Baluchestan",
-        "city:ar": "مقاطعة سراوان",
-        "province:ar": "سيستان وبلوشستان",
-        "city:he": "סראואן",
-        "province:he": "סיסתאן ובלוצ'יסתאן",
-        "city:tr": "Saravan",
-        "province:tr": "Sistan ve Belucistan",
-        "city:ckb": "شارستانی سەراوان",
-        "province:ckb": "سیستان و بەلووچستان",
-        "id": "OTpmNTc1ZTJjY2YxZTI",
-        "publicId": "OTpmNTc1ZTJjY2YxZTI",
-        "sourceId": "f575e2ccf1e2",
-        "layerId": 9,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": "verified",
-        "expirationDate": null,
-        "createdAt": "2026-08-10T04:34:07.696Z",
-        "updatedAt": "2026-08-10T04:34:07.696Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 94451,
       "geometry": {
         "type": "Polygon",
@@ -5872,7 +5832,7 @@
     }
   ],
   "metadata": {
-    "total": 81,
+    "total": 80,
     "layerId": 9,
     "clustered": false,
     "simplified": false
