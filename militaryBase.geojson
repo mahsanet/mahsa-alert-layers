@@ -45159,6 +45159,115 @@
     },
     {
       "type": "Feature",
+      "id": 1579,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48.5009775,
+              32.442721
+            ],
+            [
+              48.5048734,
+              32.4394647
+            ],
+            [
+              48.5087693,
+              32.4362084
+            ],
+            [
+              48.5164672,
+              32.4317329
+            ],
+            [
+              48.5168481,
+              32.4315472
+            ],
+            [
+              48.5183769,
+              32.4312348
+            ],
+            [
+              48.5230051,
+              32.4367634
+            ],
+            [
+              48.5276332,
+              32.442292
+            ],
+            [
+              48.5234054,
+              32.4454785
+            ],
+            [
+              48.5191776,
+              32.448665
+            ],
+            [
+              48.5191434,
+              32.4486712
+            ],
+            [
+              48.5137743,
+              32.4528376
+            ],
+            [
+              48.5120442,
+              32.4519424
+            ],
+            [
+              48.5085815,
+              32.4489569
+            ],
+            [
+              48.5051188,
+              32.4459715
+            ],
+            [
+              48.5042122,
+              32.4454056
+            ],
+            [
+              48.5009775,
+              32.442721
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "",
+        "unofficial_name:fa": "پادگان شهید باکری سپاه دزفول",
+        "operator": "",
+        "description": "",
+        "date": "",
+        "city": "گنبد کاووس",
+        "province": "استان گلستان",
+        "id": "MTE6MTEwNw",
+        "city:en": "Gonbad-e Kavus",
+        "province:en": "Golestan",
+        "city:ar": "قنبد قابوس",
+        "province:ar": "كلستان",
+        "city:he": "גונבאד-א קאבוס",
+        "province:he": "גולסתאן",
+        "city:tr": "Kümbet-i Kevus",
+        "province:tr": "Gülistan",
+        "city:ckb": "گۆنبەدی کابووس",
+        "province:ckb": "گوڵستان",
+        "publicId": "MTE6MTEwNw",
+        "sourceId": "1107",
+        "layerId": 11,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-03-11T20:49:59.330Z",
+        "updatedAt": "2026-11-29T20:16:13.437Z"
+      }
+    },
+    {
+      "type": "Feature",
       "id": 1638,
       "geometry": {
         "type": "Polygon",
@@ -50433,7 +50542,7 @@
     }
   ],
   "metadata": {
-    "total": 410,
+    "total": 411,
     "layerId": 11,
     "clustered": false,
     "simplified": false

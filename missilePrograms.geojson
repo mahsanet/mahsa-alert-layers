@@ -12694,6 +12694,219 @@
     },
     {
       "type": "Feature",
+      "id": 1243,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.8899567,
+              35.6362432
+            ],
+            [
+              50.8956832,
+              35.6381659
+            ],
+            [
+              50.8958173,
+              35.6446864
+            ],
+            [
+              50.8959514,
+              35.6512069
+            ],
+            [
+              50.8960104,
+              35.6552215
+            ],
+            [
+              50.8963537,
+              35.6558927
+            ],
+            [
+              50.8972013,
+              35.6565378
+            ],
+            [
+              50.8954149,
+              35.6605696
+            ],
+            [
+              50.8949536,
+              35.6613018
+            ],
+            [
+              50.8870035,
+              35.6604824
+            ],
+            [
+              50.8862203,
+              35.660526
+            ],
+            [
+              50.884375,
+              35.6603909
+            ],
+            [
+              50.8832538,
+              35.6606175
+            ],
+            [
+              50.8788925,
+              35.6602034
+            ],
+            [
+              50.8785975,
+              35.6603516
+            ],
+            [
+              50.8775461,
+              35.6600073
+            ],
+            [
+              50.8762693,
+              35.6598025
+            ],
+            [
+              50.8757651,
+              35.6597589
+            ],
+            [
+              50.8752662,
+              35.6595497
+            ],
+            [
+              50.8746171,
+              35.6594102
+            ],
+            [
+              50.8712107,
+              35.6590789
+            ],
+            [
+              50.8665866,
+              35.658338
+            ],
+            [
+              50.8657229,
+              35.6582029
+            ],
+            [
+              50.8623916,
+              35.6589351
+            ],
+            [
+              50.8572257,
+              35.6611449
+            ],
+            [
+              50.8520597,
+              35.6633546
+            ],
+            [
+              50.8510834,
+              35.6619338
+            ],
+            [
+              50.850783,
+              35.6616025
+            ],
+            [
+              50.84647,
+              35.6590484
+            ],
+            [
+              50.8453327,
+              35.6580982
+            ],
+            [
+              50.8442974,
+              35.6555789
+            ],
+            [
+              50.840258,
+              35.6519349
+            ],
+            [
+              50.8400005,
+              35.6516995
+            ],
+            [
+              50.8388686,
+              35.6498469
+            ],
+            [
+              50.8449659,
+              35.6444213
+            ],
+            [
+              50.8510633,
+              35.6389956
+            ],
+            [
+              50.8571606,
+              35.63357
+            ],
+            [
+              50.8632579,
+              35.6281444
+            ],
+            [
+              50.8699326,
+              35.6301691
+            ],
+            [
+              50.8766073,
+              35.6321938
+            ],
+            [
+              50.883282,
+              35.6342185
+            ],
+            [
+              50.8899567,
+              35.6362432
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "",
+        "unofficial_name:fa": "منطقه نظامی موشکی شهید باقری ۲",
+        "description": "منطقه نظامی رجا-شیمی متعلق به سازمان صنایع دفاع وزارت دفاع ج.ا. در این مکان سوخت موشک تولید و به صنایع پارچین و خجیر فرستاده می‌شود.",
+        "date": "",
+        "city": "شهرستان ملارد",
+        "province": "استان تهران",
+        "id": "NzoxNDk3",
+        "description:en": "The Raja-Shimi military zone belonging to the Defense Industries Organization of the Ministry of Defense of the Islamic Republic of Iran. In this location, rocket fuel is produced and sent to the Parchin and Khojir industries.",
+        "city:en": "Malard County",
+        "province:en": "Tehran",
+        "description:ar": "منطقة رجا-شيمي العسكرية التابعة لمنظمة الصناعات الدفاعية في وزارة الدفاع بالجمهورية الإسلامية. يُنتَج في هذا الموقع وقود الصواريخ ويُرْسَل إلى صناعات بارجين وخجير.",
+        "city:ar": "مقاطعة ملارد",
+        "province:ar": "طهران",
+        "description:he": "האזור הצבאי רג'א-שימי שייך לארגון התעשיות הביטחוניות של משרד הביטחון של הרפובליקה האסלאמית של איראן. במקום זה מיוצר דלק טילים ונשלח לתעשיות פארצ'ין וח'ג'יר.",
+        "city:he": "מחוז מלארד",
+        "province:he": "טהראן",
+        "description:tr": "İran Savunma Bakanlığı Savunma Sanayii Kurumu'na ait Raja-Şimi askeri bölgesi. Bu tesiste füze yakıtı üretilmekte ve Parçin ile Hocir sanayi tesislerine gönderilmektedir.",
+        "city:tr": "Melard",
+        "province:tr": "Tahran",
+        "description:ckb": "ناوچەی سەربازیی ڕەجا-شیمی سەر بە ڕێکخراوی پیشەسازییەکانی بەرگریی وەزارەتی بەرگریی کۆماری ئیسلامیی ئێران. لەم شوێنەدا سووتەمەنیی مووشەک بەرھەم دەھێنرێت و بۆ پیشەسازییەکانی پارچین و خەجیر دەنێردرێت.",
+        "city:ckb": "ملارد",
+        "province:ckb": "تاران",
+        "publicId": "NzoxNDk3",
+        "sourceId": "1497",
+        "layerId": 7,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-03-11T20:49:59.177Z",
+        "updatedAt": "2026-11-29T20:28:43.773Z"
+      }
+    },
+    {
+      "type": "Feature",
       "id": 1412,
       "geometry": {
         "type": "Polygon",
@@ -22915,10 +23128,201 @@
         "createdAt": "2026-11-12T21:45:31.545Z",
         "updatedAt": "2026-11-12T21:45:31.545Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118679,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.11561053991318,
+          26.544608492582284
+        ]
+      },
+      "properties": {
+        "name:fa": "سایت موشکی و نگهداری لانچر",
+        "description": "محل پرتاب موشک، نگهداری لانچر و ذخیره مهمات. ورود به این منطقه ممنوع است.",
+        "date": 1795807533,
+        "city": "شهرستان سیریک",
+        "province": "استان هرمزگان",
+        "sources": "",
+        "name:en": "Missile Site and Launcher Maintenance Facility",
+        "description:en": "Missile launch site, launcher maintenance, and ammunition storage. Entry into this area is prohibited.",
+        "city:en": "Sirik County",
+        "province:en": "Hormozgan",
+        "name:ar": "موقع الصواريخ وصيانة المنصات",
+        "description:ar": "موقع لإطلاق الصواريخ وصيانة منصات الإطلاق وتخزين الذخيرة. الدخول إلى هذه المنطقة ممنوع.",
+        "city:ar": "مقاطعة سيريك",
+        "province:ar": "هرمزكان",
+        "name:he": "אתר טילים ותחזוקת משגרים",
+        "description:he": "אתר שיגור טילים, תחזוקת משגרים ואחסון תחמושת. הכניסה לאזור זה אסורה.",
+        "city:he": "סירכ",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Füze Sahası ve Fırlatıcı Depolama Alanı",
+        "description:tr": "Füze fırlatma yeri, fırlatıcı depolama alanı ve mühimmat deposu. Bu bölgeye giriş yasaktır.",
+        "city:tr": "Sirik",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "سایتی موشکی و ڕاگرتنی لانچەر",
+        "description:ckb": "شوێنی هاویشتنی موشک، ڕاگرتنی لانچەر و پاشەکەوتکردنی تەقەمەنی. چووە ژوورەوە بۆ ئەم ناوچەیە قەدەغەیە.",
+        "city:ckb": "شارستانی سیریک",
+        "province:ckb": "ھورمزگان",
+        "id": "Nzo2YjAwYjc1NjY2Y2E",
+        "publicId": "Nzo2YjAwYjc1NjY2Y2E",
+        "sourceId": "6b00b75666ca",
+        "layerId": 7,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-29T20:15:23.087Z",
+        "updatedAt": "2026-11-29T20:15:23.087Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118691,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              55.64497016553358,
+              26.98916681339672
+            ],
+            [
+              55.64501252690192,
+              26.989121871817574
+            ],
+            [
+              55.645141628219136,
+              26.989152432093476
+            ],
+            [
+              55.6455793623702,
+              26.989391521023748
+            ],
+            [
+              55.64571653251835,
+              26.989637800066816
+            ],
+            [
+              55.64570039485503,
+              26.990029688235893
+            ],
+            [
+              55.64608552944185,
+              26.990523382288842
+            ],
+            [
+              55.64699362435982,
+              26.991106042864644
+            ],
+            [
+              55.648174147754474,
+              26.992060952282955
+            ],
+            [
+              55.6489732712825,
+              26.99367942430804
+            ],
+            [
+              55.648392090534344,
+              26.995103660426935
+            ],
+            [
+              55.64590391045854,
+              26.996188009924637
+            ],
+            [
+              55.6447597108606,
+              26.998081550396535
+            ],
+            [
+              55.64112733118861,
+              26.99795207855982
+            ],
+            [
+              55.63705906595507,
+              26.997223796696716
+            ],
+            [
+              55.63328139109643,
+              26.994844709746474
+            ],
+            [
+              55.6301938683973,
+              26.990539318749285
+            ],
+            [
+              55.6326338930111,
+              26.98641000261368
+            ],
+            [
+              55.633611244924964,
+              26.984981039977484
+            ],
+            [
+              55.63596935205379,
+              26.98510125723145
+            ],
+            [
+              55.6387595933264,
+              26.98675674509117
+            ],
+            [
+              55.641015139343665,
+              26.98707877898957
+            ],
+            [
+              55.64177063776913,
+              26.98731296495231
+            ],
+            [
+              55.64497016553358,
+              26.98916681339672
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "",
+        "description": "گزارشی درباره استفاده نظامی از این محدوده در جریان جنگ‌های اخیر، از جمله شلیک موشک و وجود تونل بزرگ زیرزمینی منتسب به سپاه پاسداران دریافت شده است. این گزارش مستقلاً تأیید نشده است.",
+        "date": "",
+        "city": "شهرستان خمیر",
+        "province": "استان هرمزگان",
+        "sources": "",
+        "description:en": "A report has been received regarding the military use of this area during recent wars, including missile launches and the existence of a large underground tunnel attributed to the Islamic Revolutionary Guard Corps. This report has not been independently verified.",
+        "city:en": "Khamir County",
+        "province:en": "Hormozgan",
+        "description:ar": "ورد تقرير يفيد باستخدام هذه المنطقة لأغراض عسكرية خلال الحروب الأخيرة، بما في ذلك إطلاق صواريخ ووجود نفق كبير تحت الأرض منسوب للحرس الثوري. لم يتم التأكد من صحة هذا التقرير بشكل مستقل.",
+        "city:ar": "مقاطعة خمير",
+        "province:ar": "هرمزكان",
+        "description:he": "התקבל דיווח על שימוש צבאי באזור זה במהלך המלחמות האחרונות, כולל שיגור טילים וקיומה של מנהרה תת-קרקעית גדולה המיוחסת למשמרות המהפכה. דיווח זה לא אומת באופן עצמאי.",
+        "city:he": "מחוז ח'מיר",
+        "province:he": "הורמוזגאן",
+        "description:tr": "Son savaşlar sırasında bu bölgenin askeri amaçlarla kullanıldığına, füze atışları ve Devrim Muhafızlarına atfedilen büyük bir yeraltı tünelinin varlığına dair raporlar alınmıştır. Bu rapor bağımsız olarak doğrulanmamıştır.",
+        "city:tr": "Hamir",
+        "province:tr": "Hürmüzgan",
+        "description:ckb": "ڕاپۆرتێک دەربارەی بەکارهێنانی سەربازیی ئەم ناوچەیە لە ڕەوتی جەنگە نویەکاندا، لەوانە هاوێشتنی مووشەک و بوونی تونێلێکی گەورەی ژێرزەمینی کە دەدرێتە پاڵ سوپای پاسداران، پێگەیشتووە. ئەم ڕاپۆرتە بە سەربەخۆیی پشتڕاست نەکراوەتەوە.",
+        "city:ckb": "شارستانی خەمیر",
+        "province:ckb": "ھورمزگان",
+        "id": "NzoxOWM0OTgxNzM0YTA",
+        "publicId": "NzoxOWM0OTgxNzM0YTA",
+        "sourceId": "19c4981734a0",
+        "layerId": 7,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-29T20:40:24.128Z",
+        "updatedAt": "2026-11-29T20:40:24.128Z"
+      }
     }
   ],
   "metadata": {
-    "total": 216,
+    "total": 219,
     "layerId": 7,
     "clustered": false,
     "simplified": false

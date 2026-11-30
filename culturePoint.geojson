@@ -125049,10 +125049,59 @@
         "createdAt": "2026-11-17T23:16:28.596Z",
         "updatedAt": "2026-11-17T23:16:28.596Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118690,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.359150782227516,
+          35.65818146536449
+        ]
+      },
+      "properties": {
+        "name:fa": "شهرداری منطقه ۱۷ تهران",
+        "description": "ساختمان مرکزی شهرداری منطقه ۱۷ تهران. به تازگی درهای ورودی و دیوارهای مجموعه مستحکم شده و اطراف محوطه تا ارتفاع زیادی بلوک‌چینی شده است.",
+        "date": 1795291036,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Municipality of District 17 of Tehran",
+        "description:en": "The central building of the Municipality of District 17 of Tehran. Recently, the entrance doors and walls of the complex have been reinforced, and the surrounding area has been block-walled to a high height.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "بلدية المنطقة 17 في طهران",
+        "description:ar": "المبنى المركزي لبلدية المنطقة 17 في طهران. مؤخراً، تم تحصين أبواب المدخل وجدران المجمع، وبناء جدار من الكتل الخرسانية بارتفاع كبير حول المحيط.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "עיריית רובע 17 של טהראן",
+        "description:he": "הבניין המרכזי של עיריית רובע 17 בטהראן. לאחרונה חוזקו שערי הכניסה והחומות של המתחם, וסביב השטח נבנו חומות בלוקים גבוהות.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Tahran 17. Bölge Belediyesi",
+        "description:tr": "Tahran 17. Bölge Belediyesi merkez binası. Son zamanlarda binanın giriş kapıları ve duvarları güçlendirilmiş, alanın etrafı yüksekliğe kadar bloklarla örülmüştür.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "شارەوانیی ناوچەی ۱۷ی تاران",
+        "description:ckb": "بینای ناوەندیی شارەوانیی ناوچەی ۱۷ی تاران. بە تازەیی دەرگا بەردەرگا و دیوارەکانی مۆمینگەکان قایم کراون و دەورووبەری مەیدانەکە تا بەرزاییەکەی زۆر بلووکچینی کراوە.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTc6YTJiYTRkNDhmNGUw",
+        "publicId": "MTc6YTJiYTRkNDhmNGUw",
+        "sourceId": "a2ba4d48f4e0",
+        "layerId": 17,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-29T20:37:35.738Z",
+        "updatedAt": "2026-11-29T20:37:35.738Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2460,
+    "total": 2461,
     "layerId": 17,
     "clustered": false,
     "simplified": false

@@ -11427,10 +11427,60 @@
         "createdAt": "2026-11-28T20:59:10.915Z",
         "updatedAt": "2026-11-28T20:59:10.915Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118687,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.69857580587268,
+          36.75425847982224
+        ]
+      },
+      "properties": {
+        "name:fa": "پدافند ارتش",
+        "unofficial_name:fa": "",
+        "description": "پدافند ارتش",
+        "date": 1795944480,
+        "city": "شهرستان مهاباد",
+        "province": "استان آذربایجان غربی",
+        "name:en": "Army Air Defense",
+        "description:en": "Army air defense",
+        "city:en": "Mahabad County",
+        "province:en": "West Azerbaijan",
+        "name:ar": "الدفاع الجوي للجيش",
+        "description:ar": "الدفاع الجوي للجيش",
+        "city:ar": "مهاباد",
+        "province:ar": "أذربيجان الغربية",
+        "name:he": "הגנה אווירת של הצבא",
+        "description:he": "הגנה אווירת של הצבא",
+        "city:he": "מהאבאד",
+        "province:he": "אזרבייג'ן המערבית",
+        "name:tr": "Ordu Hava Savunması",
+        "description:tr": "Ordu hava savunması",
+        "city:tr": "Mahabat",
+        "province:tr": "Batı Azerbaycan",
+        "name:ckb": "بەرگریی سوپا",
+        "description:ckb": "بەرگریی سوپا",
+        "city:ckb": "مەهاباد",
+        "province:ckb": "ئازەربایجانی ڕۆژاوا",
+        "id": "ODo5YzFlYzAzZGI1YjQ",
+        "publicId": "ODo5YzFlYzAzZGI1YjQ",
+        "sourceId": "9c1ec03db5b4",
+        "layerId": 8,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-29T20:30:03.962Z",
+        "updatedAt": "2026-11-29T20:30:16.760Z"
+      }
     }
   ],
   "metadata": {
-    "total": 144,
+    "total": 145,
     "layerId": 8,
     "clustered": false,
     "simplified": false

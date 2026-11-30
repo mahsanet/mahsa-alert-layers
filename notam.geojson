@@ -3,113 +3,6 @@
   "features": [
     {
       "type": "Feature",
-      "id": 95805,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              52.58333,
-              27.91667
-            ],
-            [
-              52.33333,
-              27.83333
-            ],
-            [
-              52.33333,
-              27.51667
-            ],
-            [
-              52.58333,
-              27.51667
-            ],
-            [
-              52.58333,
-              27.91667
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "fir": "منطقه پروازی تهران (ایران)",
-        "city": "شهرستان کنگان",
-        "date": 1789281300,
-        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · کنگان (OIR18)",
-        "validTo": "دائمی",
-        "province": "استان بوشهر",
-        "areaCodes": "OIR18",
-        "validFrom": "۱۴۰۵/۰۶/۲۲، ۱۰:۰۵",
-        "description": "سقف ارتفاع پروازی در محدوده مشخص‌شده به سطح پرواز ۱۹۵ کاهش یافته است. اطلاعات مربوطه در مجموعه اطلاعات هوانوردی بر همین اساس اصلاح می‌شود.",
-        "notamNumber": "A2060/26",
-        "notamSource": "FAA NMS-API",
-        "shapeSource": "منطقه OIR18 طبق AIP ایران",
-        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
-        "description:ar": "تم تخفيض الحد الأقصى لارتفاع الطيران في المنطقة المحددة إلى مستوى الطيران 195. وسيتم تعديل المعلومات ذات الصلة في مجموعة معلومات الطيران بناءً على ذلك.",
-        "description:en": "The flight altitude ceiling in the specified area has been reduced to flight level 195. Relevant information in the Aeronautical Information Publication will be amended accordingly.",
-        "description:he": "תקרת גובה הטיסה באזור המצוין הופחתה לרום טיסה 195. המידע הרלוונטי בקובץ המידע התעופתי יעודכן בהתאם.",
-        "description:tr": "Belirtilen alandaki azami uçuş irtifası 195 uçuş seviyesine (FL195) düşürülmüştür. İlgili bilgiler Havacılık Bilgi Yayınında (AIP) buna göre düzeltilecektir.",
-        "description:ckb": "بەرزترین ئاستی فڕین لە مەودای دیاریکراودا بۆ ئاستی فڕینی 195 دابەزیوە. زانیارییە پەیوەندیدارەکان لە کۆمەڵەی زانیاریی فڕۆکەوانیدا لەسەر ئەم بنەمایە چاک دەکرێنەوە.",
-        "name:ckb": "ئاگاداریی فڕۆکەوانی · سنووردارکردنی بۆشاییی ئاسمانی · کەنگان (OIR18)",
-        "city:ckb": "شارستانی کەنگان",
-        "province:ckb": "بووشەھر",
-        "name:en": "Aviation Notice · Airspace Restriction · Kangan (OIR18)",
-        "city:en": "Kangan",
-        "province:en": "Bushehr",
-        "name:ar": "إشعار طيران · قيود المجال الجوي · كنكان (OIR18)",
-        "city:ar": "مقاطعة كنكان",
-        "province:ar": "بوشهر",
-        "name:tr": "Havacılık Bildirimi · Hava Sahası Kısıtlaması · Kangan (OIR18)",
-        "city:tr": "Kangan",
-        "province:tr": "Buşehr",
-        "name:he": "הודעת תעופה · הגבלת המרחב האווירי · קנגאן (OIR18)",
-        "city:he": "נפת קנגאן",
-        "province:he": "בושהר",
-        "fir:en": "Tehran FIR (Iran)",
-        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
-        "validFrom:en": "2026-09-13 10:05",
-        "validTo:en": "Permanent",
-        "flBand:en": "From ground level to unlimited",
-        "shapeSource:en": "Area OIR18 per Iran AIP",
-        "fir:ar": "منطقة طيران طهران (إيران)",
-        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
-        "validFrom:ar": "2026-09-13 10:05",
-        "validTo:ar": "دائم",
-        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
-        "shapeSource:ar": "المنطقة OIR18 وفق AIP إيران",
-        "fir:he": "מרחב הטיסה טהראן (איראן)",
-        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
-        "validFrom:he": "2026-09-13 10:05",
-        "validTo:he": "קבוע",
-        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
-        "shapeSource:he": "אזור OIR18 לפי AIP איראן",
-        "fir:tr": "Tahran uçuş bölgesi (İran)",
-        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
-        "validFrom:tr": "2026-09-13 10:05",
-        "validTo:tr": "Kalıcı",
-        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
-        "shapeSource:tr": "İran AIP'ye göre OIR18 bölgesi",
-        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
-        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
-        "validFrom:ckb": "2026-09-13 10:05",
-        "validTo:ckb": "هەمیشەیی",
-        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
-        "shapeSource:ckb": "ناوچەی OIR18 بەپێی AIP ئێران",
-        "id": "Mzg6bm90YW0tb2lpeC1hMjA2MC0yNg",
-        "publicId": "Mzg6bm90YW0tb2lpeC1hMjA2MC0yNg",
-        "sourceId": "notam-oiix-a2060-26",
-        "layerId": 38,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-10-07T04:35:41.785Z",
-        "updatedAt": "2026-10-10T08:37:45.445Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 115846,
       "geometry": {
         "type": "Polygon",
@@ -2470,7 +2363,7 @@
     }
   ],
   "metadata": {
-    "total": 16,
+    "total": 15,
     "layerId": 38,
     "clustered": false,
     "simplified": false

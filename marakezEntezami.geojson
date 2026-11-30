@@ -90794,30 +90794,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.0884991,
-          35.5700084
+          51.08847950098644,
+          35.57038861924032
         ]
       },
       "properties": {
-        "id": "Mzo2MzMyOQ",
-        "city": "شاهدشهر",
-        "osm_id": "w623136919",
         "name:fa": "کلانتری ۱۴ شاهد شهر",
+        "description": "گزارشی از مشاهده و نگهداری لانچر متحرک در یک کلانتری و همچنین حضور افراد رده‌بالا در این محل منتشر شده است. نوع دقیق تجهیزات و هویت افراد مشخص نیست و گزارش مستقلاً تأیید نشده است.",
+        "date": "",
+        "city": "شاهدشهر",
         "province": "استان تهران",
-        "name:en": "Police Station 14 Shahedshahr",
+        "id": "Mzo2MzMyOQ",
+        "osm_id": "w623136919",
+        "name:en": "Shahedshahr Police Station 14",
+        "description:en": "A report has been published regarding the sighting and maintenance of a mobile launcher at a police station, as well as the presence of high-ranking individuals at this location. The exact type of equipment and the identity of the individuals are not known, and the report has not been independently verified.",
         "city:en": "Shahedshahr",
         "province:en": "Tehran",
-        "name:ar": "مركز الشرطة 14 شاهد شهر",
+        "name:ar": "مركز شرطة 14 شاهد شهر",
+        "description:ar": "نُشر تقرير يفيد بمشاهدة والاحتفاظ بمنصة إطلاق متحركة في مركز شرطة، بالإضافة إلى حضور أفراد رفيعي المستوى في هذا الموقع. لم يتم تحديد النوع الدقيق للمعدات وهويات الأفراد، ولم يتم التأكد من التقرير بشكل مستقل.",
         "city:ar": "شاهد شهر",
         "province:ar": "طهران",
-        "name:he": "תחנת משטרה 14 שאהדשהר",
+        "name:he": "תחנת משטרה 14 שאהד שהר",
+        "description:he": "פורסם דיווח על צפייה והחזקה של משגר נייד בתחנת משטרה, כמו גם נוכחות של גורמים בכירים במקום זה. הסוג המדויק של הציוד וזהות האנשים אינם ידועים, והדיווח לא אושר באופן עצמאי.",
         "city:he": "שאהדשהר",
         "province:he": "טהראן",
-        "name:tr": "14 Şahidşehir Polis Merkezi",
-        "city:tr": "Şahidşehir",
+        "name:tr": "Şahitşehr 14 Numaralı Karakolu",
+        "description:tr": "Bir karakolda hareketli lançer görüldüğü ve muhafaza edildiği, ayrıca bu yerde üst düzey kişilerin bulunduğuna dair bir rapor yayımlanmıştır. Ekipmanların tam türü ve kişilerin kimliği belli değildir ve rapor bağımsız olarak doğrulanmamıştır.",
+        "city:tr": "Şahitşehr",
         "province:tr": "Tahran",
-        "name:ckb": "بنکەی پۆلیسی 14ی شاهدشار",
-        "city:ckb": "شاهدشار",
+        "name:ckb": "بنکەی پۆلیسی ١٤ی شاهیدشار",
+        "description:ckb": "ڕاپۆرتێک لەبارەی بینین و پاراستنی لانچەری جووڵاو لە بنکەیەکی پۆلیس و هەروها ئامادەبوونی کەسایەتییە پلەبەرزەکان لەم شوێنەدا بڵاو کراوەتەوە. جۆری وردی کەرەستەکان و ناسنامەی کەسەکان دیار نییە و ڕاپۆرتەکە بە سەربخۆیی پشتڕاست نەکراوەتەوە.",
+        "city:ckb": "شاهیدشار",
         "province:ckb": "تاران",
         "publicId": "Mzo2MzMyOQ",
         "sourceId": "63329",
@@ -90828,7 +90835,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-13T04:41:06.621Z",
-        "updatedAt": "2026-03-13T04:41:06.621Z"
+        "updatedAt": "2026-11-29T20:32:46.982Z"
       }
     },
     {
@@ -266524,10 +266531,59 @@
         "createdAt": "2026-11-28T20:51:07.261Z",
         "updatedAt": "2026-11-28T20:51:07.261Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118689,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.441194862127304,
+          35.718386015653365
+        ]
+      },
+      "properties": {
+        "name:fa": "پلیس اماکن",
+        "description": "پلیس اماکن پس از حمله به این نقطه منتقل شده است. ساختمان اصلی مربوط به اتاق اصناف می‌باشد.",
+        "date": 1795699796,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Public Places Police",
+        "description:en": "The Public Places Police has been transferred to this location following an attack. The main building belongs to the Chamber of Guilds.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "شرطة الأماكن العامة",
+        "description:ar": "نُقلت شرطة الأماكن العامة إلى هذه النقطة بعد الهجوم. المبنى الرئيسي يتبع غرفه النقابات المهنية.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "משטרת המקומות",
+        "description:he": "משטרת המקומות הועברה לנקודה זו לאחר התקפה. הבניין המרכזי שייך ללשכת המלאכה.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Mekanlar Polisi",
+        "description:tr": "Mekanlar polisi, bu noktaya yapılan saldırının ardından buraya nakledilmiştir. Ana bina Esnaf Odasına aittir.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "پۆلیسی شوێنە گشتییەکان",
+        "description:ckb": "پۆلیسی شوێنە گشتییەکان دوای هێرش کردنە سەر ئەم خاڵە بۆ ئەوێ گواستراوەتەوە. باڵەخانەی سەرەکی پەیوەندی بە ژووری سەندیکاکانەوە هەیە.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MzplNzQ1M2EyMzVkYjc",
+        "publicId": "MzplNzQ1M2EyMzVkYjc",
+        "sourceId": "e7453a235db7",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-29T20:36:28.968Z",
+        "updatedAt": "2026-11-29T20:36:28.968Z"
+      }
     }
   ],
   "metadata": {
-    "total": 6117,
+    "total": 6118,
     "layerId": 3,
     "clustered": false,
     "simplified": false

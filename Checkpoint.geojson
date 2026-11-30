@@ -14901,10 +14901,60 @@
         "createdAt": "2026-11-28T18:13:01.252Z",
         "updatedAt": "2026-11-28T18:13:01.252Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118681,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.521098263561726,
+          34.761293170268786
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "شهرستان قم",
+        "province": "استان قم",
+        "date": 1795960068,
+        "description": "ایست بازرسی",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "Checkpoint",
+        "city:en": "Qom County",
+        "province:en": "Qom",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "نقطة تفتيش",
+        "city:ar": "قم",
+        "province:ar": "قم",
+        "name:he": "מחסום בדיקה",
+        "description:he": "מחסום בדיקה",
+        "city:he": "נפת קום",
+        "province:he": "קום",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Kontrol noktası",
+        "city:tr": "Kavum",
+        "province:tr": "Kum",
+        "name:ckb": "خاڵى پشکنین",
+        "description:ckb": "خاڵى پشکنین",
+        "city:ckb": "شارستانى قم",
+        "province:ckb": "قوم",
+        "id": "Mzk6Y2Y4MTE4MzQ5MDRh",
+        "publicId": "Mzk6Y2Y4MTE4MzQ5MDRh",
+        "sourceId": "cf811834904a",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-29T20:20:22.877Z",
+        "updatedAt": "2026-11-29T20:20:22.877Z"
+      }
     }
   ],
   "metadata": {
-    "total": 306,
+    "total": 307,
     "layerId": 39,
     "clustered": false,
     "simplified": false
