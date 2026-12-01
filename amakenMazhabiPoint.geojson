@@ -255420,10 +255420,78 @@
         "createdAt": "2026-11-26T17:54:55.259Z",
         "updatedAt": "2026-11-26T17:54:55.259Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118776,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.58452687668992,
+          35.405830701818516
+        ]
+      },
+      "properties": {
+        "name:fa": "مهدیه",
+        "description": "",
+        "date": "",
+        "city": "",
+        "province": "",
+        "name:en": "Mahdieh",
+        "name:ar": "مهدية",
+        "name:he": "מהדיה",
+        "name:tr": "Mehdiye",
+        "name:ckb": "مەهدیە",
+        "id": "NDoyYzIwMTJkNmQ3N2Y",
+        "publicId": "NDoyYzIwMTJkNmQ3N2Y",
+        "sourceId": "2c2012d6d77f",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:11:55.577Z",
+        "updatedAt": "2026-11-30T23:11:55.577Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118780,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.58909304053984,
+          35.406454854305565
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد جامع ولیعصر",
+        "description": "",
+        "date": "",
+        "city": "",
+        "province": "",
+        "name:en": "Valiasr Jame Mosque",
+        "name:ar": "مسجد ولي العصر الجامع",
+        "name:he": "מסגד ג'אמע וליאסר",
+        "name:tr": "Veliasr Cami",
+        "name:ckb": "مزگەوتی جامیعی وەلیعەسر",
+        "id": "NDowMmZmY2I3YWFlZTI",
+        "publicId": "NDowMmZmY2I3YWFlZTI",
+        "sourceId": "02ffcb7aaee2",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:15:14.901Z",
+        "updatedAt": "2026-11-30T23:15:14.901Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5867,
+    "total": 5869,
     "layerId": 4,
     "clustered": false,
     "simplified": false

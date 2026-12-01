@@ -24951,10 +24951,110 @@
         "createdAt": "2026-11-29T20:44:24.503Z",
         "updatedAt": "2026-11-29T20:44:24.503Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118770,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.47888291627169,
+          35.69185247776693
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع حامیان رژیم",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1796064054,
+        "description": "گزارش از تجمع حامیان رژیم",
+        "sources": "",
+        "name:en": "Regime Supporters Gathering",
+        "description:en": "Report of a gathering of regime supporters",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "تجمع مؤيدي النظام",
+        "description:ar": "تقارير عن تجمع لمؤيدي النظام",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "עצרת תומכי המשטר",
+        "description:he": "דיווח על עצרת תומכי המשטר",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Rejim Yandaşlarının Toplantısı",
+        "description:tr": "Rejim yandaşlarının toplantısına dair rapor",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆبوونەوەی لایەنگرانی رژێم",
+        "description:ckb": "ڕاپۆرت لەسەر کۆبوونەوەی لایەنگرانی رژێم",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDA6YmY5MmMxMjAyZTll",
+        "publicId": "NDA6YmY5MmMxMjAyZTll",
+        "sourceId": "bf92c1202e9e",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:07:02.415Z",
+        "updatedAt": "2026-11-30T23:07:02.415Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118771,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5940229408443,
+          35.40121920374811
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای سرکوبگر",
+        "city": "باقرآباد",
+        "province": "استان تهران",
+        "date": 1796078343,
+        "description": "محل تجمع سرکوبگران و تجهیزات سپاه و بسیج و تردد کلیه موتوری‌های بسیج",
+        "sources": "",
+        "name:en": "Gathering of repressive forces",
+        "description:en": "Assembly location for repressive forces, IRGC and Basij equipment, and transit for all Basij motorcycle units.",
+        "city:en": "Baqerabad",
+        "province:en": "Tehran",
+        "name:ar": "تجمع قوى القمع",
+        "description:ar": "مكان تجمع أفراد القمع ومعدات الحرس الثوري والبسيج وتردد جميع دراجات البسيج النارية",
+        "city:ar": "باقر أباد",
+        "province:ar": "طهران",
+        "name:he": "התקהלות כוחות הדיכוי",
+        "description:he": "מקום התקהלות כוחות הדיכוי והציוד של המשמרות ושל הבסיג' ותנועת כל היחידות הממונעות של הבסיג'",
+        "city:he": "באקר-אבאד",
+        "province:he": "טהראן",
+        "name:tr": "Baskı güçlerinin toplanması",
+        "description:tr": "Baskı güçleri ile Devrim Muhafızları ve Besic teçhizatının toplandığı yer ve tüm Besic motosikletlilerinin geçiş güzergahı",
+        "city:tr": "Bakıraat",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆوبوونەوەی هێزە سەرکوتکەرەکان",
+        "description:ckb": "شوێنی کۆبوونەوەی سەرکوتکەران و پێداویستییەکانی سوپا و بسیج و هاتوچۆی گشتیی مۆتۆرسوارانی بسیج",
+        "city:ckb": "باقراوا",
+        "province:ckb": "تاران",
+        "id": "NDA6NDM1NzViMDMzNjM2",
+        "publicId": "NDA6NDM1NzViMDMzNjM2",
+        "sourceId": "43575b033636",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:07:36.518Z",
+        "updatedAt": "2026-11-30T23:07:36.518Z"
+      }
     }
   ],
   "metadata": {
-    "total": 508,
+    "total": 510,
     "layerId": 40,
     "clustered": false,
     "simplified": false

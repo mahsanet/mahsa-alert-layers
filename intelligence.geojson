@@ -20133,10 +20133,48 @@
         "createdAt": "2026-11-15T06:13:35.642Z",
         "updatedAt": "2026-11-15T06:13:35.642Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118772,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.59131525084376,
+          35.40420838075772
+        ]
+      },
+      "properties": {
+        "unofficial_name:fa": "",
+        "description": "اداره اطلاعات",
+        "date": 1796078010,
+        "city": "",
+        "province": "",
+        "name:fa": "اداره اطلاعات قرچک",
+        "name:en": "Qarchak Intelligence Department",
+        "description:en": "Intelligence Department",
+        "name:he": "משרד המודיעין של קרצ'כ",
+        "description:he": "משרד המודיעין",
+        "name:tr": "Körçek İstihbarat Dairesi",
+        "description:tr": "İstihbarat Dairesi",
+        "name:ckb": "ئاداره‌ی زانیاریی قەرچەک",
+        "description:ckb": "ئاداره‌ی زانیاری",
+        "id": "MjplNTYzNzVjZmExYTk",
+        "publicId": "MjplNTYzNzVjZmExYTk",
+        "sourceId": "e56375cfa1a9",
+        "layerId": 2,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:08:22.646Z",
+        "updatedAt": "2026-11-30T23:08:22.646Z"
+      }
     }
   ],
   "metadata": {
-    "total": 376,
+    "total": 377,
     "layerId": 2,
     "clustered": false,
     "simplified": false

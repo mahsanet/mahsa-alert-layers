@@ -17298,10 +17298,140 @@
         "createdAt": "2026-11-29T20:34:44.735Z",
         "updatedAt": "2026-11-29T20:34:44.735Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118769,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.943050350464716,
+          35.83707869890776
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش فعالیت جنگنده ",
+        "city": "کرج",
+        "province": "استان البرز",
+        "date": 1796076481,
+        "description": "صدای جنگنده با سرعت متوسط مشابه زمانی که بمباران می‌کردند",
+        "sources": "",
+        "name:en": "Fighter jet activity report",
+        "description:en": "The sound of a fighter jet at moderate speed similar to when they were bombing",
+        "city:en": "Karaj",
+        "province:en": "Alborz",
+        "name:ar": "تقرير عن نشاط مقاتلة",
+        "description:ar": "صوت مقاتلة بتحرك متوسط السرعة يماثل الصوت الذي أصدرته أثناء القصف",
+        "city:ar": "كرج",
+        "province:ar": "ألبرز",
+        "name:he": "דיווח על פעילות מטוסי קרב",
+        "description:he": "קול של מטוס קרב במהירות בינונית, דומה לזמן שבו ביצעו הפצצות",
+        "city:he": "כרג'",
+        "province:he": "אלבורז",
+        "name:tr": "Savaş uçağı faaliyet raporu",
+        "description:tr": "Bombalama yaptıkları zamana benzer orta hızda savaş uçağı sesi",
+        "city:tr": "Kerec",
+        "province:tr": "Elburz",
+        "name:ckb": "ڕاپۆرتی چالاکیی فڕۆکەی جەنگی",
+        "description:ckb": "دەنگی فڕۆکەی جەنگی بە خێراییی مامناوەند هاوشێوەی کاتی بۆردومانکردنیان",
+        "city:ckb": "کەرەج",
+        "province:ckb": "ئەلبورز",
+        "id": "MzY6M2NjMWEzOTM5MWM3",
+        "publicId": "MzY6M2NjMWEzOTM5MWM3",
+        "sourceId": "3cc1a39391c7",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:05:52.921Z",
+        "updatedAt": "2026-11-30T23:05:57.923Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118773,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.96349156600951,
+          35.83165811478072
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش صدای انفجار",
+        "city": "",
+        "province": "",
+        "date": 1796077523,
+        "description": "گزارش صدای انفجار",
+        "sources": "",
+        "name:en": "Report of explosion sound",
+        "description:en": "Report of explosion sound",
+        "name:ar": "تقرير عن صوت انفجار",
+        "description:ar": "تقرير عن صوت انفجار",
+        "name:he": "דיווח על קול פיצוץ",
+        "description:he": "דיווח על קול פיצוץ",
+        "name:tr": "Patlama sesi raporu",
+        "description:tr": "Patlama sesi raporu",
+        "name:ckb": "ڕاپۆرتی دەنگی تەقینەوە",
+        "description:ckb": "ڕاپۆرتی دەنگی تەقینەوە",
+        "id": "MzY6MWQxMDMyOWQyNTll",
+        "publicId": "MzY6MWQxMDMyOWQyNTll",
+        "sourceId": "1d10329d259e",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:08:57.688Z",
+        "updatedAt": "2026-11-30T23:09:05.093Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118777,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.22378571843126,
+          33.52552180122409
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش شلیک موشک",
+        "city": "",
+        "province": "",
+        "date": 1796078162,
+        "description": "گزارش شلیک موشک از این منطقه",
+        "sources": "",
+        "name:en": "Missile Launch Report",
+        "description:en": "Report of a missile launch from this region.",
+        "name:ar": "تقرير إطلاق صواريخ",
+        "description:ar": "تقرير عن إطلاق صواريخ من هذه المنطقة",
+        "name:he": "דיווח על שיגור טיל",
+        "description:he": "דיווח על שיגור טיל מאזור זה",
+        "name:tr": "Füze Atışı Raporu",
+        "description:tr": "Bu bölgeden füze atıldığına dair rapor",
+        "name:ckb": "ڕاپۆرتی تەقاندنی مووشەک",
+        "description:ckb": "ڕاپۆرتی تەقاندنی مووشەک لەم ناوچەیە",
+        "id": "MzY6MzJiMWIzZWQzY2I5",
+        "publicId": "MzY6MzJiMWIzZWQzY2I5",
+        "sourceId": "32b1b3ed3cb9",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:13:13.489Z",
+        "updatedAt": "2026-11-30T23:13:23.300Z"
+      }
     }
   ],
   "metadata": {
-    "total": 354,
+    "total": 357,
     "layerId": 36,
     "clustered": false,
     "simplified": false

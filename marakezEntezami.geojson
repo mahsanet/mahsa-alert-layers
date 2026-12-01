@@ -266580,10 +266580,59 @@
         "createdAt": "2026-11-29T20:36:28.968Z",
         "updatedAt": "2026-11-29T20:36:28.968Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118774,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.57899398477937,
+          35.43501697611042
+        ]
+      },
+      "properties": {
+        "name:fa": "کلانتری قرچک",
+        "description": "محل جدید کلانتری قرچک",
+        "date": 1796078616,
+        "city": "قرچک",
+        "province": "استان تهران",
+        "name:en": "Qarchak Police Station",
+        "description:en": "New location of Qarchak Police Station",
+        "city:en": "Qarchak",
+        "province:en": "Tehran",
+        "name:he": "תחנת משטרת קרצ'ק",
+        "description:he": "המקום החדש של תחנת משטרת קרצ'ק",
+        "city:he": "קרצ'ק",
+        "province:he": "טהראן",
+        "name:tr": "Karakol Karçek",
+        "description:tr": "Karçek karakolunun yeni yeri",
+        "city:tr": "Karçek",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی پۆلیسی قەرچەک",
+        "description:ckb": "شوێنی نوێی بنکەی پۆلیسی قەرچەک",
+        "city:ckb": "قەرچەک",
+        "province:ckb": "تاران",
+        "name:ar": "مركز شرطة قرجك",
+        "description:ar": "الموقع الجديد لمركز شرطة قرجك",
+        "city:ar": "قرجك",
+        "province:ar": "طهران",
+        "id": "Mzo5N2RiY2ExYWRmYTc",
+        "publicId": "Mzo5N2RiY2ExYWRmYTc",
+        "sourceId": "97dbca1adfa7",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:09:49.952Z",
+        "updatedAt": "2026-11-30T23:09:56.387Z"
+      }
     }
   ],
   "metadata": {
-    "total": 6118,
+    "total": 6119,
     "layerId": 3,
     "clustered": false,
     "simplified": false

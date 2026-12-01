@@ -23319,10 +23319,60 @@
         "createdAt": "2026-11-29T20:40:24.128Z",
         "updatedAt": "2026-11-29T20:40:24.128Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118701,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.46934324502945,
+          28.882229575501185
+        ]
+      },
+      "properties": {
+        "name:fa": "سایت موشکی جهادآباد",
+        "description": "محل شلیک موشک و خروج لانچر، معروف به سایت موشکی جهادآباد",
+        "date": 1793532261,
+        "city": "شهرستان فیروزآباد",
+        "province": "استان فارس",
+        "sources": "",
+        "name:en": "Jahadabad Missile Site",
+        "description:en": "Missile launch site and launcher exit point, known as the Jahadabad missile site",
+        "city:en": "Firoozabad County",
+        "province:en": "Fars",
+        "name:ar": "موقع جهاد أباد الصاروخي",
+        "description:ar": "موقع إطلاق الصواريخ وخروج منصات الإطلاق، المعروف بموقع جهاد أباد الصاروخي.",
+        "city:ar": "مقاطعة فيروز أباد",
+        "province:ar": "فارس",
+        "name:he": "אתר הטילים ג'האד-אבאד",
+        "description:he": "אתר שיגור טילים ויציאת משגרים, הידוע כאתר הטילים ג'האד-אבאד",
+        "city:he": "מחוז פירוז-אבאד",
+        "province:he": "פארס",
+        "name:tr": "Cihatabat Füze Üssü",
+        "description:tr": "Füze atış ve fırlatıcı çıkış yeri, Cihatabat Füze Üssü olarak bilinir",
+        "city:tr": "Firuzabad",
+        "province:tr": "Fars",
+        "name:ckb": "وێستگەی مووشەکی جەهادئاباد",
+        "description:ckb": "شوێنی هاویشتنی مووشەک و دەرچوونی لانچەر، کە بە وێستگەی مووشەکی جەهادئاباد ناسراوە",
+        "city:ckb": "شارستانی فیروزئاباد",
+        "province:ckb": "فارس",
+        "id": "NzpjNDQ3NDEwNzgzM2Y",
+        "publicId": "NzpjNDQ3NDEwNzgzM2Y",
+        "sourceId": "c4474107833f",
+        "layerId": 7,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T06:04:24.924Z",
+        "updatedAt": "2026-11-30T06:04:24.924Z"
+      }
     }
   ],
   "metadata": {
-    "total": 219,
+    "total": 220,
     "layerId": 7,
     "clustered": false,
     "simplified": false

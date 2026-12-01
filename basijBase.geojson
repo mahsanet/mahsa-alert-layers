@@ -107399,10 +107399,150 @@
         "createdAt": "2026-11-24T01:11:32.653Z",
         "updatedAt": "2026-11-24T01:11:36.803Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118775,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.58450416384335,
+          35.40580096717184
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج",
+        "date": 1796078212,
+        "city": "باقرآباد",
+        "province": "استان تهران",
+        "name:en": "Basij Base",
+        "description:en": "Basij Base",
+        "city:en": "Baqerabad",
+        "province:en": "Tehran",
+        "name:ar": "قاعدة البسيج",
+        "description:ar": "قاعدة البسيج",
+        "city:ar": "باقر أباد",
+        "province:ar": "طهران",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג'",
+        "city:he": "באקר-אבאד",
+        "province:he": "טהראן",
+        "name:tr": "Besic Üssü",
+        "description:tr": "Besic üssü",
+        "city:tr": "Bakıravat",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج",
+        "city:ckb": "باقڕاوا",
+        "province:ckb": "تاران",
+        "id": "MTo2ZDM0MTExM2JjMmQ",
+        "publicId": "MTo2ZDM0MTExM2JjMmQ",
+        "sourceId": "6d341113bc2d",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:11:36.396Z",
+        "updatedAt": "2026-11-30T23:11:42.146Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118778,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.588493064045906,
+          35.408314287510166
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج",
+        "date": 1796078133,
+        "city": "باقرآباد",
+        "province": "استان تهران",
+        "name:en": "Basij Base",
+        "description:en": "Basij Base",
+        "city:en": "Baqerabad",
+        "province:en": "Tehran",
+        "name:ar": "قاعدة بسيج",
+        "description:ar": "قاعدة بسيج",
+        "city:ar": "باقر آباد",
+        "province:ar": "طهران",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג'",
+        "city:he": "באקר-אבאד",
+        "province:he": "טהראן",
+        "name:tr": "Besic Üssü",
+        "description:tr": "Besic üssü",
+        "city:tr": "Bakıravat",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج",
+        "city:ckb": "باقراوا",
+        "province:ckb": "تاران",
+        "id": "MTo5ZjdiZGU2NWE3Njc",
+        "publicId": "MTo5ZjdiZGU2NWE3Njc",
+        "sourceId": "9f7bde65a767",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:14:10.934Z",
+        "updatedAt": "2026-11-30T23:14:10.934Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118779,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.58918386677698,
+          35.40647895005061
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج و دفتر اطلاعات داخل مسجد جامع باقرآباد",
+        "date": 1796078082,
+        "city": "",
+        "province": "",
+        "name:en": "Basij Base",
+        "description:en": "Basij base and intelligence office inside the Baqerabad Jameh Mosque",
+        "name:ar": "قاعدة التعبئة (البسيج)",
+        "description:ar": "قاعدة التعبئة (البسيج) ومكتب المعلومات داخل المسجد الجامع في باقر آباد",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג' ומשרד המודיעין בתוך המסגד המרכזי (מסג'ד-ה ג'אמע) בבאקראבאד",
+        "name:tr": "Besic Üssü",
+        "description:tr": "Bakıravat Merkez Camii içindeki Besic üssü ve istihbarat bürosu",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج و دۆفەری زانیاری لە ناو مزگەوتی جامیعی باقرئاوا",
+        "id": "MTo3N2I0MWVhNzUxNmE",
+        "publicId": "MTo3N2I0MWVhNzUxNmE",
+        "sourceId": "77b41ea7516a",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-11-30T23:14:50.324Z",
+        "updatedAt": "2026-11-30T23:15:00.077Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2410,
+    "total": 2413,
     "layerId": 1,
     "clustered": false,
     "simplified": false
