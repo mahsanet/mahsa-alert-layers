@@ -92826,48 +92826,6 @@
     },
     {
       "type": "Feature",
-      "id": 54573,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          48.776722,
-          36.9958532
-        ]
-      },
-      "properties": {
-        "id": "MzE6MjIxNA",
-        "city": "چورزق",
-        "name:fa": "خانه بهداشت و سلامت",
-        "province": "استان زنجان",
-        "name:en": "Health and Wellness House",
-        "city:en": "Chorzaq",
-        "province:en": "Zanjan",
-        "name:ar": "بيت الصحة والسلامة",
-        "city:ar": "جورزق",
-        "province:ar": "زنجان",
-        "name:tr": "Sağlık ve Hijyen Evi",
-        "city:tr": "Çorzeq",
-        "province:tr": "Zencan",
-        "name:he": "בית בריאות ורווחה",
-        "city:he": "צ'ורזק",
-        "province:he": "זנג'אן",
-        "name:ckb": "ماڵی تەندروستی و سەلامەتی",
-        "city:ckb": "چوورزەق",
-        "province:ckb": "زەنجان",
-        "publicId": "MzE6MjIxNA",
-        "sourceId": "2214",
-        "layerId": 31,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-11T20:58:13.064Z",
-        "updatedAt": "2026-03-11T20:58:13.064Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 54574,
       "geometry": {
         "type": "Point",
@@ -288039,7 +287997,7 @@
     }
   ],
   "metadata": {
-    "total": 6866,
+    "total": 6865,
     "layerId": 31,
     "clustered": false,
     "simplified": false

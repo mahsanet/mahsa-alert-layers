@@ -12269,55 +12269,6 @@
     },
     {
       "type": "Feature",
-      "id": 96175,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          52.053702771663666,
-          31.706611205414447
-        ]
-      },
-      "properties": {
-        "name:fa": "ایست بازرسی پلیس راه",
-        "city": "شهرستان شهرضا",
-        "province": "استان اصفهان",
-        "date": 1792162439,
-        "description": "ایست پلیس راه و بازرسی ماشین سنگین در دهستان اسفرجان بخش مرکزی شهرضا",
-        "sources": "",
-        "name:en": "Road Police Checkpoint",
-        "description:en": "Traffic police stop and heavy vehicle inspection station in Esfarjan Rural District, Central District of Shahreza.",
-        "city:en": "Shahreza County",
-        "province:en": "Isfahan",
-        "name:ar": "نقطة تفتيش شرطة الطرق",
-        "description:ar": "نقطة شرطة الطرق وتفتيش الشاحنات الثقيلة في قسم اسفرجان الريفي بالناحية المركزية لقضاء شهرضا.",
-        "city:ar": "مقاطعة شهرضا",
-        "province:ar": "أصفهان",
-        "name:he": "מחסום משטרת הדרכים",
-        "description:he": "עמדת משטרת הדרכים ובידוק רכב כבד במועצה האזורית אספרג'אן, המחוז המרכזי של שהרזא",
-        "province:he": "אספהאן",
-        "name:tr": "Trafik Polisi Kontrol Noktası",
-        "description:tr": "Şahreza ilçesi Merkez nahiyesine bağlı Esfercan beldesinde otoyol polisi ve ağır vasıta denetim noktası.",
-        "city:tr": "Şahreza İlçesi",
-        "province:tr": "İsfahan",
-        "name:ckb": "بازگەی پشکنینی پۆلیسی ڕێگاوبان",
-        "description:ckb": "بازگەی پۆلیسی ڕێگاوبان و پشکنینی ئۆتۆمبێلی قورس لە دێستانی ئیسفەرجان لە بەشی ناوەندیی شەهرەزا.",
-        "city:ckb": "شارستانی شەهرەزا",
-        "province:ckb": "ئەسفەھان",
-        "id": "Mzk6MjgyNDVjYTc4ZTA2",
-        "publicId": "Mzk6MjgyNDVjYTc4ZTA2",
-        "sourceId": "28245ca78e06",
-        "layerId": 39,
-        "type": "event",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": "not-verified",
-        "expirationDate": null,
-        "createdAt": "2026-10-17T10:57:35.553Z",
-        "updatedAt": "2026-10-17T10:57:35.553Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 96184,
       "geometry": {
         "type": "Point",
@@ -14950,6 +14901,56 @@
         "expirationDate": null,
         "createdAt": "2026-11-29T20:20:22.877Z",
         "updatedAt": "2026-11-29T20:20:22.877Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118837,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.05369623377919,
+          31.706917691336926
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "شهرستان شهرضا",
+        "province": "استان اصفهان",
+        "date": 1796164372,
+        "description": "ایجاد مزاحمت برای شهروندان",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "Creating harassment for citizens",
+        "city:en": "Shahreza County",
+        "province:en": "Isfahan",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "مضايقة المواطنين",
+        "city:ar": "شهرضا",
+        "province:ar": "أصفهان",
+        "name:he": "מחסום בדיקה",
+        "description:he": "הטרדת אזרחים",
+        "city:he": "שהרזא",
+        "province:he": "אספהאן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Vatandaşlar için taciz oluşturulması",
+        "city:tr": "Şehriza",
+        "province:tr": "İsfahan",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "دروستکردنی بێزاری بۆ هاووڵاتییان",
+        "city:ckb": "شارستانی شەهرەزا",
+        "province:ckb": "ئەسفەھان",
+        "id": "Mzk6ZDM3NmE2NTA4MjBm",
+        "publicId": "Mzk6ZDM3NmE2NTA4MjBm",
+        "sourceId": "d376a650820f",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-01T23:17:30.905Z",
+        "updatedAt": "2026-12-01T23:17:36.842Z"
       }
     }
   ],

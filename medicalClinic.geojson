@@ -189100,48 +189100,6 @@
     },
     {
       "type": "Feature",
-      "id": 80540,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          48.7793948,
-          36.9905146
-        ]
-      },
-      "properties": {
-        "id": "MjY6NDUxNw",
-        "city": "شهرستان طارم",
-        "name:fa": "کلینیک شبانه روزی",
-        "province": "استان زنجان",
-        "name:en": "24-Hour Clinic",
-        "city:en": "Tarom County",
-        "province:en": "Zanjan",
-        "name:ar": "عيادة تعمل على مدار 24 ساعة",
-        "city:ar": "مقاطعة طارم",
-        "province:ar": "زنجان",
-        "name:he": "מרפאה 24/7",
-        "city:he": "נפת טארם",
-        "province:he": "זנג'אן",
-        "name:tr": "24 Saat Açık Klinik",
-        "city:tr": "Tarem İlçesi",
-        "province:tr": "Zencan",
-        "name:ckb": "کڵینیکی شەوانەڕۆژی",
-        "city:ckb": "شارستانی تارم",
-        "province:ckb": "زەنجان",
-        "publicId": "MjY6NDUxNw",
-        "sourceId": "4517",
-        "layerId": 26,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-11T20:59:18.567Z",
-        "updatedAt": "2026-03-11T20:59:18.567Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 80541,
       "geometry": {
         "type": "Point",
@@ -230239,7 +230197,7 @@
     }
   ],
   "metadata": {
-    "total": 5489,
+    "total": 5488,
     "layerId": 26,
     "clustered": false,
     "simplified": false

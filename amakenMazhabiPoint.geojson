@@ -255488,10 +255488,113 @@
         "createdAt": "2026-11-30T23:15:14.901Z",
         "updatedAt": "2026-11-30T23:15:14.901Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118839,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.36670419226667,
+          35.65966383796432
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد - ابوذر شرقی",
+        "description": "مخبرهای محله‌های اطراف و هواداران رژیم حضور فعالانه در این مسجد دارند.",
+        "date": 1796166787,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Mosque - Eastern Abuzar",
+        "description:en": "Informers from surrounding neighborhoods and regime supporters have an active presence in this mosque.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مسجد أبو ذر الشرقي",
+        "description:ar": "يتواجد مخبرو الأحياء المجاورة ومؤيدو النظام بفعالية في هذا المسجد.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מסגד - אבוזר המזרחי",
+        "description:he": "מודיעים מהשכונות המסביבות ותומכי המשטר פעילים באופן פעיל במסגד זה.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Cami - Doğu Ebuşer",
+        "description:tr": "Çevredeki mahallelerin muhbirleri ve rejim yanlıları bu camide aktif olarak yer almaktadır.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "مزگەوت - ئەبووزەری ڕۆژهەڵات",
+        "description:ckb": "مخبرەکانی گەڕەکە دەوروبەرەکان و لایەنگرانی رژێم بوونی کارایان لەم مزگەوتەدا هەیە.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDpmOTk3M2QwZmM3NzY",
+        "publicId": "NDpmOTk3M2QwZmM3NzY",
+        "sourceId": "f9973d0fc776",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-01T23:19:14.448Z",
+        "updatedAt": "2026-12-01T23:19:19.611Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138543,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.52062904959476,
+              35.7967968767323
+            ],
+            [
+              51.520785391989165,
+              35.79672467990555
+            ],
+            [
+              51.52095754429149,
+              35.79696074428705
+            ],
+            [
+              51.5207906619579,
+              35.79703579076444
+            ],
+            [
+              51.52062904959476,
+              35.7967968767323
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد",
+        "description": "",
+        "date": "",
+        "city": "",
+        "province": "",
+        "name:en": "Mosque",
+        "name:ar": "مسجد",
+        "name:he": "מסגד",
+        "name:tr": "Cami",
+        "name:ckb": "مزگەوت",
+        "id": "NDpiZDU0N2NhNTg3YmQ",
+        "publicId": "NDpiZDU0N2NhNTg3YmQ",
+        "sourceId": "bd547ca587bd",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-02T00:04:10.670Z",
+        "updatedAt": "2026-12-02T00:04:10.670Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5869,
+    "total": 5871,
     "layerId": 4,
     "clustered": false,
     "simplified": false

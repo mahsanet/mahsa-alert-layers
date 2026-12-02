@@ -820020,10 +820020,51 @@
         "createdAt": "2026-11-23T08:53:20.535Z",
         "updatedAt": "2026-11-23T08:53:20.535Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118828,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.65268989279866,
+          32.628209438162884
+        ]
+      },
+      "properties": {
+        "name:fa": "دوربین نظارتی",
+        "lastReport": "",
+        "date": 1796109574,
+        "addressDescription": "",
+        "description": "دوربین پانورامای اطلاعات در محدوده محتشم کاشانی، جلفا، اصفهان",
+        "city": "",
+        "province": "",
+        "name:en": "Surveillance Camera",
+        "description:en": "Information panorama camera in the Mohtasham Kashani area, Jolfa, Isfahan",
+        "name:ar": "كاميرا مراقبة",
+        "description:ar": "كاميرا بانورامية تابعة للاستخبارات في منطقة محتشم كاشاني، جلفا، أصفهان",
+        "name:he": "מצלמת אבטחה",
+        "description:he": "מצלמה פנורמית של משרד המודיעין באזור מוחתשם כאשאני, ג'ולפה, אספהאן",
+        "name:tr": "Gözetim Kamerası",
+        "description:tr": "İsfahan, Culfa, Mohteşem Kaşani sınırları içindeki istihbarat panoramik kamerası",
+        "name:ckb": "کامیرای چاودێری",
+        "description:ckb": "کامیرای پەنۆرامای زانیاری لە سنووری محتشم کاشانی، جۆلفا، اصفهان",
+        "id": "MjA6YmViY2EyNTY3ZWQ2",
+        "publicId": "MjA6YmViY2EyNTY3ZWQ2",
+        "sourceId": "bebca2567ed6",
+        "layerId": 20,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-01T20:46:31.232Z",
+        "updatedAt": "2026-12-01T20:46:31.232Z"
+      }
     }
   ],
   "metadata": {
-    "total": 18708,
+    "total": 18709,
     "layerId": 20,
     "clustered": false,
     "simplified": false

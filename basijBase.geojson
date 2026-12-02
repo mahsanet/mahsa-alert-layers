@@ -107539,10 +107539,130 @@
         "createdAt": "2026-11-30T23:14:50.324Z",
         "updatedAt": "2026-11-30T23:15:00.077Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118782,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.774591106921434,
+          36.99845966776245
+        ]
+      },
+      "properties": {
+        "name:fa": "حوزه مقاومت امام علی چورزق",
+        "unofficial_name:fa": "",
+        "description": "حوزه مقاومت امام علی شهر چورزق - پایگاه بسیج",
+        "date": 1796083507,
+        "city": "",
+        "province": "",
+        "name:en": "Imam Ali Churzavq Resistance Zone",
+        "description:en": "Imam Ali Resistance Zone of Churzavq City - Basij Base",
+        "name:ar": "منطقة مقاومة الإمام علي بتشورزق",
+        "description:ar": "منطقة مقاومة الإمام علي في مدينة تشورزق - قاعدة للبسيج",
+        "name:he": "אזור התנגדות אימאם עלי צ'ורזק",
+        "description:he": "אזור התנגדות אימאם עלי של העיר צ'ורזק - בסיס באסיג'",
+        "name:tr": "İmam Ali Çurzık Direniş Karargahı",
+        "description:tr": "Çurzık şehri İmam Ali Direniş Karargahı - Besic karargahı",
+        "name:ckb": "حەوزی بەرگریی ئیمام عەلی چوورزەق",
+        "description:ckb": "حەوزی بەرگریی ئیمام عەلی لە شاری چوورزەق - بنکەی بەسیج",
+        "id": "MToyNDBhYmU2OTgwODg",
+        "publicId": "MToyNDBhYmU2OTgwODg",
+        "sourceId": "240abe698088",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-01T05:16:10.065Z",
+        "updatedAt": "2026-12-01T05:16:10.065Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118838,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.14019314199686,
+          34.58340383948034
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج واقع در گلستان ۳، شهرک ولیعصر، بخش مرکزی شهرستان خواف",
+        "date": 1796160267,
+        "city": "",
+        "province": "",
+        "name:en": "Basij Base",
+        "description:en": "Basij base located on Golestan 3, Valiasr township, central district of Khaf County",
+        "name:ar": "قاعدة التعبئة (البسيج)",
+        "description:ar": "قاعدة التعبئة (البسيج) الواقعة في شارع جولستان 3، بلدة ولي عصر، الجزء المركزي من مقاطعة خواف",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג' הממוקם בגולסטאן 3, שיהראכ-ה ואליאסר, המגזר המרכזי של מחוז ח'וואף",
+        "name:tr": "Besih Üssü",
+        "description:tr": "Haf şehristanı Merkez ilçesi Veliasr şehri Gülistan 3'te bulunan Besih üssü",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج کە دەكەوێتە گوڵستان ٣، شارۆچکەی وەلیعەسر، بەشی ناوەندیی شارستانی خواف",
+        "id": "MTpmNTNkNGQxMWM5Zjc",
+        "publicId": "MTpmNTNkNGQxMWM5Zjc",
+        "sourceId": "f53d4d11c9f7",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-01T23:18:46.261Z",
+        "updatedAt": "2026-12-01T23:18:46.261Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138542,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.520764376536704,
+          35.796740802149955
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "مسجد حکومتی و بسیج و محل برنامه‌ریزی تجمعات حکومتی",
+        "date": 1796169597,
+        "city": "",
+        "province": "",
+        "name:en": "Basij Base",
+        "description:en": "Government-run mosque and Basij base, and the planning location for government gatherings",
+        "name:ar": "قاعدة التعبئة (البسيج)",
+        "description:ar": "مسجد حكومي ومقر للتعبئة (البسيج) وموقع للتخطيط للتجمعات الحكومية.",
+        "name:he": "בסיס באסיג'",
+        "description:he": "מסגד ממשלתי ובאסיג', ומקום לתכנון התכנסויות ממשלתיות",
+        "name:tr": "Besih Üssü",
+        "description:tr": "Hükümet camisi, besih ve hükümet yanlısı mitinglerin planlandığı yer",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "مزگەوتی حکوومەتی و بسیج و شوێنی پلاندانانی کۆبوونەوە حکوومەتییەکان",
+        "id": "MTpmZGM2ZWY0M2I0MGY",
+        "publicId": "MTpmZGM2ZWY0M2I0MGY",
+        "sourceId": "fdc6ef43b40f",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-02T00:03:43.874Z",
+        "updatedAt": "2026-12-02T00:03:52.111Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2413,
+    "total": 2416,
     "layerId": 1,
     "clustered": false,
     "simplified": false

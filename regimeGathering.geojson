@@ -25051,10 +25051,190 @@
         "createdAt": "2026-11-30T23:07:36.518Z",
         "updatedAt": "2026-11-30T23:07:36.518Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118830,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.00310417206941,
+          36.30929904122755
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای حکومتی",
+        "city": "قزوین",
+        "province": "استان قزوین",
+        "date": 1796105801,
+        "description": "محل برگزاری تجمعات حکومتی",
+        "sources": "",
+        "name:en": "Gathering of government forces",
+        "description:en": "Location for holding government gatherings",
+        "city:en": "Qazvin",
+        "province:en": "Qazvin",
+        "name:ar": "تجمع القوات الحكومية",
+        "description:ar": "مكان انعقاد التجمعات الحكومية",
+        "city:ar": "قزوين",
+        "province:ar": "قزوين",
+        "name:he": "התכנסות כוחות השלטון",
+        "description:he": "מקום קיומן של התכנסויות שלטוניות",
+        "city:he": "קזווין",
+        "province:he": "קזווין",
+        "name:tr": "Hükümet güçlerinin toplanması",
+        "description:tr": "Hükümet yanlısı toplanmaların düzenlendiği yer",
+        "city:tr": "Kazvin",
+        "province:tr": "Kazvin",
+        "name:ckb": "کۆوبوونەوەی هێزە حکومییەکان",
+        "description:ckb": "شوێنی بەڕێوەچوونی کۆوبوونەوە حکومییەکان",
+        "city:ckb": "قەزوین",
+        "province:ckb": "قەزوین",
+        "id": "NDA6MWJiYTJjNTU3Yzk1",
+        "publicId": "NDA6MWJiYTJjNTU3Yzk1",
+        "sourceId": "1bba2c557c95",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-01T20:51:25.611Z",
+        "updatedAt": "2026-12-01T20:51:31.466Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118836,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.37652847915888,
+          35.6601467787974
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع حامیان رژیم",
+        "city": "",
+        "province": "",
+        "date": 1796166568,
+        "description": "ایجاد محل تجمع برای حامیان رژیم و برگزاری تجمعات شبانه در این محدوده با تغییرات ایجاد شده در میدان و مسیر.",
+        "sources": "",
+        "name:en": "Pro-regime supporters gathering",
+        "description:en": "Creation of a gathering place for pro-regime supporters and the holding of nighttime gatherings in this area with changes made to the square and the route.",
+        "name:ar": "تجمع مؤيدي النظام",
+        "description:ar": "إنشاء موقع تجمع لمؤيدي النظام وعقد تجمعات ليلية في هذه المنطقة مع التغييرات المحدثة في الميدان والمسار.",
+        "name:he": "עצרת תומכי המשטר",
+        "description:he": "הקמת מקום כינוס לתומכי המשטר וקיום עצרות לילה באזור זה, בעקבות השינויים שבוצעו בכיכר ובמסלול.",
+        "name:tr": "Rejim Yandaşlarının Toplanması",
+        "description:tr": "Meydan ve güzergahta yapılan değişikliklerle birlikte bu bölgede rejim yandaşları için toplanma yeri oluşturulması ve gece mitingleri düzenlenmesi.",
+        "name:ckb": "کۆبوونەوەی لایەنگرانی رژێم",
+        "description:ckb": "دروستکردنی شوێنی کۆبوونەوە بۆ لایەنگرانی رژێم و بەڕێوەچوونی کۆبوونەوەی شەوانە لەم سنوورەدا لەگەڵ گۆڕانکارییە دروستکراوەکان لە گۆڕەپانەکە و ڕێڕەوەکەدا.",
+        "id": "NDA6ZDlhNDk5ZDRkYjJj",
+        "publicId": "NDA6ZDlhNDk5ZDRkYjJj",
+        "sourceId": "d9a499d4db2c",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-01T23:16:27.046Z",
+        "updatedAt": "2026-12-01T23:16:27.046Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 118841,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3625605404377,
+          35.657645623371025
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای حکومتی",
+        "city": "",
+        "province": "",
+        "date": 1796167001,
+        "description": "میدان ابوذر یکی از مراکز اصلی تجمعات شبانه رژیم می‌باشد. اغلب زمان‌ها این میدان و خیابان‌های اطراف برای تجمعات شبانه بسته می‌شوند.",
+        "sources": "",
+        "name:en": "Gathering of government forces",
+        "description:en": "Abuzar Square is one of the main centers for the regime's nightly gatherings. Most of the time, this square and the surrounding streets are closed for nightly gatherings.",
+        "name:ar": "تجمع قوات النظام",
+        "description:ar": "يعد ميدان أبو ذر أحد المراكز الرئيسية لتجمعات النظام الليلية. في معظم الأوقات، يُغلق هذا الميدان والشوارع المحيطة به من أجل التجمعات الليلية.",
+        "name:he": "התקהלות כוחות הממשל",
+        "description:he": "כיכר אבוזר היא אחד המרכזים העיקריים של התקהלויות הלילה של המשטר. ברוב הזמנים כיכר זו והרחובות המסביב לה נחסמים עבור התקהלויות הלילה.",
+        "name:tr": "Hükümet Güçlerinin Toplanması",
+        "description:tr": "Ebu Zer Meydanı, rejimin gece toplanmalarının ana merkezlerinden biridir. Çoğu zaman bu meydan ve çevresindeki sokaklar gece toplanmaları için kapatılmaktadır.",
+        "name:ckb": "کۆبوونەوەی هێزەکانی حکوومەت",
+        "description:ckb": "گۆڕەپانی ئەبووزەر یەکێکە لە ناوەندە سەرەکییەکانی کۆبوونەوە شەوانەکانی ڕژێم. لە زۆربەی کاتەکاندا ئەم گۆڕەپانە و شەقامەکانی دەوروبەری بۆ کۆبوونەوە شەوانەکان داخراون.",
+        "id": "NDA6YjQyYWZlNDI3YTAw",
+        "publicId": "NDA6YjQyYWZlNDI3YTAw",
+        "sourceId": "b42afe427a00",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-01T23:22:54.703Z",
+        "updatedAt": "2026-12-01T23:22:54.703Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138544,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.52163330465555,
+          35.79943973388539
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای حکومتی",
+        "city": "تجریش",
+        "province": "استان تهران",
+        "date": 1796169970,
+        "description": "محل تجمع طرفداران حکومت و بسیجیان در میدان جنگلبان (قائم) تهران",
+        "sources": "",
+        "name:en": "Gathering of government forces",
+        "description:en": "Gathering location of government supporters and Basijis in Jangalban (Ghaem) Square, Tehran",
+        "city:en": "Tajrish",
+        "province:en": "Tehran",
+        "name:ar": "تجمع القوات الحكومية",
+        "description:ar": "مكان تجمع مؤيدي الحكومة وعناصر البسيج في ميدان جانكلبان (قائم) في طهران",
+        "city:ar": "تجريش",
+        "province:ar": "طهران",
+        "name:he": "התכנסות כוחות השלטון",
+        "description:he": "מקום התכנסות של תומכי המשטר ואנשי הבסיג' בכיכר ג'נגלבאן (קאם) בטהראן",
+        "city:he": "תג'ריש",
+        "province:he": "טהראן",
+        "name:tr": "Hükümet güçlerinin toplanması",
+        "description:tr": "Tahran'daki Ormancı (Kaim) Meydanı'nda hükümet yanlıları ve Besicilerin toplanma yeri",
+        "city:tr": "Tecriş",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆوبوونەوەی هێزە حکومییەکان",
+        "description:ckb": "شوێنی کۆوبوونەوەی لایەنگرانی حکومت و بەسیجییەکان لە گۆڕەپانی جەنگەڵبان (قایم) لە تاران",
+        "city:ckb": "تەجریش",
+        "province:ckb": "تاران",
+        "id": "NDA6OWM5ZjQ1NDYxMjE0",
+        "publicId": "NDA6OWM5ZjQ1NDYxMjE0",
+        "sourceId": "9c9f45461214",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-02T00:06:50.149Z",
+        "updatedAt": "2026-12-02T00:06:50.149Z"
+      }
     }
   ],
   "metadata": {
-    "total": 510,
+    "total": 514,
     "layerId": 40,
     "clustered": false,
     "simplified": false

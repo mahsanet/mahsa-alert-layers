@@ -125098,10 +125098,98 @@
         "createdAt": "2026-11-29T20:37:35.738Z",
         "updatedAt": "2026-11-29T20:37:35.738Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 118783,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48.773755420962715,
+              36.9982344378664
+            ],
+            [
+              48.774086889150624,
+              36.998397704067486
+            ],
+            [
+              48.77427886447606,
+              36.998468305559356
+            ],
+            [
+              48.774552325731975,
+              36.99825319143481
+            ],
+            [
+              48.774575804728414,
+              36.99820465277881
+            ],
+            [
+              48.774506748856226,
+              36.99817376452684
+            ],
+            [
+              48.77440040281226,
+              36.998061242932806
+            ],
+            [
+              48.774194616311576,
+              36.998159423549055
+            ],
+            [
+              48.77417944395572,
+              36.99814370000034
+            ],
+            [
+              48.7737793694472,
+              36.99820535327878
+            ],
+            [
+              48.773755420962715,
+              36.9982344378664
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "بخشداری چورزق",
+        "description": "",
+        "date": "",
+        "city": "چورزق",
+        "province": "استان زنجان",
+        "name:en": "Chuzaragh District Bakhshdari",
+        "city:en": "Chuzaragh",
+        "province:en": "Zanjan",
+        "name:ar": "مبنى ناحية تشورزق",
+        "city:ar": "تشورزق",
+        "province:ar": "زنجان",
+        "name:he": "משרד מושל נפת צ'ורזק",
+        "city:he": "צ'ורזק",
+        "province:he": "זנג'אן",
+        "name:tr": "Çorzuk Bahrdarlığı",
+        "city:tr": "Çorzuk",
+        "province:tr": "Zencan",
+        "name:ckb": "بەرێوەبەرایەتیی بخشداریی چۆرەزق",
+        "city:ckb": "چۆرەزق",
+        "province:ckb": "زەنجان",
+        "id": "MTc6ZjQ1MDRhZDVhNjYz",
+        "publicId": "MTc6ZjQ1MDRhZDVhNjYz",
+        "sourceId": "f4504ad5a663",
+        "layerId": 17,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-01T05:17:04.016Z",
+        "updatedAt": "2026-12-01T05:17:04.016Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2461,
+    "total": 2462,
     "layerId": 17,
     "clustered": false,
     "simplified": false
