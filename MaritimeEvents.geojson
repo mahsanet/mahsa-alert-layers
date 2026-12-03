@@ -7627,10 +7627,65 @@
         "createdAt": "2026-11-30T14:36:49.971Z",
         "updatedAt": "2026-11-30T14:36:49.971Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138557,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.483333333333334,
+          26.566666666666666
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · تنگه هرمز",
+        "description": "گزارش تأییدشده‌ای از وقوع یک حادثه مربوط به یک نفتکش حمل گاز طبیعی مایع (LNG) دریافت شده است که در حال عبور به سمت بیرون از تنگه هرمز، مورد اصابت یک پرتابه ناشناس قرار گرفته است. گزارش شده که خدمه در سلامت هستند. ارزیابی خسارت و تأثیرات محیط زیستی در حال حاضر مشخص نیست.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1796216400,
+        "area": "تنگه هرمز",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Strait of Hormuz",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "مضيق هرمز",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "מצר הורמוז",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Hürmüz Boğazı",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "گەرووی هورمز",
+        "name:en": "Maritime Report · Attack · Strait of Hormuz",
+        "description:en": "A confirmed report has been received regarding an incident involving a liquefied natural gas (LNG) tanker that was struck by an unknown projectile while transiting outward through the Strait of Hormuz. It is reported that the crew are safe. Damage assessment and environmental impacts are currently unclear.",
+        "name:ar": "تقرير بحري · هجوم · مضيق هرمز",
+        "description:ar": "تم تلقي تقرير مؤكد يفيد بوقوع حادث يتعلق بناقلة غاز طبيعي مسال (LNG) تعرضت لإصابة بمقذوف مجهول أثناء عبورها إلى خارج مضيق هرمز. وأفادت التقارير بأن الطاقم بخير وبصحة جيدة. وتقييم الأضرار والآثار البيئية غير معروف حالياً.",
+        "name:he": "דיווח ימי · תקיפה · מצר הורמוז",
+        "description:he": "התקבל דיווח מאומת על אירוע המעורב בו מכלית גז טבעי נוזלי (LNG), שנפגעה מקציע בלתי מזוהה בעת שהיתה בדרכה אל מחוץ למצר הורמוז. דווח כי אנשי הצוות בריאים ושלמים. הערכת הנזק וההשלכות הסביבתיות אינה ידועה כעת.",
+        "name:tr": "Deniz Raporu · Saldırı · Hürmüz Boğazı",
+        "description:tr": "Hürmüz Boğazı'ndan dışarı doğru seyir halindeyken kimliği belirsiz bir merminin isabet ettiği sıvılaştırılmış doğal gaz (LNG) taşıyan bir tankerle ilgili bir olayın meydana geldiğine dair doğrulanmış bir rapor alınmıştır. Mürettebatın iyi durumda olduğu bildirilmiştir. Hasar ve çevresel etki değerlendirmesi şu anda bilinmemektedir.",
+        "name:ckb": "ڕاپۆڕتی دەریایی · هێرش · تەنگەی هۆرمۆز",
+        "description:ckb": "ڕاپۆڕتێکی پەسەندکراو لە ڕوودانی رووداوێک سەبارەت بە نەوتکێشێکی هەڵگری گازی سروشتیی شل (LNG) پێگەیشتووە کە لە کاتی پەڕینەوە بە ئاراستەی دەرچوون لە تەنگەی هۆرمۆز، کەوتووەتە بەر پەلاماری مووشەکێکی نەناسراو. ڕاگەیەندراوە کە تاقمەکە لە تەندروستیدان. هەڵسەنگاندنی زیانەکان و کاریگەرییە ژینگەییەکان لە ئێستادا دیار نییە.",
+        "id": "Mzc6bWFyLTIyOQ",
+        "publicId": "Mzc6bWFyLTIyOQ",
+        "sourceId": "mar-229",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-02T13:33:01.328Z",
+        "updatedAt": "2026-12-02T13:33:01.328Z"
+      }
     }
   ],
   "metadata": {
-    "total": 126,
+    "total": 127,
     "layerId": 37,
     "clustered": false,
     "simplified": false

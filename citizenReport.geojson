@@ -17657,10 +17657,50 @@
         "createdAt": "2026-12-01T23:22:22.381Z",
         "updatedAt": "2026-12-01T23:22:27.098Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138546,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.91735394953463,
+          35.82307916210486
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش فعالیت پدافندی",
+        "city": "",
+        "province": "",
+        "date": 1796182481,
+        "description": "بر اساس گزارش، در بامداد ۱۱ آذر ۱۴۰۵، بین ساعت ۳ تا ۴:۳۰ صبح، صدای پهپاد همراه با فعالیت احتمالی پدافند هوایی و شلیک‌های مداوم شنیده شده است. صحت این گزارش تاکنون تأیید نشده است.",
+        "sources": "",
+        "name:en": "Air Defense Activity Report",
+        "description:en": "According to the report, in the early morning of December 1, 2026, between 3:00 and 4:30 AM, the sound of a drone along with possible air defense activity and continuous gunfire was heard. The accuracy of this report has not been confirmed so far.",
+        "name:ar": "تقرير عن نشاط الدفاع الجوي",
+        "description:ar": "بحسب التقرير، في فجر 11 ديسمبر 2026، بين الساعة 3 و4:30 صباحاً، سُمِع صوت طائرة مسيرة مصحوباً بنشاط محتمل للدفاع الجوي وإطلاق نار مستمر. لم يتم التأكد من صحة هذا التقرير حتى الآن.",
+        "name:he": "דיווח על פעילות הגנה אווירית",
+        "description:he": "על פי הדיווח, לפנות בוקר 1 בדצמבר 2026, בין השעות 3:00 ל-4:30 בבוקר, שנשמע צליל כטב\"ם בליווי פעילות אפשרית של הגנה אווירית וירי מתמשך. אמינות דיווח זה טרם אושרה.",
+        "name:tr": "Hava savunma faaliyet raporu",
+        "description:tr": "Rapora göre, 11 Aralık 2025 sabah erken saatlerde, saat 03:00 ile 04:30 arasında, olası hava savunma faaliyeti ve sürekli atışlarla birlikte dron sesi duyulmuştur. Bu raporun doğruluğu henüz teyit edilmemiştir.",
+        "name:ckb": "ڕاپۆرتی چالاکی بەرگری",
+        "description:ckb": "بەپێی ڕاپۆرت، لە بەیانی زوی ١١ی سەرماوەزی ١٤٠٥، لە نێوان کاتژمێر ٣ تا ٤:٣٠ی بەیانی، دەنگی فڕۆکەی بێفروکەوان لەگەڵ چالاکی ئەگەری بەرگری ئاسمانی و تەقەی بەردەوام بیستراوە. ڕاستی ئەم ڕاپۆرتە تا ئێستا پشتڕاست نەکراوەتەوە.",
+        "id": "MzY6Njc1MzhlNTYxNzE2",
+        "publicId": "MzY6Njc1MzhlNTYxNzE2",
+        "sourceId": "67538e561716",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-02T06:56:31.687Z",
+        "updatedAt": "2026-12-02T06:56:36.420Z"
+      }
     }
   ],
   "metadata": {
-    "total": 362,
+    "total": 363,
     "layerId": 36,
     "clustered": false,
     "simplified": false

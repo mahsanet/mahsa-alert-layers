@@ -14952,10 +14952,60 @@
         "createdAt": "2026-12-01T23:17:30.905Z",
         "updatedAt": "2026-12-01T23:17:36.842Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138589,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.39250600337982,
+          36.4679443925087
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "آمل",
+        "province": "استان مازندران",
+        "date": 1796221784,
+        "description": "حضور ماموران مسلح به کلاشینکف",
+        "sources": "",
+        "name:en": "Checkpost",
+        "description:en": "Presence of officers armed with Kalashnikovs",
+        "city:en": "Amol",
+        "province:en": "Mazandaran",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "وجود عناصر مسلح بأسلحة كلاشنكوف",
+        "city:ar": "آمل",
+        "province:ar": "مازندران",
+        "name:he": "מחסום בדיקה",
+        "description:he": "נוכחות של כוחות החמושים ברובי קלצ'ניקוב",
+        "city:he": "אמול",
+        "province:he": "מאזנדראן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Kalaşnikof silahlı memurların varlığı",
+        "city:tr": "Amol",
+        "province:tr": "Mazenderan",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "ئامادەبوونی مامۆرانی چەکدار بە کڵاشینکۆڤ",
+        "city:ckb": "ئامۆل",
+        "province:ckb": "مازەندەران",
+        "id": "Mzk6NGNiNTc2MjJhYWRk",
+        "publicId": "Mzk6NGNiNTc2MjJhYWRk",
+        "sourceId": "4cb57622aadd",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-02T20:36:32.962Z",
+        "updatedAt": "2026-12-02T20:37:17.833Z"
+      }
     }
   ],
   "metadata": {
-    "total": 307,
+    "total": 308,
     "layerId": 39,
     "clustered": false,
     "simplified": false
