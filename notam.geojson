@@ -1183,114 +1183,6 @@
     },
     {
       "type": "Feature",
-      "id": 118465,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              49.91667,
-              35.69722
-            ],
-            [
-              49.91667,
-              35.55417
-            ],
-            [
-              49.99583,
-              35.55556
-            ],
-            [
-              49.99583,
-              35.69861
-            ],
-            [
-              49.91667,
-              35.69722
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · بوئین‌زهرا (OID73)",
-        "description": "محدوده مشخص‌شده فعال شده است.",
-        "notamNumber": "A2667/26",
-        "fir": "منطقه پروازی تهران (ایران)",
-        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
-        "validFrom": "۱۴۰۵/۰۹/۰۷، ۰۸:۰۰",
-        "validTo": "۱۴۰۵/۰۹/۱۲، ۲۲:۰۰",
-        "shapeSource": "منطقه OID73 طبق AIP ایران",
-        "notamSource": "FAA NMS-API",
-        "date": 1795840200,
-        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
-        "areaCodes": "OID73",
-        "city": "شهرستان بوئین‌زهرا",
-        "province": "استان قزوین",
-        "fir:en": "Tehran FIR (Iran)",
-        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
-        "validFrom:en": "2026-11-28 08:00",
-        "validTo:en": "2026-12-03 22:00",
-        "flBand:en": "From ground level to unlimited",
-        "shapeSource:en": "Area OID73 per Iran AIP",
-        "fir:ar": "منطقة طيران طهران (إيران)",
-        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
-        "validFrom:ar": "2026-11-28 08:00",
-        "validTo:ar": "2026-12-03 22:00",
-        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
-        "shapeSource:ar": "المنطقة OID73 وفق AIP إيران",
-        "fir:he": "מרחב הטיסה טהראן (איראן)",
-        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
-        "validFrom:he": "2026-11-28 08:00",
-        "validTo:he": "2026-12-03 22:00",
-        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
-        "shapeSource:he": "אזור OID73 לפי AIP איראן",
-        "fir:tr": "Tahran uçuş bölgesi (İran)",
-        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
-        "validFrom:tr": "2026-11-28 08:00",
-        "validTo:tr": "2026-12-03 22:00",
-        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
-        "shapeSource:tr": "İran AIP'ye göre OID73 bölgesi",
-        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
-        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
-        "validFrom:ckb": "2026-11-28 08:00",
-        "validTo:ckb": "2026-12-03 22:00",
-        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
-        "shapeSource:ckb": "ناوچەی OID73 بەپێی AIP ئێران",
-        "name:en": "Aeronautical Notice · Airspace Restriction · Buin Zahra (OID73)",
-        "description:en": "The specified area has been activated.",
-        "city:en": "Buin Zahra County",
-        "province:en": "Qazvin",
-        "name:ar": "إشعار الطيران · قيود المجال الجوي · بوئين زهرا (OID73)",
-        "description:ar": "تم تفعيل المنطقة المحجوزة.",
-        "city:ar": "قضاء بوئين زهرا",
-        "province:ar": "قزوين",
-        "name:he": "הודעת תעופה · הגבלת מרחב אווירי · בואין זהרא (OID73)",
-        "description:he": "האזור המוגדר הופעל.",
-        "city:he": "מחוז בואין זהרא",
-        "province:he": "קזווין",
-        "name:tr": "Havacılık Bildirisi · Hava Sahası Kısıtlaması · Buin Zahra (OID73)",
-        "description:tr": "Belirtilen alan etkinleştirilmiştir.",
-        "city:tr": "Buin Zahra",
-        "province:tr": "Kazvin",
-        "name:ckb": "ئاگاداریی فڕۆکەوانی · سنووردارکردنی بۆشایی ئاسمانی · بوئین زهرا (OID73)",
-        "description:ckb": "ناوچەی دیاریکراو چالاک کراوە.",
-        "city:ckb": "بوئین زهرا",
-        "province:ckb": "قەزوین",
-        "id": "Mzg6bm90YW0tb2lpeC1hMjY2Ny0yNg",
-        "publicId": "Mzg6bm90YW0tb2lpeC1hMjY2Ny0yNg",
-        "sourceId": "notam-oiix-a2667-26",
-        "layerId": 38,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": "2026-12-03T18:30:00.000Z",
-        "createdAt": "2026-11-25T05:24:42.134Z",
-        "updatedAt": "2026-11-25T05:24:42.134Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 118472,
       "geometry": {
         "type": "Polygon",
@@ -2154,7 +2046,7 @@
     }
   ],
   "metadata": {
-    "total": 13,
+    "total": 12,
     "layerId": 38,
     "clustered": false,
     "simplified": false
