@@ -255591,10 +255591,600 @@
         "createdAt": "2026-12-02T00:04:10.670Z",
         "updatedAt": "2026-12-02T00:04:10.670Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138688,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.61647634796145,
+              27.2223109296024
+            ],
+            [
+              54.61691551033607,
+              27.22242521982386
+            ],
+            [
+              54.61691273667881,
+              27.222444953375543
+            ],
+            [
+              54.617111515438495,
+              27.22249593170055
+            ],
+            [
+              54.617217838960215,
+              27.222186772466515
+            ],
+            [
+              54.617023073987866,
+              27.22213783256811
+            ],
+            [
+              54.61702869784119,
+              27.22212449531517
+            ],
+            [
+              54.61658038147536,
+              27.222005196042772
+            ],
+            [
+              54.61647634796145,
+              27.2223109296024
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد جامع زندگارد",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Zangard Jame Mosque",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "المسجد الجامع في زنكارد",
+        "city:ar": "زنكارد",
+        "province:ar": "هرمزكان",
+        "name:he": "מסגד ג'אמע זנגארד",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Zengard Cami-i Kebiri",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "مزگەوتی گەورەی زەنگارد",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "NDoxMTA1NzY3ZDllMzM",
+        "publicId": "NDoxMTA1NzY3ZDllMzM",
+        "sourceId": "1105767d9e33",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:32:40.548Z",
+        "updatedAt": "2026-12-05T01:32:40.548Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138690,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.614021173164446,
+              27.22508080806712
+            ],
+            [
+              54.6140964937764,
+              27.2250993003653
+            ],
+            [
+              54.614090948700294,
+              27.225127655217022
+            ],
+            [
+              54.614267004855265,
+              27.22517039295124
+            ],
+            [
+              54.61428456426202,
+              27.22511162856256
+            ],
+            [
+              54.614241589924234,
+              27.225100944125373
+            ],
+            [
+              54.61426977739333,
+              27.225019988930356
+            ],
+            [
+              54.614054443618414,
+              27.22496615574802
+            ],
+            [
+              54.614021173164446,
+              27.22508080806712
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد سلمان فارسی",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Salman Farsi Mosque",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "مسجد سلمان الفارسي",
+        "city:ar": "زنجارد",
+        "province:ar": "هرمزكان",
+        "name:he": "מסגד סלמאן פארסי",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Selman-ı Farsi Mescidi",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "مزگەوتی سەلمانی فارسی",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "NDo1MjM3ZWM2Y2JhNzM",
+        "publicId": "NDo1MjM3ZWM2Y2JhNzM",
+        "sourceId": "5237ec6cba73",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:32:41.563Z",
+        "updatedAt": "2026-12-05T01:32:41.563Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138691,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.610082217185834,
+              27.221636410604688
+            ],
+            [
+              54.61013752734519,
+              27.221645055824254
+            ],
+            [
+              54.61012028809506,
+              27.221709783979577
+            ],
+            [
+              54.610190524464656,
+              27.221726925167403
+            ],
+            [
+              54.610231032883036,
+              27.221709783979577
+            ],
+            [
+              54.610293761396605,
+              27.221479389367403
+            ],
+            [
+              54.61021176451786,
+              27.221463410258394
+            ],
+            [
+              54.61019771724466,
+              27.221513671810357
+            ],
+            [
+              54.610108206707366,
+              27.221497402177604
+            ],
+            [
+              54.61009742624199,
+              27.221541562602894
+            ],
+            [
+              54.61006998505576,
+              27.221536333079598
+            ],
+            [
+              54.61005757118551,
+              27.221581655605988
+            ],
+            [
+              54.61008406085847,
+              27.221587073218387
+            ],
+            [
+              54.61007048472763,
+              27.221634174772078
+            ],
+            [
+              54.610082217185834,
+              27.221636410604688
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد کرمستجی",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Karmestaji Mosque",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "مسجد كرمستجي",
+        "province:ar": "هرمزكان",
+        "name:he": "מסגד כרמסתג'י",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Karmasteji Camii",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "مزگەوتی کەرمەستجی",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "NDpjMDRmMTc3YjJjZWQ",
+        "publicId": "NDpjMDRmMTc3YjJjZWQ",
+        "sourceId": "c04f177b2ced",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:32:42.114Z",
+        "updatedAt": "2026-12-05T01:32:42.114Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138692,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.611283504520514,
+              27.21987136479393
+            ],
+            [
+              54.61142000341047,
+              27.21989269098033
+            ],
+            [
+              54.61145873958182,
+              27.21972167125395
+            ],
+            [
+              54.61143107088091,
+              27.21971592862981
+            ],
+            [
+              54.61144721095184,
+              27.219654410675318
+            ],
+            [
+              54.61136466601519,
+              27.21963759576188
+            ],
+            [
+              54.61135682655299,
+              27.21966876486806
+            ],
+            [
+              54.61121433277873,
+              27.219641696960537
+            ],
+            [
+              54.61118389721614,
+              27.219772935237373
+            ],
+            [
+              54.61129688095684,
+              27.21979467156187
+            ],
+            [
+              54.611283504520514,
+              27.21987136479393
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد ابوبکر صدیق",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Abu Bakr al-Siddiq Mosque",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "مسجد أبو بكر الصديق",
+        "city:ar": "زنغارد",
+        "province:ar": "هرمزكان",
+        "name:he": "מסגד אבו בכר א-סידיק",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Ebu Bekir Sıddık Mescidi",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "مچیدی ئەبووبەکر سدیق",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "NDpiOWQ2NzAzNGVkNzU",
+        "publicId": "NDpiOWQ2NzAzNGVkNzU",
+        "sourceId": "b9d67034ed75",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:32:42.610Z",
+        "updatedAt": "2026-12-05T01:32:42.610Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138693,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.61401967287537,
+              27.21847932493651
+            ],
+            [
+              54.6142286054648,
+              27.218528168101642
+            ],
+            [
+              54.614257259077164,
+              27.21844056893225
+            ],
+            [
+              54.61424712737892,
+              27.218437361532906
+            ],
+            [
+              54.61425227146643,
+              27.218422560223644
+            ],
+            [
+              54.61422170954009,
+              27.218413679437163
+            ],
+            [
+              54.614213539521245,
+              27.218435208615617
+            ],
+            [
+              54.61404529763598,
+              27.21838892087645
+            ],
+            [
+              54.61401967287537,
+              27.21847932493651
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد علی ابن ابی طالب",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Ali ibn Abi Talib Mosque",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "مسجد علي بن أبي طالب",
+        "city:ar": "زنجارد",
+        "province:ar": "هرمزكان",
+        "name:he": "מסגד עלי אבן אבי טאלב",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Ali İbn Ebi Talib Mescidi",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "مزگەوتی عەلی کوڕی ئەبی تالیب",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "NDozZjM1OWVjNjU0ZTY",
+        "publicId": "NDozZjM1OWVjNjU0ZTY",
+        "sourceId": "3f359ec654e6",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:34:52.484Z",
+        "updatedAt": "2026-12-05T01:35:20.355Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138694,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.617356394246684,
+              27.227572679631336
+            ],
+            [
+              54.617500586051875,
+              27.227589314973372
+            ],
+            [
+              54.617498637472636,
+              27.227600405200718
+            ],
+            [
+              54.61753254275291,
+              27.227605950313972
+            ],
+            [
+              54.61755631541979,
+              27.227507524515445
+            ],
+            [
+              54.61737042095476,
+              27.227481185203516
+            ],
+            [
+              54.617356394246684,
+              27.227572679631336
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام اعظم ابوحنیه",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Imam Azam Abu Hanifeh Mosque",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "مسجد الإمام الأعظم أبي حنيفة",
+        "province:ar": "هرمزكان",
+        "name:he": "מסג'ד אימאם אעזם אבו חניפה",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "İmam-ı Azam Ebu Hanife Camii",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "مسگی ئیمام ئەعزەم ئەبوحەنیفە",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "NDo4ZmYxM2MzOGEwMWI",
+        "publicId": "NDo4ZmYxM2MzOGEwMWI",
+        "sourceId": "8ff13c38a01b",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:34:53.228Z",
+        "updatedAt": "2026-12-05T01:34:53.228Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138696,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.61024805684528,
+              27.21589919012868
+            ],
+            [
+              54.61033472642367,
+              27.215919011289273
+            ],
+            [
+              54.61032630709292,
+              27.21595512984001
+            ],
+            [
+              54.61040653835906,
+              27.215974950991367
+            ],
+            [
+              54.610414462434846,
+              27.21594896325928
+            ],
+            [
+              54.61045061603002,
+              27.21595733219064
+            ],
+            [
+              54.61047142553713,
+              27.2159000710691
+            ],
+            [
+              54.61043328211497,
+              27.21589038072264
+            ],
+            [
+              54.61045754959727,
+              27.215806250859657
+            ],
+            [
+              54.61028817247907,
+              27.21576220378597
+            ],
+            [
+              54.61024805684528,
+              27.21589919012868
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد عثمان",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Osman Mosque",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "مسجد عثمان",
+        "city:ar": "زنجارد",
+        "province:ar": "هرمزكان",
+        "name:he": "מסגד עות'מאן",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Osman Camisi",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "مسگی عوسمان",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "NDo1YmEzM2ViOGRlYzc",
+        "publicId": "NDo1YmEzM2ViOGRlYzc",
+        "sourceId": "5ba33eb8dec7",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:36:54.358Z",
+        "updatedAt": "2026-12-05T01:36:54.358Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5871,
+    "total": 5878,
     "layerId": 4,
     "clustered": false,
     "simplified": false

@@ -266629,10 +266629,94 @@
         "createdAt": "2026-11-30T23:09:49.952Z",
         "updatedAt": "2026-11-30T23:09:56.387Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138695,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.61161132418502,
+              27.222742167491432
+            ],
+            [
+              54.6116391430686,
+              27.22291225537093
+            ],
+            [
+              54.6116426204284,
+              27.222962508558197
+            ],
+            [
+              54.61173563981927,
+              27.222957869803494
+            ],
+            [
+              54.61173650915978,
+              27.22296946669013
+            ],
+            [
+              54.61181822712939,
+              27.222963281683832
+            ],
+            [
+              54.6118173577901,
+              27.22294627291565
+            ],
+            [
+              54.611867779516245,
+              27.222907616614137
+            ],
+            [
+              54.611686956774236,
+              27.222721293052246
+            ],
+            [
+              54.61161132418502,
+              27.222742167491432
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد حضرت عمر",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Hazrat Omar Mosque",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "مسجد عمر بن الخطاب",
+        "city:ar": "زنجارد",
+        "province:ar": "هرمزكان",
+        "name:he": "מסגד חזרת עומר",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Hazret-i Ömer Mescidi",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "مسگی عومەر",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "MzpiZDAwMTQ1ZjY3N2E",
+        "publicId": "MzpiZDAwMTQ1ZjY3N2E",
+        "sourceId": "bd00145f677a",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:36:06.107Z",
+        "updatedAt": "2026-12-05T01:36:06.107Z"
+      }
     }
   ],
   "metadata": {
-    "total": 6119,
+    "total": 6120,
     "layerId": 3,
     "clustered": false,
     "simplified": false

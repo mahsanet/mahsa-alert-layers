@@ -287994,10 +287994,74 @@
         "createdAt": "2026-11-12T03:37:24.888Z",
         "updatedAt": "2026-11-12T03:37:24.888Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138689,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.61670330394233,
+              27.22410066391778
+            ],
+            [
+              54.61692451955028,
+              27.224906904880754
+            ],
+            [
+              54.61779950628559,
+              27.224685584413166
+            ],
+            [
+              54.61759701359142,
+              27.22387674341526
+            ],
+            [
+              54.61670330394233,
+              27.22410066391778
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "خانه بهداشت زنگارد",
+        "description": "",
+        "date": "",
+        "city": "زنگارد",
+        "province": "استان هرمزگان",
+        "name:en": "Zangard Health House",
+        "city:en": "Zangard",
+        "province:en": "Hormozgan",
+        "name:ar": "المركز الصحي في زنغارد",
+        "city:ar": "زنغارد",
+        "province:ar": "هرمزكان",
+        "name:he": "בית בריאות זנגארד",
+        "city:he": "זנגארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Zengard Sağlık Evi",
+        "city:tr": "Zengard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "خانەی تەندروستیی زەنگارد",
+        "city:ckb": "زەنگارد",
+        "province:ckb": "ھورمزگان",
+        "id": "MzE6ZGM5NjdkZDljMzM4",
+        "publicId": "MzE6ZGM5NjdkZDljMzM4",
+        "sourceId": "dc967dd9c338",
+        "layerId": 31,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T01:32:40.996Z",
+        "updatedAt": "2026-12-05T01:32:40.996Z"
+      }
     }
   ],
   "metadata": {
-    "total": 6865,
+    "total": 6866,
     "layerId": 31,
     "clustered": false,
     "simplified": false

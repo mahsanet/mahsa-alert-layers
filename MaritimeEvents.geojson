@@ -7682,10 +7682,71 @@
         "createdAt": "2026-12-02T13:33:01.328Z",
         "updatedAt": "2026-12-02T13:33:01.328Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138648,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.516666666666666,
+          25.15
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · فعالیت مشکوک · دریای عمان",
+        "description": "گزارشی از وقوع یک حادثه در ۹ مایل دریایی شرق فجیره، امارات متحده عربی دریافت شده است. مسئول امنیت شرکت گزارش داده است که موتورخانه نفت‌کش دچار آتش‌سوزی شده است؛ علت آتش‌سوزی در حال حاضر تایید نشده است. گزارش‌ها نشان می‌دهد که برخی از خدمه دچار جراحت شده‌اند و مقامات محلی در حال ارائه کمک‌های لازم هستند. در حال حاضر هیچ گزارشی از پیامدهای زیست‌محیطی دریافت نشده است.",
+        "incidentKind": "فعالیت مشکوک",
+        "vesselType": "نفت‌کش",
+        "date": 1796388600,
+        "area": "دریای عمان",
+        "flags": "آتش‌سوزی، تلفات",
+        "incidentKind:en": "Suspicious activity",
+        "vesselType:en": "Tanker",
+        "area:en": "Gulf of Oman",
+        "flags:en": "Fire, Casualties",
+        "incidentKind:ar": "نشاط مشبوه",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "خليج عمان",
+        "flags:ar": "حريق، إصابات",
+        "incidentKind:he": "פעילות חשודה",
+        "vesselType:he": "מכלית",
+        "area:he": "מפרץ עומאן",
+        "flags:he": "שריפה, נפגעים",
+        "incidentKind:tr": "Şüpheli faaliyet",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Umman Körfezi",
+        "flags:tr": "Yangın, Kayıplar",
+        "incidentKind:ckb": "چالاکی گومانلێکراو",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "کەنداوی عومان",
+        "flags:ckb": "ئاگر، قوربانی",
+        "name:en": "Maritime Report · Suspicious Activity · Sea of Oman",
+        "description:en": "A report has been received regarding the occurrence of an incident 9 nautical miles east of Fujairah, United Arab Emirates. The company security officer has reported that the engine room of the oil tanker has caught fire; the cause of the fire is currently unconfirmed. Reports indicate that some of the crew members have sustained injuries, and local authorities are providing necessary assistance. Currently, no reports of environmental consequences have been received.",
+        "name:ar": "تقرير بحري · نشاط مشبوه · بحر عمان",
+        "description:ar": "تم تلقي تقرير عن وقوع حادث على بعد 9 أميال بحرية شرق الفجيرة، الإمارات العربية المتحدة. وأفاد مسؤول الأمن في الشركة بنشوب حريق في غرفة محركات ناقلة النفط؛ ولم يتم التأكد من سبب الحريق في الوقت الحالي. وتشير التقارير إلى إصابة بعض أفراد الطاقم بجروح، وتعمل السلطات المحلية على تقديم المساعدات اللازمة. ولم يتم تلقي أي تقارير عن آثار بيئية حتى الآن.",
+        "name:he": "דיווח ימי · פעילות חשודה · ים עומאן",
+        "description:he": "התקבל דיווח על אירוע במרחק 9 מיל ימי ממזרח לפוג'יירה, איחוד האמירויות הערביות. קצין הביטחון של החברה דיווח כי בחדר המנועים של המכלית פרצה שריפה; סיבת השריפה אינה מאושרת כעת. דיווחים מצביעים על כך שחלק מאנשי הצוות נפצעו והרשויות המקומיות מספקות את הסיוע הנדרש. כעת לא התקבלו דיווחים על השלכות סביבתיות.",
+        "name:tr": "Deniz Raporu · Şüpheli Faaliyet · Umman Denizi",
+        "description:tr": "Birleşik Arap Emirlikleri'nin Füceyre kentinin 9 deniz mili doğusunda bir olayın meydana geldiğine dair rapor alınmıştır. Şirket güvenlik sorumlusu, petrol tankerinin makine dairesinde yangın çıktığını bildirmiştir; yangının nedeni şu anda doğrulanmamıştır. Raporlar bazı mürettebatın yaralandığını ve yerel yetkililerin gerekli yardımda bulunduğunu göstermektedir. Şu anda herhangi bir çevresel etki raporu alınmamıştır.",
+        "name:ckb": "ڕاپۆرتی دەریایی · چالاکی گوماناوی · دەریای عومان",
+        "description:ckb": "ڕاپۆرتێک لە بارەی ڕوودانی رووداوێک لە 9 میل دەریایی ڕۆژهەڵاتی فوجەیرە، میرنشینە یەکگرتووە عەرەبییەکان پێگەیشتووە. بەرپرسی ئاسایشی کۆمپانیا ڕاگەیاندووە کە ژووری بزوێنەری نەوتکش تووشی ئاگرکەوتنەوە بووە؛ هۆکاری ئاگرکەوتنەوەکە لە ئێستادا پشتڕاست نەکراوەتەوە. ڕاپۆرتەکان دەردەخەن کە هەندێک لە خزمەتکارەکان تووشی برینداربوون بوون و بەرپرسانی خۆجێی خەریکی پێشکەشکردنی یارمەتییە پێویستەکانن. لە ئێستادا هیچ ڕاپۆرتێک لە بارەی لێکەوتە ژینگەیییەکانەوە پێنەگەیشتووە.",
+        "id": "Mzc6bWFyLTIzMA",
+        "publicId": "Mzc6bWFyLTIzMA",
+        "sourceId": "mar-230",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-04T13:02:44.776Z",
+        "updatedAt": "2026-12-04T13:02:44.776Z"
+      }
     }
   ],
   "metadata": {
-    "total": 127,
+    "total": 128,
     "layerId": 37,
     "clustered": false,
     "simplified": false
