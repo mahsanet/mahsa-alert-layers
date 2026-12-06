@@ -107659,10 +107659,60 @@
         "createdAt": "2026-12-02T00:03:43.874Z",
         "updatedAt": "2026-12-02T00:03:52.111Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138708,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.61298044770956,
+          27.236295969098265
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج دارای پرسنل زیاد در بخش مرکزی، دهستان گوده",
+        "date": 1796313257,
+        "city": "چاه بنارد",
+        "province": "استان هرمزگان",
+        "name:en": "Basij Base",
+        "description:en": "Basij base with numerous personnel in the Central District, Gudeh Rural District",
+        "city:en": "Chah Banard",
+        "province:en": "Hormozgan",
+        "name:ar": "قاعدة البسيج",
+        "description:ar": "قاعدة للبسيج تضم العديد من الأفراد في الناحية المركزية، منطقة غوده الريفية.",
+        "city:ar": "تشاه بنارد",
+        "province:ar": "هرمزكان",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג' עם כוח אדם רב בחלק המרכזי, כפר גודה",
+        "city:he": "צ'אה בנארד",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Besic Üssü",
+        "description:tr": "Merkezi bölümde, Gude kırsal mahallesinde çok sayıda personele sahip Besic üssü",
+        "city:tr": "Çah Benard",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج کە خاوەنی پرسنلی زۆرە لە بەشی ناوەندی، دێستانی گوده",
+        "city:ckb": "چاه بنارد",
+        "province:ckb": "ھورمزگان",
+        "id": "MTo3OWQyNjRmYWZiNGE",
+        "publicId": "MTo3OWQyNjRmYWZiNGE",
+        "sourceId": "79d264fafb4a",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-05T07:52:51.413Z",
+        "updatedAt": "2026-12-05T07:52:51.413Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2416,
+    "total": 2417,
     "layerId": 1,
     "clustered": false,
     "simplified": false

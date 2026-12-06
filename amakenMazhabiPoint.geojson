@@ -256181,10 +256181,90 @@
         "createdAt": "2026-12-05T01:36:54.358Z",
         "updatedAt": "2026-12-05T01:36:54.358Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138699,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.9982854639417,
+              36.308966113934204
+            ],
+            [
+              49.99891427415935,
+              36.30897395042906
+            ],
+            [
+              49.99890346986086,
+              36.309290892443286
+            ],
+            [
+              49.99839134607484,
+              36.30928392669895
+            ],
+            [
+              49.998270337922406,
+              36.309194242680036
+            ],
+            [
+              49.9982519706127,
+              36.30914896527183
+            ],
+            [
+              49.99824224674427,
+              36.30905231533265
+            ],
+            [
+              49.998283303081365,
+              36.30904534956633
+            ],
+            [
+              49.9982854639417,
+              36.308966113934204
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد",
+        "description": "",
+        "date": "",
+        "city": "قزوین",
+        "province": "استان قزوین",
+        "name:en": "Mosque",
+        "city:en": "Qazvin",
+        "province:en": "Qazvin",
+        "name:ar": "مسجد",
+        "city:ar": "قزوين",
+        "province:ar": "قزوين",
+        "name:he": "מסגד",
+        "city:he": "קזווין",
+        "province:he": "קזווין",
+        "name:tr": "Cami",
+        "city:tr": "Kazvin",
+        "province:tr": "Kazvin",
+        "name:ckb": "مزگەوت",
+        "city:ckb": "قەزوین",
+        "province:ckb": "قەزوین",
+        "id": "NDpjMTBhNDE5OWU5NWQ",
+        "publicId": "NDpjMTBhNDE5OWU5NWQ",
+        "sourceId": "c10a4199e95d",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T07:00:53.105Z",
+        "updatedAt": "2026-12-05T07:00:53.105Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5878,
+    "total": 5879,
     "layerId": 4,
     "clustered": false,
     "simplified": false

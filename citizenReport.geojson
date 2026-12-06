@@ -17697,10 +17697,110 @@
         "createdAt": "2026-12-02T06:56:31.687Z",
         "updatedAt": "2026-12-02T06:56:36.420Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138703,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.80723318097566,
+          36.21112144493934
+        ]
+      },
+      "properties": {
+        "name:fa": "یورش نیروهای رژیم به خانه جاویدنام بهار شادمهری",
+        "city": "نیشابور",
+        "province": "استان خراسان رضوی",
+        "date": 1796291280,
+        "description": "بر اساس گزارش دریافتی، نیروهای پلیس امنیت نیشابور با هجوم به منزل مادر جاویدنام بهار شادمهری، اقدام به تفتیش منزل و بازداشت وی کردند. این گزارش در دست برسی میباشد و تا کنون تایید نشده. (پی-نوشت ادمین: تا به ابد، مرگ و نفرین بر جمهوری اسلامی)",
+        "sources": "",
+        "name:en": "Raid of regime forces on the home of the immortalized Bahar Shadmehri",
+        "description:en": "According to received reports, the security police forces of Neyshabur raided the home of the mother of the immortalized Bahar Shadmehri, searching the house and arresting her. This report is under review and has not been confirmed so far.",
+        "city:en": "Neyshabur",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "اقتحام قوات النظام لمنزل الخالدة بهار شادمهري",
+        "description:ar": "وفقًا لتقرير تم استلامه، داهمت قوات أمن شرطة نيشابور منزل والدة الخالدة بهار شادمهري، وقامت بتفتيش المنزل واعتقالها. هذا التقرير قيد المراجعة ولم يتم تأكيده حتى الآن. (ملاحظة الأدمن: الموت واللعنة على الجمهورية الإسلامية إلى الأبد)",
+        "city:ar": "نيشابور",
+        "province:ar": "خراسان رضوي",
+        "name:he": "פשיטת כוחות המשטר על ביתה של הגיבורה הבלתי נשכחת בהאר שאדמהרי",
+        "description:he": "על פי דיווח שהתקבל, כוחות משטרת הביטחון של נישאפור פשטו על ביתה של אמם של הגיבורה הבלתי נשכחת בהאר שאדמהרי, ערכו חיפוש בבית ועצרו אותה. דיווח זה נמצא בבדיקה וטרם אושר. (הערת המנהל: מוות וקללה על הרפובליקה האסלאמית לנצח נצחים)",
+        "city:he": "נישאפור",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Rejim güçlerinin ölümsüz Bahar Şadmehri'nin evine baskını",
+        "description:tr": "Alınan bilgilere göre Nişabur Emniyet Müdürlüğü polisleri, ölümsüz Bahar Şadmehri'nin annesinin evine baskın düzenleyerek evi aramış ve onu gözaltına almıştır. Bu rapor inceleme aşamasındadır ve henüz doğrulanmamıştır.",
+        "city:tr": "Nişabur",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "هێرشی هێزەکانی ڕژێم بۆ سەر ماڵی گیانبەختکردوو بەهار شادمیهری",
+        "description:ckb": "بە پێی ڕاپۆرتی گەیشتوو، هێزەکانی پۆلیسی ئەمنیەتی نەیشابوور بە پەلاماردانی ماڵی دایکی گیانبەختکردوو بەهار شادمیهری، هەستاون بە پشکنینی ماڵەکە و دەستبەسەرکردنی ناوبراو. ئەم ڕاپۆرتە لە ژێر لێکۆڵینەوەدایە و تا ئێستا پشتڕاست نەکراوەتەوە.",
+        "city:ckb": "نەیشابوور",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MzY6ODBkNTRkMGZhMzY3",
+        "publicId": "MzY6ODBkNTRkMGZhMzY3",
+        "sourceId": "80d54d0fa367",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-05T07:20:04.328Z",
+        "updatedAt": "2026-12-05T07:21:56.247Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138707,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.10967568308115,
+          32.85474646033104
+        ]
+      },
+      "properties": {
+        "name:fa": "اختفای لانچرهای موشکی",
+        "city": "شهرستان پلدختر",
+        "province": "استان لرستان",
+        "date": 1796397802,
+        "description": "بر اساس گزارش دریافتی، تعداد زیادی لانچر موشک در داخل تونل‌ها مستقر شده‌اند. محل دقیق تونل‌های آزادراه خرم آباد-اندیمشک میباشد.",
+        "sources": "",
+        "name:en": "Concealment of Missile Launchers",
+        "description:en": "Based on received reports, a large number of missile launchers have been stationed inside tunnels. The exact location is the tunnels of the Khorramabad-Andimeshk freeway.",
+        "city:en": "Pol-e Dokhtar County",
+        "province:en": "Lorestan",
+        "name:ar": "إخفاء منصات إطلاق الصواريخ",
+        "description:ar": "وفقًا لتقرير ورد، تم نشر عدد كبير من منصات إطلاق الصواريخ داخل الأنفاق. الموقع الدقيق هو أنفاق طريق خرم آباد - أنديمشك السريع.",
+        "city:ar": "مقاطعة بولدختر",
+        "province:ar": "لرستان",
+        "name:he": "הסתרת משגרי רקטות",
+        "description:he": "על פי דיווח שהתקבל, מספר רב של משגרי רקטות הוצבו בתוך מנהרות. המיקום המדויק הוא המנהרות של כביש המהיר ח'ורמאבאד-אנדימשכ.",
+        "city:he": "נפת פול-דח'תאר",
+        "province:he": "לורסתאן",
+        "name:tr": "Füze Fırlatıcılarının Gizlenmesi",
+        "description:tr": "Alınan raporlara göre, çok sayıda füze fırlatıcı tünellerin içine yerleştirilmiştir. Tünellerin kesin yeri Hürremabad-Andimeshk otoyoludur.",
+        "city:tr": "Pol-e Dohtar",
+        "province:tr": "Luristan",
+        "name:ckb": "شاردنەوەی لانچەرەکانی مووشەک",
+        "description:ckb": "بەپێی ڕاپۆرتی گەیشتوو، ژمارەیەکی زۆر لە لانچەری مووشەک لە ناو تونێلەکاندا جێگیر کراون. شوێنی وردی تونێلەکانی ڕێگای خێراوی خرم‌آباد-ئەندیمشکە.",
+        "city:ckb": "پلدەختەر",
+        "province:ckb": "لوڕستان",
+        "id": "MzY6Yjc2ZTAzZmJmOTNh",
+        "publicId": "MzY6Yjc2ZTAzZmJmOTNh",
+        "sourceId": "b76e03fbf93a",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-05T07:49:13.762Z",
+        "updatedAt": "2026-12-05T07:51:38.227Z"
+      }
     }
   ],
   "metadata": {
-    "total": 363,
+    "total": 365,
     "layerId": 36,
     "clustered": false,
     "simplified": false

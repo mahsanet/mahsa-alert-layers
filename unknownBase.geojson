@@ -93896,10 +93896,128 @@
         "createdAt": "2026-11-21T23:18:13.479Z",
         "updatedAt": "2026-11-21T23:18:13.479Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138697,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.53664104267955,
+          29.62380253782179
+        ]
+      },
+      "properties": {
+        "name:fa": "یگان سرکوب امام جواد",
+        "unofficial_name:fa": "",
+        "description": "یگان سرکوب امام جواد",
+        "date": 1796449333,
+        "city": "شیراز",
+        "province": "استان فارس",
+        "name:en": "Imam Javad Suppression Unit",
+        "description:en": "Imam Javad Suppression Unit",
+        "city:en": "Shiraz",
+        "province:en": "Fars",
+        "name:ar": "وحدة قمع الإمام الجواد",
+        "description:ar": "وحدة قمع الإمام الجواد",
+        "city:ar": "شيراز",
+        "province:ar": "فارس",
+        "name:he": "יחידת הדיכוי אמאם ג'וואד",
+        "description:he": "יחידת הדיכוי אמאם ג'וואד",
+        "city:he": "שיראז",
+        "province:he": "פארס",
+        "name:tr": "İmam Cevat Baskı Birimi",
+        "description:tr": "İmam Cevat Baskı Birimi",
+        "city:tr": "Şiraz",
+        "province:tr": "Fars",
+        "name:ckb": "یەکەی سەرکوتکردنی ئیمام جەواد",
+        "description:ckb": "یەکەی سەرکوتکردنی ئیمام جەواد",
+        "city:ckb": "شیراز",
+        "province:ckb": "فارس",
+        "id": "MTI6Y2ExZDdiODViMWE0",
+        "publicId": "MTI6Y2ExZDdiODViMWE0",
+        "sourceId": "ca1d7b85b1a4",
+        "layerId": 12,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-05T06:38:45.764Z",
+        "updatedAt": "2026-12-05T06:38:45.764Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138701,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.99457962692276,
+              36.32377731437458
+            ],
+            [
+              49.99517529426922,
+              36.32379197475929
+            ],
+            [
+              49.99515235356131,
+              36.323577167973056
+            ],
+            [
+              49.99513653238279,
+              36.323496854304
+            ],
+            [
+              49.994870736595715,
+              36.323504503228676
+            ],
+            [
+              49.994574880569104,
+              36.32349239243129
+            ],
+            [
+              49.99457962692276,
+              36.32377731437458
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "قزوین",
+        "province": "استان قزوین",
+        "city:en": "Qazvin",
+        "province:en": "Qazvin",
+        "city:ar": "قزوين",
+        "province:ar": "قزوين",
+        "city:he": "קזווין",
+        "province:he": "קזווין",
+        "city:tr": "Kazvin",
+        "province:tr": "Kazvin",
+        "city:ckb": "قەزوین",
+        "province:ckb": "قەزوین",
+        "id": "MTI6Y2FiNTRiZjU0ZGU3",
+        "publicId": "MTI6Y2FiNTRiZjU0ZGU3",
+        "sourceId": "cab54bf54de7",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T07:05:55.204Z",
+        "updatedAt": "2026-12-05T07:05:55.204Z"
+      }
     }
   ],
   "metadata": {
-    "total": 1134,
+    "total": 1136,
     "layerId": 12,
     "clustered": false,
     "simplified": false

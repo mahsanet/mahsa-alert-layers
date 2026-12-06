@@ -12977,49 +12977,6 @@
     },
     {
       "type": "Feature",
-      "id": 84371,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          50.0076495,
-          36.3112489
-        ]
-      },
-      "properties": {
-        "id": "MzoyMzUy",
-        "city": "قزوین",
-        "osm_id": "n8257490265",
-        "name:fa": "کلانتری ۱۴ مینودر",
-        "province": "استان قزوین",
-        "name:en": "Minudar Police Station 14",
-        "city:en": "Qazvin",
-        "province:en": "Qazvin",
-        "name:ar": "مركز شرطة 14 مينودر",
-        "city:ar": "قزوين",
-        "province:ar": "قزوين",
-        "name:he": "תחנת משטרה 14 מינודר",
-        "city:he": "קזווין",
-        "province:he": "קזווין",
-        "name:tr": "14 Minuder Polis Karakolu",
-        "city:tr": "Kazvin",
-        "province:tr": "Kazvin",
-        "name:ckb": "بنکەی پۆلیسی 14ی مینوودەر",
-        "city:ckb": "قەزوێن",
-        "province:ckb": "قەزوین",
-        "publicId": "MzoyMzUy",
-        "sourceId": "2352",
-        "layerId": 3,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-13T04:41:05.719Z",
-        "updatedAt": "2026-03-13T04:41:05.719Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 84372,
       "geometry": {
         "type": "Point",
@@ -266712,6 +266669,102 @@
         "expirationDate": null,
         "createdAt": "2026-12-05T01:36:06.107Z",
         "updatedAt": "2026-12-05T01:36:06.107Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138702,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.99437672902121,
+              36.32310527856977
+            ],
+            [
+              49.994378116056566,
+              36.32327236486793
+            ],
+            [
+              49.99457854269721,
+              36.32327851184861
+            ],
+            [
+              49.99457593780255,
+              36.32348767225291
+            ],
+            [
+              49.99486166713203,
+              36.323502201439496
+            ],
+            [
+              49.995136300175744,
+              36.323492142772224
+            ],
+            [
+              49.99510231780454,
+              36.32336137998114
+            ],
+            [
+              49.995069726541374,
+              36.32328258692725
+            ],
+            [
+              49.994971247008124,
+              36.323086998918356
+            ],
+            [
+              49.99481137512507,
+              36.32315442202798
+            ],
+            [
+              49.9947899697581,
+              36.323119755552696
+            ],
+            [
+              49.99478644879514,
+              36.32311396456697
+            ],
+            [
+              49.99437672902121,
+              36.32310527856977
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "کلانتری ۱۴ مینودر",
+        "description": "",
+        "date": "",
+        "city": "قزوین",
+        "province": "استان قزوین",
+        "name:en": "Minoodar Police Station 14",
+        "city:en": "Qazvin",
+        "province:en": "Qazvin",
+        "name:ar": "مركز شرطة 14 مينودر",
+        "city:ar": "قزوين",
+        "province:ar": "قزوين",
+        "name:he": "תחנת משטרת מינודר 14",
+        "city:he": "קזווין",
+        "province:he": "קזווין",
+        "name:tr": "14 Numaralı Minuder Karakolu",
+        "city:tr": "Kazvin",
+        "province:tr": "Kazvin",
+        "name:ckb": "بنکەی پۆلیسی ۱۴ مینوو دەشت",
+        "city:ckb": "قەزوین",
+        "province:ckb": "قەزوین",
+        "id": "Mzo4OTcwMzc1MzNmZTc",
+        "publicId": "Mzo4OTcwMzc1MzNmZTc",
+        "sourceId": "897037533fe7",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-05T07:07:31.765Z",
+        "updatedAt": "2026-12-05T07:07:31.765Z"
       }
     }
   ],

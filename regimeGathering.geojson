@@ -25680,10 +25680,60 @@
         "createdAt": "2026-12-05T01:24:54.606Z",
         "updatedAt": "2026-12-05T01:24:54.606Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138698,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.99874325469136,
+          36.30908489835423
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای حکومتی",
+        "city": "قزوین",
+        "province": "استان قزوین",
+        "date": 1796309278,
+        "description": "مکان تجمع نیروهای سپاه پاسداران، موتورهای ضد شورش، نیروهای واکنش سریع و بسیجیان. دارای اسلحه‌خانه و موتورهای مجهز که نقش اصلی سرکوب در قزوین را در ۱۸ و ۱۹ دی ماه بر عهده داشته است.",
+        "sources": "",
+        "name:en": "Government Forces Gathering",
+        "description:en": "Gathering location of Islamic Revolutionary Guard Corps forces, anti-riot motorcycles, rapid reaction forces, and Basij members. It features an armory and equipped motorcycles that played a primary role in the suppression in Qazvin on January 8 and 9.",
+        "city:en": "Qazvin",
+        "province:en": "Qazvin",
+        "name:ar": "تجمع القوات الحكومية",
+        "description:ar": "مكان تجمع قوات الحرس الثوري، والدراجات النارية لمكافحة الشغب، وقوات التدخل السريع، وأفراد البسيج. يحتوي على مستودع أسلحة ودراجات نارية مجهزة، وكان له دور أساسي في القمع في قزوين يومي 18 و19 كانون الثاني/يناير.",
+        "city:ar": "قزوين",
+        "province:ar": "قزوين",
+        "name:he": "התקהלות כוחות השלטון",
+        "description:he": "מקום התקהלות של כוחות משמרות המהפכה, אופנועים לנטרול מהומות, כוחות התגובה המהירה וחברי הבסיג'. כולל נשקייה ואופנועים מצוידים, אשר מילאו את התפקיד המרכזי בדיכוי בקזווין ב-18 ו-19 בדיי.",
+        "city:he": "קזווין",
+        "province:he": "קזווין",
+        "name:tr": "Hükümet güçlerinin toplanma alanı",
+        "description:tr": "Devrim Muhafızları güçlerinin, çevik kuvvet motorlarının, acil müdahale güçlerinin ve Besicilerin toplanma yeri. 18 ve 19 Ocak tarihlerinde Kazvin'deki ana baskı rolünü üstlenen, silah deposuna ve donanımlı motorlara sahiptir.",
+        "city:tr": "Kazvin",
+        "province:tr": "Kazvin",
+        "name:ckb": "کۆبوونەوەی هێزە حکومییەکان",
+        "description:ckb": "شوێنی کۆبوونەوەی هێزەکانی سوپای پاسداران، ماتۆڕسکیلە دژەئاشووبەکان، هێزەکانی کاردانەوەی خێرا و بەسیجییەکان. خاوەنی چەکهانە و ماتۆڕسکیلی پێشکەوتووە کە ڕۆژی سەرەکیی سەرکوتکردن لە قەزوین لە ١٨ و ١٩ی ڕێبەنداندا لە ئەستۆ بووە.",
+        "city:ckb": "قەزوین",
+        "province:ckb": "قەزوین",
+        "id": "NDA6YzBmMzBmNzMxYTRi",
+        "publicId": "NDA6YzBmMzBmNzMxYTRi",
+        "sourceId": "c0f30f731a4b",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-05T07:00:26.997Z",
+        "updatedAt": "2026-12-05T07:00:26.997Z"
+      }
     }
   ],
   "metadata": {
-    "total": 523,
+    "total": 524,
     "layerId": 40,
     "clustered": false,
     "simplified": false
