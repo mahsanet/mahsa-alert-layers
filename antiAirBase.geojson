@@ -11477,10 +11477,217 @@
         "createdAt": "2026-11-29T20:30:03.962Z",
         "updatedAt": "2026-11-29T20:30:16.760Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138768,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.27450004965067,
+          31.994490990846487
+        ]
+      },
+      "properties": {
+        "name:fa": "پدافند هوایی",
+        "unofficial_name:fa": "",
+        "description": "پدافند",
+        "date": 1796401834,
+        "city": "مسجد سليمان",
+        "province": "استان خوزستان",
+        "name:en": "Air Defense",
+        "description:en": "Air defense",
+        "city:en": "Masjed Soleyman",
+        "province:en": "Khuzestan",
+        "name:ar": "الدفاع الجوي",
+        "description:ar": "دفاع جوي",
+        "city:ar": "مسجد سليمان",
+        "province:ar": "خوزستان",
+        "name:he": "הגנה אווירת",
+        "description:he": "הגנה אווירת",
+        "city:he": "מסג'ד סולימאן",
+        "province:he": "ח'וזסתאן",
+        "name:tr": "Hava Savunması",
+        "description:tr": "Savunma",
+        "city:tr": "Mescid-i Süleyman",
+        "province:tr": "Huzistan",
+        "name:ckb": "بەرگریی ئاسمانی",
+        "description:ckb": "بەرگریی ئاسمانی",
+        "city:ckb": "مسجدسێلیمان",
+        "province:ckb": "خووزستان",
+        "id": "ODo2ZGE2YjQ0N2QzNGY",
+        "publicId": "ODo2ZGE2YjQ0N2QzNGY",
+        "sourceId": "6da6b447d34f",
+        "layerId": 8,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-06T06:54:10.651Z",
+        "updatedAt": "2026-12-06T06:54:10.651Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138769,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.58640536080182,
+              33.88650922157217
+            ],
+            [
+              51.58651025440395,
+              33.88676863921236
+            ],
+            [
+              51.58683000098611,
+              33.88714364773266
+            ],
+            [
+              51.58730200784683,
+              33.88734379205442
+            ],
+            [
+              51.58759891538935,
+              33.8873732869677
+            ],
+            [
+              51.587870446217465,
+              33.88735432595311
+            ],
+            [
+              51.58822064485574,
+              33.88725320047237
+            ],
+            [
+              51.58854039143978,
+              33.88706569665908
+            ],
+            [
+              51.58870534007454,
+              33.886857124517434
+            ],
+            [
+              51.58879415857001,
+              33.886616949904464
+            ],
+            [
+              51.58885506268027,
+              33.88640626986299
+            ],
+            [
+              51.589144357208255,
+              33.8863557065753
+            ],
+            [
+              51.58907837775442,
+              33.88617452121642
+            ],
+            [
+              51.58887282638011,
+              33.88621033695685
+            ],
+            [
+              51.588756093499455,
+              33.885928024236804
+            ],
+            [
+              51.58855350036529,
+              33.88568585658288
+            ],
+            [
+              51.58824390446654,
+              33.88547938789402
+            ],
+            [
+              51.5879216202116,
+              33.88535719190334
+            ],
+            [
+              51.58762471267386,
+              33.88533612361239
+            ],
+            [
+              51.58732272978969,
+              33.885378260190876
+            ],
+            [
+              51.58707403800119,
+              33.885460426459375
+            ],
+            [
+              51.58691162703923,
+              33.88528766652077
+            ],
+            [
+              51.58673399004829,
+              33.885361405562094
+            ],
+            [
+              51.586876099641415,
+              33.88559526324033
+            ],
+            [
+              51.58664517155279,
+              33.88580383846711
+            ],
+            [
+              51.586427324935585,
+              33.886124415801135
+            ],
+            [
+              51.58639213681445,
+              33.88633779723065
+            ],
+            [
+              51.58640536080182,
+              33.88650922157217
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "پدافند هوایی",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "شهرستان کاشان",
+        "province": "استان اصفهان",
+        "name:en": "Air Defense",
+        "city:en": "Kashan County",
+        "province:en": "Isfahan",
+        "name:ar": "الدفاع الجوي",
+        "city:ar": "مقاطعة كاشان",
+        "province:ar": "أصفهان",
+        "name:he": "הגנה אווירית",
+        "city:he": "מחוז קאשאן",
+        "province:he": "אספהאן",
+        "name:tr": "Hava Savunma",
+        "city:tr": "Kaşan",
+        "province:tr": "İsfahan",
+        "name:ckb": "بەرگریی ئاسمانی",
+        "city:ckb": "کاشان",
+        "province:ckb": "ئەسفەھان",
+        "id": "ODo0NjgwNTQ4OTdjMjI",
+        "publicId": "ODo0NjgwNTQ4OTdjMjI",
+        "sourceId": "468054897c22",
+        "layerId": 8,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-06T06:55:23.622Z",
+        "updatedAt": "2026-12-06T06:55:23.622Z"
+      }
     }
   ],
   "metadata": {
-    "total": 145,
+    "total": 147,
     "layerId": 8,
     "clustered": false,
     "simplified": false

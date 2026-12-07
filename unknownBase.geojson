@@ -94014,10 +94014,171 @@
         "createdAt": "2026-12-05T07:05:55.204Z",
         "updatedAt": "2026-12-05T07:05:55.204Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138765,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.429168027435935,
+              31.454326269266687
+            ],
+            [
+              49.428548535213565,
+              31.45396607782365
+            ],
+            [
+              49.42680448708927,
+              31.45377080409358
+            ],
+            [
+              49.42636650214254,
+              31.452828238527744
+            ],
+            [
+              49.4274555458326,
+              31.451554589345832
+            ],
+            [
+              49.42990983986104,
+              31.4511135940609
+            ],
+            [
+              49.43252192131757,
+              31.45020129950673
+            ],
+            [
+              49.433847713589756,
+              31.45029555913368
+            ],
+            [
+              49.435185343293796,
+              31.45098903775684
+            ],
+            [
+              49.43654363417929,
+              31.45312627252666
+            ],
+            [
+              49.43658030755813,
+              31.45553632154528
+            ],
+            [
+              49.43607583109795,
+              31.457854563890763
+            ],
+            [
+              49.43438702427457,
+              31.459463565887688
+            ],
+            [
+              49.43274556717603,
+              31.459584744835027
+            ],
+            [
+              49.429798046886646,
+              31.458679273982284
+            ],
+            [
+              49.428393253570505,
+              31.457137509458732
+            ],
+            [
+              49.42795526865768,
+              31.456171414352
+            ],
+            [
+              49.429168027435935,
+              31.454326269266687
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "",
+        "unofficial_name:fa": "",
+        "description": "بر اساس گزارش، نیروی زمینی سپاه پاسداران در سالهای  دهه هشتاد اقدام به احداث تونل‌هایی در محدوده معروف به پیچ‌های هفتکل کرد. این مسیر مذکور پیش‌تر جاده بوده که در سال ۱۳۸۳ با احداث جاده جدید، بلااستفاده شده بود. این گزارش تاکنون به‌طور مستقل تأیید نشده است.",
+        "date": "",
+        "city": "شهرستان هفتکل",
+        "province": "استان خوزستان",
+        "description:en": "According to reports, the Islamic Revolutionary Guard Corps Ground Forces constructed tunnels in the area known as the Haftkel Bends during the 2000s. This route had previously been a road that became disused in 2004 with the construction of a new road. This report has not been independently verified to date.",
+        "city:en": "Haftkel County",
+        "province:en": "Khuzestan",
+        "description:ar": "وفقاً للتقرير، قامت القوات البرية للحرس الثوري الإيراني في العقد الأول من القرن الحادي والعشرين (سنوات الثمانينيات الهجرية الشمسية) بإنشاء أنفاق في المنطقة المعروفة بمنعطفات هفتكل. وكان هذا المسار المذكور طريقاً في السابق، وأصبح غير مستخدم في عام 2004 (1383) مع إنشاء طريق جديد. لم يتم التأكد من صحة هذا التقرير بشكل مستقل حتى الآن.",
+        "city:ar": "مقاطعة هفتكل",
+        "province:ar": "خوزستان",
+        "city:he": "מחוז הפתכל",
+        "province:he": "ח'וזסתאן",
+        "description:tr": "Rapora göre, Devrim Muhafızları Kara Kuvvetleri, 2000'li yıllarda Haftgöl Virajları olarak bilinen bölgede tüneller inşa etmiştir. Bahse konu güzergah daha önceden yol olup, 2003 yılında yeni yolun yapılmasıyla birlikte kullanılmaz hale gelmiştir. Bu rapor şu ana kadar bağımsız olarak doğrulanmamıştır.",
+        "city:tr": "Haftgöl",
+        "province:tr": "Huzistan",
+        "description:ckb": "بەپێی ڕاپۆرتێک، هێزی زەمینیی سوپای پاسداران لە ساڵانی دەیەی هەشتاودا دەستی کرد بە لێدانی تونێل لەو ناوچەیەی کە بە چەماوەکانی هەفتگۆل ناسراوە. ئەم ڕێگەیە پێشتر جادە بووە کە لە ساڵی ١٣٨٣دا بە دروستکردنی ڕێگەی نوێ، بێكەڵک مابووەوە. ئەم ڕاپۆرتە تا ئێستا بە شێوەیەکی سەربەخۆ پشتڕاست نەکراوەتەوە.",
+        "city:ckb": "هەفتگۆل",
+        "province:ckb": "خووزستان",
+        "id": "MTI6MjMwZGI0YWNkZjBi",
+        "publicId": "MTI6MjMwZGI0YWNkZjBi",
+        "sourceId": "230db4acdf0b",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-06T06:49:14.946Z",
+        "updatedAt": "2026-12-06T06:49:30.611Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138767,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.289291486144066,
+          32.55795880022593
+        ]
+      },
+      "properties": {
+        "name:fa": "مهمات خانه",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": 1796400516,
+        "city": "شهرستان اندیمشک",
+        "province": "استان خوزستان",
+        "name:en": "Ammunition Depot",
+        "city:en": "Andimeshk County",
+        "province:en": "Khuzestan",
+        "name:ar": "مستودع الذخيرة",
+        "city:ar": "مقاطعة أنديمشك",
+        "province:ar": "خوزستان",
+        "name:he": "בית תחמושת",
+        "city:he": "אנדימשק",
+        "province:he": "ח'וזסתאן",
+        "name:tr": "Mühimmat Evi",
+        "city:tr": "Andimeshk",
+        "province:tr": "Huzistan",
+        "name:ckb": "گولبەخانە",
+        "city:ckb": "شارستانی ئەندیمشک",
+        "province:ckb": "خووزستان",
+        "id": "MTI6Nzk3ZDg0NTg4NmU0",
+        "publicId": "MTI6Nzk3ZDg0NTg4NmU0",
+        "sourceId": "797d845886e4",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-06T06:53:25.980Z",
+        "updatedAt": "2026-12-06T06:53:25.980Z"
+      }
     }
   ],
   "metadata": {
-    "total": 1136,
+    "total": 1138,
     "layerId": 12,
     "clustered": false,
     "simplified": false

@@ -25730,10 +25730,60 @@
         "createdAt": "2026-12-05T07:00:26.997Z",
         "updatedAt": "2026-12-05T07:00:26.997Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138811,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.689332723617554,
+          35.474449837391774
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع حامیان رژیم",
+        "city": "مامازند",
+        "province": "استان تهران",
+        "date": 1796595446,
+        "description": "تجمع شبانه طرفداران رژیم در میدان معلم، شهرک شهدا ظفر، شهر پاکدشت",
+        "sources": "",
+        "name:en": "Regime Supporters Gathering",
+        "description:en": "Nighttime gathering of regime supporters at Moallem Square, Shohada-ye Zafar Township, Pakdasht city.",
+        "city:en": "Mamazand",
+        "province:en": "Tehran",
+        "name:ar": "تجمع مؤيدي النظام",
+        "description:ar": "تجمع ليلي لمؤيدي النظام في ميدان معلم، بلدة شهداء ظفر، مدينة باكدشت",
+        "city:ar": "مامازند",
+        "province:ar": "طهران",
+        "name:he": "עצרת תומכי המשטר",
+        "description:he": "התכנסות לילית של תומכי המשטר בכיכר מועלם, שיכון שוהדא זפר, בעיר פאכדשת",
+        "city:he": "מאמאזאנד",
+        "province:he": "טהראן",
+        "name:tr": "Rejim Yandaşlarının Eylemi",
+        "description:tr": "Pakdeşt şehri, Şehrek-e Şoheda-ye Zafar, Moallim Meydanı'nda rejim taraftarlarının gece eylemi",
+        "city:tr": "Mamazand",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆوبوونەوەی لایەنگرانی رژێم",
+        "description:ckb": "کۆوبوونەوەی شەوانەی لایەنگرانی رژێم لە مەیدانی موعەلیم، شارۆچکەی شەهیدا زەفەر، شاری پاکدەشت",
+        "city:ckb": "مامازەند",
+        "province:ckb": "تاران",
+        "id": "NDA6MzQxMWZmNjkwNjBi",
+        "publicId": "NDA6MzQxMWZmNjkwNjBi",
+        "sourceId": "3411ff69060b",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-06T23:05:50.966Z",
+        "updatedAt": "2026-12-06T23:05:50.966Z"
+      }
     }
   ],
   "metadata": {
-    "total": 524,
+    "total": 525,
     "layerId": 40,
     "clustered": false,
     "simplified": false

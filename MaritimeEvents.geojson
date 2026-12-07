@@ -7920,10 +7920,65 @@
         "createdAt": "2026-12-05T12:37:21.182Z",
         "updatedAt": "2026-12-05T12:37:21.182Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138771,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.6,
+          25.416666666666668
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · دریای عمان",
+        "description": "گزارشی از وقوع یک حادثه در ۱۳ مایل دریایی شرق خور فکان، امارات متحده عربی دریافت شده است. مسئول امنیت شرکت گزارش داده است که یک نفتکش در زمان لنگراندازی مورد اصابت یک پرتابه ناشناس قرار گرفته است. همه خدمه سالم و در دسترس هستند و هیچ‌گونه تاثیر محیط زیستی گزارش نشده است.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1796558280,
+        "area": "دریای عمان",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Gulf of Oman",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "خليج عمان",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "מפרץ עומאן",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Umman Körfezi",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "کەنداوی عومان",
+        "name:en": "Maritime Report · Attack · Sea of Oman",
+        "description:en": "A report has been received of an incident occurring 13 nautical miles east of Khor Fakkan, United Arab Emirates. The company security officer has reported that an oil tanker was struck by an unknown projectile while at anchor. All crew members are safe and accounted for, and no environmental impact has been reported.",
+        "name:ar": "تقرير بحري · هجوم · بحر عمان",
+        "description:ar": "ورد تقرير عن وقوع حادث على بعد 13 ميلا بحريا شرق خورفكان، الإمارات العربية المتحدة. وأفاد مسؤول الأمن بشركة أن ناقلة نفط تعرضت للإصابة بمقذوف مجهول أثناء رسوها. جميع أفراد الطاقم بخير وآمنون، ولم يتم الإبلاغ عن أي تأثير بيئي.",
+        "name:he": "דיווח ימי · תקיפה · מפרץ עומאן",
+        "description:he": "התקבל דיווח על אירוע במרחק 13 מיל ימי מזרחית לח'ור פכאן, איחוד האמירויות הערביות. קצין הביטחון של החברה דיווח כי מכלית נפט נפגעה מעצם בלתי מזוהה בזמן עגינה. כל אנשי הצוות בריאים ושלמים, ולא דווח על השפעה סביבתית כלשהי.",
+        "name:tr": "Deniz Raporu · Saldırı · Umman Denizi",
+        "description:tr": "Birleşik Arap Emirlikleri'ndeki Hor Fakkan'ın 13 deniz mili doğusunda bir olayın meydana geldiğine dair rapor alınmıştır. Şirket güvenlik sorumlusu, demirleme sırasında bir petrol tankerinin kimliği belirlenemeyen bir mermiyle isabet aldığını bildirmiştir. Tüm mürettebat güvende ve ulaşılabilirdir, herhangi bir çevresel etki rapor edilmemiştir.",
+        "name:ckb": "ڕاپۆرتی دەریایی · هێرش · دەریای عومان",
+        "description:ckb": "ڕاپۆرتێک لەبارەی ڕوودانی رووداوێک لە ١٣ مایلی دەریایی ڕۆژهەڵاتی خۆر فەکان، ئیماراتی یەکگرتووی عەرەبی پێگەیشتووە. بەرپرسی ئاسایشی کۆمپانیا ڕایگەیاندووە کە نەوتکێشێک لە کاتی لەنگەرتێدادا بەر مووشەکێکی نادیار کەوتووە. هەموو ستافەکە تەندروستن و لەبەردەستدان و هیچ کاریگەرییەکی ژینگەیی ڕاپۆرت نەکراوە.",
+        "id": "Mzc6bWFyLTIzNA",
+        "publicId": "Mzc6bWFyLTIzNA",
+        "sourceId": "mar-234",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-06T12:35:36.952Z",
+        "updatedAt": "2026-12-06T12:35:36.952Z"
+      }
     }
   ],
   "metadata": {
-    "total": 131,
+    "total": 132,
     "layerId": 37,
     "clustered": false,
     "simplified": false

@@ -20173,10 +20173,110 @@
         "createdAt": "2026-11-30T23:08:22.646Z",
         "updatedAt": "2026-11-30T23:08:22.646Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138762,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.02553751692176,
+          36.27882082089697
+        ]
+      },
+      "properties": {
+        "unofficial_name:fa": "",
+        "description": "مقر اصلی وزارت اطلاعات قزوین دارای لایه‌های امنیتی بالا، دوربین‌های مداربسته پلاک‌خوان، کنترل دائم لباس‌شخصی‌ها در اطراف مجتمع و کنترل عبور و مرور وسایل نقلیه.",
+        "date": 1796309956,
+        "city": "قزوین",
+        "province": "استان قزوین",
+        "name:fa": "مقر وزارت اطلاعات قزوین",
+        "name:en": "Qazvin Ministry of Intelligence Headquarters",
+        "description:en": "The main headquarters of the Qazvin Ministry of Intelligence features high security layers, license-plate recognition CCTV cameras, constant monitoring by plainclothes agents around the complex, and control of vehicle traffic.",
+        "city:en": "Qazvin",
+        "province:en": "Qazvin",
+        "name:ar": "مقر وزارة الاستخبارات في قزوين",
+        "description:ar": "المقر الرئيسي لوزارة الاستخبارات في قزوين يتميز بطبقات أمنية عالية، وكاميرات مراقبة لتتبع لوحات السيارات، ومراقبة دائمة من قبل عناصر باللباس المدني في محيط المجمع، وتفتيش حركة مرور المركبات.",
+        "city:ar": "قزوين",
+        "province:ar": "قزوين",
+        "name:tr": "Kazvin İstihbarat Bakanlığı Karargahı",
+        "description:tr": "Kazvin İstihbarat Bakanlığı'nın ana karargahı; yüksek güvenlik katmanlarına, plaka tanıma özellikli kapalı devre güvenlik kameralarına, kompleksin çevresinde sivil giyimli kişilerin sürekli kontrolüne ve araç geçişlerinin denetimine sahiptir.",
+        "city:tr": "Kazvin",
+        "province:tr": "Kazvin",
+        "name:ckb": "بنکەی وەزارەتی ئاگاداری قەزوین",
+        "description:ckb": "بنکەی سەرەکیی وەزارەتی ئاگاداریی قەزوین خاوەنی توێژاگە ئەمنییە بەرزەکان، کامێراکانی چاودێریی ناوخۆییی پڵاقخوێن، کۆنترۆڵی بەردەوامی جل‌بەرگ‌شەخسییەکان لە دەوروبەری کۆمەڵگاکە و کۆنترۆڵکردنی ھاتووچۆی ئۆتۆمبێلەکانە.",
+        "city:ckb": "قەزوین",
+        "province:ckb": "قەزوین",
+        "name:he": "מפקדת משרד הניעות קזווין",
+        "description:he": "המפקדה הראשית של משרד הניעות בקזווין בעלת שכבות אבטחה גבוהות, מצלמות במעגל סגור לקריאת לוחיות רישוי, פיקוח מתמיד של אנשים בלבוש אזרחי מסביב למתחם ופיקוח על תנועת כלי הרכב.",
+        "city:he": "קזווין",
+        "province:he": "קזווין",
+        "id": "MjowZTg3YTU2Nzg1OTg",
+        "publicId": "MjowZTg3YTU2Nzg1OTg",
+        "sourceId": "0e87a5678598",
+        "layerId": 2,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-06T06:42:51.136Z",
+        "updatedAt": "2026-12-06T06:42:51.136Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138812,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.696130111813545,
+          35.47653010446568
+        ]
+      },
+      "properties": {
+        "unofficial_name:fa": "",
+        "description": "مقر اطلاعات سپاه پاکدشت، محل شکنجه، ضرب و شتم و اخذ اعترافات اجباری از بازداشت‌شدگان.",
+        "date": 1796595343,
+        "city": "مامازند",
+        "province": "استان تهران",
+        "name:fa": "مقر اطلاعات سپاه پاکدشت",
+        "name:en": "Pakdasht IRGC Intelligence Headquarters",
+        "description:en": "Pakdasht IRGC Intelligence Headquarters, a location for torture, beating, and extracting forced confessions from detainees.",
+        "city:en": "Mamazand",
+        "province:en": "Tehran",
+        "name:ar": "مقر استخبارات الحرس الثوري في باكدشت",
+        "description:ar": "مقر استخبارات الحرس الثوري في باكدشت، مكان للتعذيب والضرب والاعتداء وأخذ الاعترافات القسرية من المعتقلين.",
+        "city:ar": "مامازند",
+        "province:ar": "طهران",
+        "name:he": "מפקדת המודיעין של משמרות המהפכה בפאכּדשת",
+        "description:he": "מפקדת המודיעין של משמרות המהפכה בפאכּדשת, מקום עינויים, הכאות וחילוץ הודאות בכפייה מעצורים.",
+        "city:he": "מאמאזנד",
+        "province:he": "טהראן",
+        "name:tr": "Pakdeşt Devrim Muhafızları İstihbarat Karargahı",
+        "description:tr": "Pakdeşt Devrim Muhafızları İstihbarat Karargahı, gözaltına alınanların işkence gördüğü, darbedildiği ve zorla itirafların alındığı yerdir.",
+        "city:tr": "Mamazand",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی زانیاریی سوپای پاکدەشت",
+        "description:ckb": "بنکەی زانیاریی سوپای پاکدەشت، شوێنی ئەشکەنجەدان، لێدان و وەرگرتنی دانپێدانانی زۆرەملێ لە دەستبەسەرکراوان.",
+        "city:ckb": "مامازەند",
+        "province:ckb": "تاران",
+        "id": "MjplYTc1ZTJkNDNiZGE",
+        "publicId": "MjplYTc1ZTJkNDNiZGE",
+        "sourceId": "ea75e2d43bda",
+        "layerId": 2,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-06T23:06:29.140Z",
+        "updatedAt": "2026-12-06T23:06:29.140Z"
+      }
     }
   ],
   "metadata": {
-    "total": 377,
+    "total": 379,
     "layerId": 2,
     "clustered": false,
     "simplified": false

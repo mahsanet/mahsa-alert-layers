@@ -17797,10 +17797,110 @@
         "createdAt": "2026-12-05T07:49:13.762Z",
         "updatedAt": "2026-12-05T07:51:38.227Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138761,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.66978916525841,
+          38.16878622788735
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش صدای انفجار",
+        "city": "شهرستان شبستر",
+        "province": "استان آذربایجان شرقی",
+        "date": 1796458580,
+        "description": "گزارش صدای دو انفجار سریع و پشت سر هم از سمت شهر خامنه و اطراف در شهرستان شبستر.",
+        "sources": "",
+        "name:en": "Report of explosion sound",
+        "description:en": "Report of the sound of two rapid, consecutive explosions coming from the direction of Khameneh city and its surroundings in Shabestar County.",
+        "city:en": "Shabestar County",
+        "province:en": "East Azerbaijan",
+        "name:ar": "تقرير عن سماع صوت انفجار",
+        "description:ar": "تقرير عن سماع صوت انفجارين سريعين ومتتاليين من جهة مدينة خامنه وما حولها في مقاطعة شبستر.",
+        "city:ar": "مقاطعة شبستر",
+        "province:ar": "أذربيجان الشرقية",
+        "name:he": "דיווח על קול פיצוץ",
+        "description:he": "דיווח על קול שני פיצוצים מהירים ורצופים מכיוון העיר ח'אמנה והסביבה במחוז משנה שבסטר.",
+        "city:he": "מחוז משנה שבסטר",
+        "province:he": "אזרבייג'ן המזרחית",
+        "name:tr": "Patlama Sesi Raporu",
+        "description:tr": "Şebester şehrinde Hamine şehri ve çevresi yönünden art arda iki hızlı patlama sesi rapor edildi.",
+        "city:tr": "Şebester",
+        "province:tr": "Doğu Azerbaycan",
+        "name:ckb": "ڕاپۆرتی دەنگی تەقینەوە",
+        "description:ckb": "ڕاپۆرتی دەنگی دوو تەقینەوەی خێرا و بەدوای یەکدا لە لای شاری خامەنە و دەوروبەری لە شارستانی شەبستەر.",
+        "city:ckb": "شەبستەر",
+        "province:ckb": "ئازەربایجانی ڕۆژھەڵات",
+        "id": "MzY6YTIyNWFkYzQ5OWM1",
+        "publicId": "MzY6YTIyNWFkYzQ5OWM1",
+        "sourceId": "a225adc499c5",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-06T06:41:53.253Z",
+        "updatedAt": "2026-12-06T06:41:53.253Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138763,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.69502757117152,
+          27.59743915322865
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش انفجار",
+        "city": "شهرستان سراوان",
+        "province": "استان سیستان و بلوچستان",
+        "date": 1796478967,
+        "description": "گزارش انفجار در کلانتری در دهستان جالق، شهرستان گلشن. این گزارش تایید نشده و در دست برسی میباشد.",
+        "sources": "",
+        "name:en": "Explosion Report",
+        "description:en": "Report of an explosion at the police station in Jaleq Rural District, Golshan County. This report is unconfirmed and is under investigation.",
+        "city:en": "Saravan County",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "تقرير عن انفجار",
+        "description:ar": "تقرير عن وقوع انفجار في مركز شرطة في ناحية جالق، قضاء كُلشَن. هذا التقرير غير مؤكد وهو قيد التحقيق.",
+        "city:ar": "قضاء سراوان",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "דיווח על פיצוץ",
+        "description:he": "דיווח על פיצוץ בתחנת משטרה במועצה האזורית ג'אלק, מחוז משנה גולשאן. דיווח זה אינו מאומת ונמצא בבדיקה.",
+        "city:he": "מחוז משנה סראוואן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Patlama Raporu",
+        "description:tr": "Gulşen şehristanına bağlı Cak dehestanındaki karakolda patlama raporu. Bu rapor doğrulanmamıştır ve incelenmektedir.",
+        "city:tr": "Saravan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "ڕاپۆرتی تەقینەوە",
+        "description:ckb": "ڕاپۆرتی تەقینەوە لە کلانتریی دهستانی جالق، شارستانی گلشن. ئەم ڕاپۆرتە پەسەند نەکراوە و لەژێر لێکۆڵینەوەدایە.",
+        "city:ckb": "شارستانی سەراوان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MzY6MzY3ODc1OTI3YThh",
+        "publicId": "MzY6MzY3ODc1OTI3YThh",
+        "sourceId": "367875927a8a",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-06T06:44:07.724Z",
+        "updatedAt": "2026-12-06T06:44:07.724Z"
+      }
     }
   ],
   "metadata": {
-    "total": 365,
+    "total": 367,
     "layerId": 36,
     "clustered": false,
     "simplified": false
