@@ -48031,48 +48031,6 @@
     },
     {
       "type": "Feature",
-      "id": 44599,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          52.4888067,
-          29.6375882
-        ]
-      },
-      "properties": {
-        "id": "MjU6MzEzNjk",
-        "city": "شیراز",
-        "name:fa": "بیمارستان دنا",
-        "province": "استان فارس",
-        "name:en": "Dena Hospital",
-        "city:en": "Shiraz",
-        "province:en": "Fars",
-        "name:ar": "مستشفى دنا",
-        "city:ar": "شيراز",
-        "province:ar": "فارس",
-        "name:he": "בית חולים דנא",
-        "city:he": "שיראז",
-        "province:he": "פארס",
-        "name:tr": "Dena Hastanesi",
-        "city:tr": "Şiraz",
-        "province:tr": "Fars",
-        "name:ckb": "نەخۆشخانەی دەنا",
-        "city:ckb": "شیراز",
-        "province:ckb": "فارس",
-        "publicId": "MjU6MzEzNjk",
-        "sourceId": "31369",
-        "layerId": 25,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-11T20:57:46.932Z",
-        "updatedAt": "2026-03-11T20:57:46.932Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 44600,
       "geometry": {
         "type": "Point",
@@ -149382,6 +149340,104 @@
         "expirationDate": null,
         "createdAt": "2026-12-01T05:20:45.594Z",
         "updatedAt": "2026-12-01T05:20:45.594Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138887,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.48788483708586,
+              29.638277943729832
+            ],
+            [
+              52.48883570214457,
+              29.638624675443808
+            ],
+            [
+              52.4888943024653,
+              29.63873946858253
+            ],
+            [
+              52.4892989488109,
+              29.638938357842918
+            ],
+            [
+              52.48943365232151,
+              29.63899413125445
+            ],
+            [
+              52.489505546319094,
+              29.638855270528282
+            ],
+            [
+              52.48957104973874,
+              29.638747421898927
+            ],
+            [
+              52.48971750053474,
+              29.638531721526235
+            ],
+            [
+              52.489756478309005,
+              29.638467138593185
+            ],
+            [
+              52.489542569136916,
+              29.63836205221142
+            ],
+            [
+              52.48860414084078,
+              29.637915035361573
+            ],
+            [
+              52.48845562877915,
+              29.637846525694187
+            ],
+            [
+              52.48816989851295,
+              29.637720729537264
+            ],
+            [
+              52.48788483708586,
+              29.638277943729832
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "بیمارستان دنا",
+        "city": "شیراز",
+        "province": "استان فارس",
+        "name:en": "Dena Hospital",
+        "city:en": "Shiraz",
+        "province:en": "Fars",
+        "name:ar": "مستشفى دنا",
+        "city:ar": "شيراز",
+        "province:ar": "فارس",
+        "name:he": "בית החולים דנא",
+        "city:he": "שיראז",
+        "province:he": "פארס",
+        "name:tr": "Dena Hastanesi",
+        "city:tr": "Şiraz",
+        "province:tr": "Fars",
+        "name:ckb": "نەخۆشخانەی دەنا",
+        "city:ckb": "شیراز",
+        "province:ckb": "فارس",
+        "id": "MjU6NDIwODQ1ZjZiNDkz",
+        "publicId": "MjU6NDIwODQ1ZjZiNDkz",
+        "sourceId": "420845f6b493",
+        "layerId": 25,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-07T22:08:31.683Z",
+        "updatedAt": "2026-12-07T22:08:31.683Z"
       }
     }
   ],

@@ -25780,10 +25780,59 @@
         "createdAt": "2026-12-06T23:05:50.966Z",
         "updatedAt": "2026-12-06T23:05:50.966Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138870,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4103496260941,
+          35.633073120622626
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای حکومتی",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1796667208,
+        "description": "پرچم‌گردانی و تجمع حکومتی در میدان بهشت، تختی، منطقه ۱۶ تهران",
+        "sources": "",
+        "name:en": "Government forces gathering",
+        "description:en": "Flag-waving and government gathering in Behesht Square, Takhti, District 16 of Tehran",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "تجمع القوات الحكومية",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "התכנסות כוחות השלטון",
+        "description:he": "הנפת דגלים והתכנסות שלטונית בכיכר בהשת, תח'תי, אזור 16 בטהראן",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Hükümet Güçlerinin Toplanması",
+        "description:tr": "Tahran 16. Bölge, Tehti, Behişt Meydanı'nda bayrak taşıma töreni ve hükümet yanlısı toplanma",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆوبوونەوەی هێزە حکومییەکان",
+        "description:ckb": "هەڵگرتنی ئاڵا و کۆوبوونەوەی حکومی لە مەیدانی بەهەشت، تەختی، ناوچەی ١٦ی تاران",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDA6NWI0YTUwNmQ1NjU3",
+        "publicId": "NDA6NWI0YTUwNmQ1NjU3",
+        "sourceId": "5b4a506d5657",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-07T19:49:23.695Z",
+        "updatedAt": "2026-12-07T19:49:23.695Z"
+      }
     }
   ],
   "metadata": {
-    "total": 525,
+    "total": 526,
     "layerId": 40,
     "clustered": false,
     "simplified": false

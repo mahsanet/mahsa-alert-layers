@@ -1484,10 +1484,1588 @@
         "createdAt": "2026-12-06T10:49:25.700Z",
         "updatedAt": "2026-12-06T10:49:25.700Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138815,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60.25,
+              27.68333
+            ],
+            [
+              60.23333,
+              27.55
+            ],
+            [
+              60.3,
+              27.55
+            ],
+            [
+              60.33333,
+              27.68333
+            ],
+            [
+              60.25,
+              27.68333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · ایرانشهر (OID123)",
+        "description": "منطقه خطر مشخص‌شده در اطلاعات هوانوردی فعال شده است.",
+        "notamNumber": "A2771/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
+        "validFrom": "۱۴۰۵/۰۹/۲۱، ۰۶:۰۰",
+        "validTo": "۱۴۰۵/۰۹/۲۸، ۰۰:۰۰",
+        "shapeSource": "منطقه OID123 طبق AIP ایران",
+        "notamSource": "FAA NMS-API",
+        "date": 1797042600,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "areaCodes": "OID123",
+        "city": "شهرستان ایرانشهر",
+        "province": "استان سیستان و بلوچستان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
+        "validFrom:en": "2026-12-12 06:00",
+        "validTo:en": "2026-12-19 00:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area OID123 per Iran AIP",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
+        "validFrom:ar": "2026-12-12 06:00",
+        "validTo:ar": "2026-12-19 00:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "المنطقة OID123 وفق AIP إيران",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
+        "validFrom:he": "2026-12-12 06:00",
+        "validTo:he": "2026-12-19 00:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור OID123 לפי AIP איראן",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
+        "validFrom:tr": "2026-12-12 06:00",
+        "validTo:tr": "2026-12-19 00:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "İran AIP'ye göre OID123 bölgesi",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
+        "validFrom:ckb": "2026-12-12 06:00",
+        "validTo:ckb": "2026-12-19 00:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەی OID123 بەپێی AIP ئێران",
+        "name:en": "Aviation Notice · Airspace Restriction · Iranshahr (OID123)",
+        "description:en": "The specified danger area in the aviation information has been activated.",
+        "city:en": "Iranshahr County",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "إشعار الطيران · قيود على المجال الجوي · إيرانشهر (OID123)",
+        "description:ar": "تم تفعيل منطقة الخطر المحضرة في معلومات الطيران.",
+        "city:ar": "مقاطعة إيرانشهر",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "הודעת תעופה · הגבלת המרחב האווירי · איראנשהר (OID123)",
+        "description:he": "אזור הסכנה המוגדר במידע התעופתי הופעל.",
+        "city:he": "מחוז איראנשהר",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Havacılık Duyurusu · Hava Sahası Kısıtlaması · İrandehr (OID123)",
+        "description:tr": "Havacılık bilgilerinde belirtilen tehlike bölgesi etkinleştirilmiştir.",
+        "city:tr": "İrandehr",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · سنووردارکردنی بۆشاییی ئاسمانی · ئێرانشار (OID123)",
+        "description:ckb": "ناوچەی مەترسیداری دەستنیشانکراو لە زانیارییە فڕۆکەوانییەکاندا چالاک کراوە.",
+        "city:ckb": "ئێرانشار",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjc3MS0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjc3MS0yNg",
+        "sourceId": "notam-oiix-a2771-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-18T20:30:00.000Z",
+        "createdAt": "2026-12-07T05:50:11.007Z",
+        "updatedAt": "2026-12-07T05:50:11.007Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138816,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              46.561111,
+              33.140278
+            ],
+            [
+              46.502778,
+              33.0875
+            ],
+            [
+              46.426389,
+              33.097778
+            ],
+            [
+              46.5,
+              33.184722
+            ],
+            [
+              46.561111,
+              33.140278
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · مهران",
+        "description": "تیراندازی در یک محدوده مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "B0655/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۰۹/۱۷، ۰۷:۰۰",
+        "validTo": "۱۴۰۵/۰۹/۲۳، ۲۰:۰۰",
+        "shapeSource": "محدوده‌ای با مختصات اعلام‌شده در نوتام",
+        "notamSource": "FAA NMS-API",
+        "date": 1796700600,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "شهرستان مهران",
+        "province": "استان ایلام",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-08 07:00",
+        "validTo:en": "2026-12-14 20:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area with the coordinates stated in the NOTAM",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-08 07:00",
+        "validTo:ar": "2026-12-14 20:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "منطقة بالإحداثيات المذكورة في الإشعار",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-08 07:00",
+        "validTo:he": "2026-12-14 20:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור לפי הקואורדינטות שבנוטאם",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-08 07:00",
+        "validTo:tr": "2026-12-14 20:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "NOTAM'da belirtilen koordinatlara göre alan",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-08 07:00",
+        "validTo:ckb": "2026-12-14 20:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەیەک بە کۆردیناتە ڕاگەیەنراوەکانی ناو نۆتام",
+        "name:en": "Aeronautical Notice · Navigation Warning · Mehran",
+        "description:en": "Shooting will take place within a designated area.",
+        "city:en": "Mehran County",
+        "province:en": "Ilam",
+        "name:ar": "إشعار طيران · تحذير ملاحي · مهران",
+        "description:ar": "سوف يتم إطلاق النار في نطاق محدد.",
+        "city:ar": "مقاطعة مهران",
+        "province:ar": "إيلام",
+        "name:he": "הודעת תעופה · אזהרת ניווט · מהראן",
+        "description:he": "ירי יבוצע באזור מוגדר.",
+        "city:he": "מחוז מהראן",
+        "province:he": "אילאם",
+        "name:tr": "Havacılık Duyurusu · Seyrüsefer Uyarısı · Mehran",
+        "description:tr": "Belirtilen bir bölgede atış yapılacaktır.",
+        "city:tr": "Mehran",
+        "province:tr": "İlam",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی هاتووچۆی دەریایی و ئاسمانی · مێهران",
+        "description:ckb": "تیراندازی لە ناوچەیەکی دیاریکراودا ئەنجام درێت.",
+        "city:ckb": "مێهران",
+        "province:ckb": "ئیلام",
+        "id": "Mzg6bm90YW0tb2lpeC1iMDY1NS0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1iMDY1NS0yNg",
+        "sourceId": "notam-oiix-b0655-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-14T16:30:00.000Z",
+        "createdAt": "2026-12-07T06:35:10.671Z",
+        "updatedAt": "2026-12-07T06:35:10.671Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138817,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              47.474722,
+              39.276389
+            ],
+            [
+              47.516111,
+              39.261944
+            ],
+            [
+              47.368611,
+              39.234444
+            ],
+            [
+              47.359167,
+              39.325556
+            ],
+            [
+              47.474722,
+              39.276389
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · کلیبر",
+        "description": "تیراندازی نظامی در محدوده مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "B0656/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۰۹/۲۵، ۰۷:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۰۵، ۲۲:۰۰",
+        "shapeSource": "محدوده‌ای با مختصات اعلام‌شده در نوتام",
+        "notamSource": "FAA NMS-API",
+        "date": 1797391800,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "شهرستان کلیبر",
+        "province": "استان آذربایجان شرقی",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-16 07:00",
+        "validTo:en": "2026-12-26 22:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area with the coordinates stated in the NOTAM",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-16 07:00",
+        "validTo:ar": "2026-12-26 22:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "منطقة بالإحداثيات المذكورة في الإشعار",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-16 07:00",
+        "validTo:he": "2026-12-26 22:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור לפי הקואורדינטות שבנוטאם",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-16 07:00",
+        "validTo:tr": "2026-12-26 22:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "NOTAM'da belirtilen koordinatlara göre alan",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-16 07:00",
+        "validTo:ckb": "2026-12-26 22:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەیەک بە کۆردیناتە ڕاگەیەنراوەکانی ناو نۆتام",
+        "name:en": "Aeronautical Notice · Navigation Warning · Kalibar",
+        "description:en": "Military shooting will be conducted in the designated area.",
+        "city:en": "Kalibar County",
+        "province:en": "East Azerbaijan",
+        "name:ar": "إشعار طيران · تحذير ملاحي · كليبر",
+        "description:ar": "سيتم إجراء رمايات عسكرية في النطاق المخصص.",
+        "city:ar": "مقاطعة كليبر",
+        "province:ar": "أذربيجان الشرقية",
+        "name:he": "הודעת תעופה · אזהרת ניווט · כאליבר",
+        "description:he": "ירי צבאי יבוצע באזור המוגדר.",
+        "city:he": "מחוז כאליבר",
+        "province:he": "אזרבייג'ן המזרחית",
+        "name:tr": "Havacılık Duyurusu · Seyrüsefer Uyarısı · Kaleyber",
+        "description:tr": "Belirtilen sınırlar içinde askeri atış yapılacaktır.",
+        "city:tr": "Kaleyber",
+        "province:tr": "Doğu Azerbaycan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی ئاراستەکردن · کەڵکەبر",
+        "description:ckb": "تەقەکردنی سەربازی لە سنووری دیاریکراودا ئەنجام دەدرێت.",
+        "city:ckb": "کەڵکەبر",
+        "province:ckb": "ئازەربایجانی ڕۆژھەڵات",
+        "id": "Mzg6bm90YW0tb2lpeC1iMDY1Ni0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1iMDY1Ni0yNg",
+        "sourceId": "notam-oiix-b0656-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-26T18:30:00.000Z",
+        "createdAt": "2026-12-07T06:35:13.287Z",
+        "updatedAt": "2026-12-07T06:35:13.287Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138818,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48.75194,
+              35.00611
+            ],
+            [
+              48.64028,
+              34.99389
+            ],
+            [
+              48.64583,
+              34.95472
+            ],
+            [
+              48.75639,
+              34.9675
+            ],
+            [
+              48.75194,
+              35.00611
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · کبودرآهنگ (OID29)",
+        "description": "تیراندازی در محدوده مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "A2774/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۰۹/۲۰، ۰۷:۰۰",
+        "validTo": "۱۴۰۵/۰۹/۲۳، ۱۸:۰۰",
+        "shapeSource": "منطقه OID29 طبق AIP ایران",
+        "notamSource": "FAA NMS-API",
+        "date": 1796959800,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "areaCodes": "OID29",
+        "city": "شهرستان کبودرآهنگ",
+        "province": "استان همدان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-11 07:00",
+        "validTo:en": "2026-12-14 18:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area OID29 per Iran AIP",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-11 07:00",
+        "validTo:ar": "2026-12-14 18:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "المنطقة OID29 وفق AIP إيران",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-11 07:00",
+        "validTo:he": "2026-12-14 18:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור OID29 לפי AIP איראן",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-11 07:00",
+        "validTo:tr": "2026-12-14 18:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "İran AIP'ye göre OID29 bölgesi",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-11 07:00",
+        "validTo:ckb": "2026-12-14 18:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەی OID29 بەپێی AIP ئێران",
+        "name:en": "Aeronautical Notice · Navigation Warning · Kabudarahang (OID29)",
+        "description:en": "Shooting will be conducted within the designated area.",
+        "city:en": "Kabudarahang County",
+        "province:en": "Hamadan",
+        "name:ar": "إشعار طيران · تحذير ملاحي · كبودراهنغ (OID29)",
+        "description:ar": "سيتم إجراء إطلاق نار في المنطقة المحددة.",
+        "city:ar": "كبودراهنغ",
+        "province:ar": "همدان",
+        "name:he": "הודעת תעופה · אזהרת ניווט · כבודראחנג (OID29)",
+        "description:he": "ירי יבוצע באזור המוגדר.",
+        "city:he": "מחוז כבודראחנג",
+        "province:he": "המדאן",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Kebudarahang (OID29)",
+        "description:tr": "Belirtilen sınırlar içinde ateş etme faaliyeti gerçekleştirilecektir.",
+        "city:tr": "Kebudarahang",
+        "province:tr": "Hemedan",
+        "name:ckb": "ئاستانەی فڕۆکەوانی · هۆشداریی نەویکاتۆڕی · کەوودەرئاڵەنگ (OID29)",
+        "description:ckb": "تەقەکردن لەو ناوچە دیاریکراوەدا ئەنجام دەدرێت.",
+        "city:ckb": "کەوودەرئاڵەنگ",
+        "province:ckb": "ھەمەدان",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjc3NC0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjc3NC0yNg",
+        "sourceId": "notam-oiix-a2774-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-14T14:30:00.000Z",
+        "createdAt": "2026-12-07T06:50:11.507Z",
+        "updatedAt": "2026-12-07T06:50:11.507Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138819,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              55.830556,
+              28.873889
+            ],
+            [
+              55.811944,
+              28.751667
+            ],
+            [
+              55.617222,
+              28.748611
+            ],
+            [
+              55.615833,
+              28.845278
+            ],
+            [
+              55.830556,
+              28.873889
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · سیرجان",
+        "description": "تیراندازی در محدوده مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "A2779/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۰۹/۲۵، ۰۹:۰۰",
+        "validTo": "۱۴۰۵/۰۹/۲۶، ۱۶:۰۰",
+        "shapeSource": "محدوده‌ای با مختصات اعلام‌شده در نوتام",
+        "notamSource": "FAA NMS-API",
+        "date": 1797399000,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "شهرستان سیرجان",
+        "province": "استان کرمان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-16 09:00",
+        "validTo:en": "2026-12-17 16:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area with the coordinates stated in the NOTAM",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-16 09:00",
+        "validTo:ar": "2026-12-17 16:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "منطقة بالإحداثيات المذكورة في الإشعار",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-16 09:00",
+        "validTo:he": "2026-12-17 16:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור לפי הקואורדינטות שבנוטאם",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-16 09:00",
+        "validTo:tr": "2026-12-17 16:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "NOTAM'da belirtilen koordinatlara göre alan",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-16 09:00",
+        "validTo:ckb": "2026-12-17 16:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەیەک بە کۆردیناتە ڕاگەیەنراوەکانی ناو نۆتام",
+        "name:en": "Aeronautical Notice · Navigation Warning · Sirjan",
+        "description:en": "Shooting will take place within the specified area.",
+        "city:en": "Sirjan County",
+        "province:en": "Kerman",
+        "name:ar": "إشعار طيران · تحذير ملاحي · سيرجان",
+        "description:ar": "سيتم إطلاق النار داخل المنطقة المحجوزة المحددة.",
+        "city:ar": "سيرجان",
+        "province:ar": "كرمان",
+        "name:he": "הודעה לתעופה · אזהרת ניווט · סירג'אן",
+        "description:he": "ירי יבוצע באזור המוגדר.",
+        "city:he": "מחוז סירג'אן",
+        "province:he": "כרמאן",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Sircan",
+        "description:tr": "Belirtilen alanda ateş açılacaktır.",
+        "city:tr": "Sircan",
+        "province:tr": "Kirman",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی ڕێدۆزی · سیرجان",
+        "description:ckb": "تەقەکردن لە ناوچەی دیاریکراودا ئەنجام دەدرێت.",
+        "city:ckb": "سیرجان",
+        "province:ckb": "کرمان",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjc3OS0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjc3OS0yNg",
+        "sourceId": "notam-oiix-a2779-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-17T12:30:00.000Z",
+        "createdAt": "2026-12-07T07:20:11.183Z",
+        "updatedAt": "2026-12-07T07:20:11.183Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138834,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              57.516667,
+              30.949966
+            ],
+            [
+              57.522378,
+              30.949726
+            ],
+            [
+              57.528033,
+              30.949006
+            ],
+            [
+              57.533579,
+              30.947814
+            ],
+            [
+              57.538962,
+              30.946161
+            ],
+            [
+              57.54413,
+              30.944063
+            ],
+            [
+              57.549033,
+              30.941541
+            ],
+            [
+              57.553623,
+              30.938619
+            ],
+            [
+              57.557858,
+              30.935325
+            ],
+            [
+              57.561695,
+              30.93169
+            ],
+            [
+              57.565099,
+              30.927751
+            ],
+            [
+              57.568035,
+              30.923544
+            ],
+            [
+              57.570476,
+              30.91911
+            ],
+            [
+              57.572399,
+              30.914492
+            ],
+            [
+              57.573785,
+              30.909735
+            ],
+            [
+              57.574621,
+              30.904885
+            ],
+            [
+              57.574898,
+              30.899987
+            ],
+            [
+              57.574615,
+              30.89509
+            ],
+            [
+              57.573774,
+              30.89024
+            ],
+            [
+              57.572382,
+              30.885484
+            ],
+            [
+              57.570455,
+              30.880868
+            ],
+            [
+              57.56801,
+              30.876436
+            ],
+            [
+              57.565071,
+              30.872231
+            ],
+            [
+              57.561666,
+              30.868294
+            ],
+            [
+              57.557828,
+              30.864662
+            ],
+            [
+              57.553594,
+              30.86137
+            ],
+            [
+              57.549005,
+              30.858451
+            ],
+            [
+              57.544104,
+              30.855931
+            ],
+            [
+              57.53894,
+              30.853835
+            ],
+            [
+              57.533562,
+              30.852184
+            ],
+            [
+              57.528022,
+              30.850993
+            ],
+            [
+              57.522372,
+              30.850274
+            ],
+            [
+              57.516667,
+              30.850034
+            ],
+            [
+              57.510962,
+              30.850274
+            ],
+            [
+              57.505312,
+              30.850993
+            ],
+            [
+              57.499772,
+              30.852184
+            ],
+            [
+              57.494394,
+              30.853835
+            ],
+            [
+              57.48923,
+              30.855931
+            ],
+            [
+              57.484329,
+              30.858451
+            ],
+            [
+              57.47974,
+              30.86137
+            ],
+            [
+              57.475506,
+              30.864662
+            ],
+            [
+              57.471668,
+              30.868294
+            ],
+            [
+              57.468263,
+              30.872231
+            ],
+            [
+              57.465324,
+              30.876436
+            ],
+            [
+              57.462879,
+              30.880868
+            ],
+            [
+              57.460952,
+              30.885484
+            ],
+            [
+              57.45956,
+              30.89024
+            ],
+            [
+              57.458719,
+              30.89509
+            ],
+            [
+              57.458436,
+              30.899987
+            ],
+            [
+              57.458713,
+              30.904885
+            ],
+            [
+              57.459549,
+              30.909735
+            ],
+            [
+              57.460935,
+              30.914492
+            ],
+            [
+              57.462858,
+              30.91911
+            ],
+            [
+              57.465299,
+              30.923544
+            ],
+            [
+              57.468235,
+              30.927751
+            ],
+            [
+              57.471639,
+              30.93169
+            ],
+            [
+              57.475476,
+              30.935325
+            ],
+            [
+              57.479711,
+              30.938619
+            ],
+            [
+              57.484301,
+              30.941541
+            ],
+            [
+              57.489204,
+              30.944063
+            ],
+            [
+              57.494372,
+              30.946161
+            ],
+            [
+              57.499755,
+              30.947814
+            ],
+            [
+              57.505301,
+              30.949006
+            ],
+            [
+              57.510956,
+              30.949726
+            ],
+            [
+              57.516667,
+              30.949966
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · راور",
+        "description": "تیراندازی در محدوده دایره‌ای به شعاع ۳ مایل دریایی در نقطه مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "A2783/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۰۹/۱۷، ۰۶:۰۰",
+        "validTo": "۱۴۰۵/۰۹/۳۰، ۱۷:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۳ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1796697000,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "شهرستان راور",
+        "province": "استان کرمان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-08 06:00",
+        "validTo:en": "2026-12-21 17:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 3 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-08 06:00",
+        "validTo:ar": "2026-12-21 17:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 3 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-08 06:00",
+        "validTo:he": "2026-12-21 17:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 3 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-08 06:00",
+        "validTo:tr": "2026-12-21 17:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "3 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-08 06:00",
+        "validTo:ckb": "2026-12-21 17:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 3 میلی دەریایی",
+        "name:en": "Aviation Notice · Navigation Warning · Ravar",
+        "description:en": "Shooting will be conducted within a circular area with a radius of 3 nautical miles at the specified point.",
+        "city:en": "Ravar County",
+        "province:en": "Kerman",
+        "name:ar": "إشعار طيران · تحذير ملاحي · راور",
+        "description:ar": "سيتم إطلاق النار في منطقة دائرية لنصف قطر 3 أميال بحرية عند النقطة المحددة.",
+        "city:ar": "قضاء راور",
+        "province:ar": "كرمان",
+        "name:he": "הודעת תעופה · אזהרת ניווט · ראוור",
+        "description:he": "ירי יבוצע באזור מעגלי ברדיוס של 3 מיל ימי בנקודה המסומנת.",
+        "city:he": "מחוז ראוור",
+        "province:he": "כרמאן",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Raver",
+        "description:tr": "Belirtilen noktada 3 deniz mili yarıçapındaki dairesel alan içinde atış yapılacaktır.",
+        "city:tr": "Raver",
+        "province:tr": "Kirman",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی هاتوچۆی دەریایی · راوەر",
+        "description:ckb": "تەقەکردن لە سنووری بازنەیەکدا بە تیشکی ٣ میل دەریایی لە خاڵی دیاریکراودا ئەنجام دەدرێت.",
+        "city:ckb": "راوەر",
+        "province:ckb": "کرمان",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjc4My0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjc4My0yNg",
+        "sourceId": "notam-oiix-a2783-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-21T13:30:00.000Z",
+        "createdAt": "2026-12-07T11:46:25.647Z",
+        "updatedAt": "2026-12-07T11:46:25.647Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138848,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              45.65,
+              34.599932
+            ],
+            [
+              45.6619,
+              34.599451
+            ],
+            [
+              45.673684,
+              34.59801
+            ],
+            [
+              45.68524,
+              34.595624
+            ],
+            [
+              45.696455,
+              34.592317
+            ],
+            [
+              45.707221,
+              34.588119
+            ],
+            [
+              45.717435,
+              34.583072
+            ],
+            [
+              45.726997,
+              34.577225
+            ],
+            [
+              45.735816,
+              34.570633
+            ],
+            [
+              45.743806,
+              34.563361
+            ],
+            [
+              45.75089,
+              34.555478
+            ],
+            [
+              45.757001,
+              34.547061
+            ],
+            [
+              45.76208,
+              34.538191
+            ],
+            [
+              45.766078,
+              34.528954
+            ],
+            [
+              45.768957,
+              34.519438
+            ],
+            [
+              45.770689,
+              34.509736
+            ],
+            [
+              45.771259,
+              34.49994
+            ],
+            [
+              45.770661,
+              34.490146
+            ],
+            [
+              45.768901,
+              34.480447
+            ],
+            [
+              45.765997,
+              34.470936
+            ],
+            [
+              45.761977,
+              34.461706
+            ],
+            [
+              45.75688,
+              34.452846
+            ],
+            [
+              45.750756,
+              34.444439
+            ],
+            [
+              45.743663,
+              34.436568
+            ],
+            [
+              45.73567,
+              34.429307
+            ],
+            [
+              45.726855,
+              34.422727
+            ],
+            [
+              45.717301,
+              34.416891
+            ],
+            [
+              45.707101,
+              34.411854
+            ],
+            [
+              45.696352,
+              34.407666
+            ],
+            [
+              45.685159,
+              34.404366
+            ],
+            [
+              45.673629,
+              34.401985
+            ],
+            [
+              45.661871,
+              34.400548
+            ],
+            [
+              45.65,
+              34.400068
+            ],
+            [
+              45.638129,
+              34.400548
+            ],
+            [
+              45.626371,
+              34.401985
+            ],
+            [
+              45.614841,
+              34.404366
+            ],
+            [
+              45.603648,
+              34.407666
+            ],
+            [
+              45.592899,
+              34.411854
+            ],
+            [
+              45.582699,
+              34.416891
+            ],
+            [
+              45.573145,
+              34.422727
+            ],
+            [
+              45.56433,
+              34.429307
+            ],
+            [
+              45.556337,
+              34.436568
+            ],
+            [
+              45.549244,
+              34.444439
+            ],
+            [
+              45.54312,
+              34.452846
+            ],
+            [
+              45.538023,
+              34.461706
+            ],
+            [
+              45.534003,
+              34.470936
+            ],
+            [
+              45.531099,
+              34.480447
+            ],
+            [
+              45.529339,
+              34.490146
+            ],
+            [
+              45.528741,
+              34.49994
+            ],
+            [
+              45.529311,
+              34.509736
+            ],
+            [
+              45.531043,
+              34.519438
+            ],
+            [
+              45.533922,
+              34.528954
+            ],
+            [
+              45.53792,
+              34.538191
+            ],
+            [
+              45.542999,
+              34.547061
+            ],
+            [
+              45.54911,
+              34.555478
+            ],
+            [
+              45.556194,
+              34.563361
+            ],
+            [
+              45.564184,
+              34.570633
+            ],
+            [
+              45.573003,
+              34.577225
+            ],
+            [
+              45.582565,
+              34.583072
+            ],
+            [
+              45.592779,
+              34.588119
+            ],
+            [
+              45.603545,
+              34.592317
+            ],
+            [
+              45.61476,
+              34.595624
+            ],
+            [
+              45.626316,
+              34.59801
+            ],
+            [
+              45.6381,
+              34.599451
+            ],
+            [
+              45.65,
+              34.599932
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · قصر شیرین",
+        "description": "تیراندازی در محدوده دایره‌ای به شعاع ۶ مایل دریایی در نقطه مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "B0658/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۰۹/۳۰، ۰۸:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۰۱، ۰۰:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۶ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1797827400,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "شهرستان قصر شیرین",
+        "province": "استان کرمانشاه",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-21 08:00",
+        "validTo:en": "2026-12-22 00:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 6 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-21 08:00",
+        "validTo:ar": "2026-12-22 00:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 6 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-21 08:00",
+        "validTo:he": "2026-12-22 00:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 6 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-21 08:00",
+        "validTo:tr": "2026-12-22 00:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "6 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-21 08:00",
+        "validTo:ckb": "2026-12-22 00:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 6 میلی دەریایی",
+        "name:en": "Aviation Notice · Navigation Warning · Qasr-e Shirin",
+        "description:en": "Shooting will take place within a circular area with a radius of 6 nautical miles at the specified point.",
+        "city:en": "Qasr-e Shirin County",
+        "province:en": "Kermanshah",
+        "name:ar": "إشعار طيران · تحذير ملاحي · قصر شيرين",
+        "description:ar": "سوف يتم إطلاق النار في منطقة دائرية فنصف قطرها 6 أعيان بحرية في النقطة المحددة.",
+        "city:ar": "قضاء قصر شيرين",
+        "province:ar": "كرمانشاه",
+        "name:he": "הודעת תעופה · אזהרת ניווט · קסר-י שירין",
+        "description:he": "ירי יבוצע ברדיוס של 6 מיל ימי מסביב לנקודה המסומנת.",
+        "city:he": "נפת קסר-י שירין",
+        "province:he": "כרמאנשאה",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Kasr-ı Şirin",
+        "description:tr": "Belirtilen noktada 6 deniz mili yarıçapındaki dairevi alan içerisinde ateş açılacaktır.",
+        "city:tr": "Kasr-ı Şirin",
+        "province:tr": "Kirmanşah",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی هاتووچۆی دەریایی · قەسری شیرین",
+        "description:ckb": "تەقەکردن لە سنووری بازنەیەکدا بە تیشکی ٦ میل دەریایی لە خاڵی دیاریکراودا ئەنجام دەدرێت.",
+        "city:ckb": "قەسری شیرین",
+        "province:ckb": "کرماشان",
+        "id": "Mzg6bm90YW0tb2lpeC1iMDY1OC0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1iMDY1OC0yNg",
+        "sourceId": "notam-oiix-b0658-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-21T20:30:00.000Z",
+        "createdAt": "2026-12-07T14:31:28.211Z",
+        "updatedAt": "2026-12-07T14:31:28.211Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138849,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              57.466667,
+              33.299955
+            ],
+            [
+              57.47448,
+              33.299634
+            ],
+            [
+              57.482217,
+              33.298674
+            ],
+            [
+              57.489805,
+              33.297084
+            ],
+            [
+              57.497169,
+              33.29488
+            ],
+            [
+              57.504238,
+              33.292082
+            ],
+            [
+              57.510945,
+              33.288719
+            ],
+            [
+              57.517225,
+              33.284822
+            ],
+            [
+              57.523017,
+              33.280429
+            ],
+            [
+              57.528266,
+              33.275582
+            ],
+            [
+              57.53292,
+              33.270328
+            ],
+            [
+              57.536936,
+              33.264718
+            ],
+            [
+              57.540274,
+              33.258806
+            ],
+            [
+              57.542903,
+              33.252649
+            ],
+            [
+              57.544797,
+              33.246306
+            ],
+            [
+              57.545938,
+              33.239838
+            ],
+            [
+              57.546316,
+              33.233308
+            ],
+            [
+              57.545926,
+              33.226778
+            ],
+            [
+              57.544773,
+              33.220311
+            ],
+            [
+              57.542869,
+              33.213971
+            ],
+            [
+              57.540231,
+              33.207816
+            ],
+            [
+              57.536885,
+              33.201908
+            ],
+            [
+              57.532864,
+              33.196302
+            ],
+            [
+              57.528206,
+              33.191054
+            ],
+            [
+              57.522957,
+              33.186212
+            ],
+            [
+              57.517166,
+              33.181824
+            ],
+            [
+              57.510889,
+              33.177931
+            ],
+            [
+              57.504188,
+              33.174572
+            ],
+            [
+              57.497126,
+              33.171779
+            ],
+            [
+              57.489771,
+              33.169578
+            ],
+            [
+              57.482194,
+              33.16799
+            ],
+            [
+              57.474468,
+              33.167032
+            ],
+            [
+              57.466667,
+              33.166711
+            ],
+            [
+              57.458866,
+              33.167032
+            ],
+            [
+              57.45114,
+              33.16799
+            ],
+            [
+              57.443563,
+              33.169578
+            ],
+            [
+              57.436208,
+              33.171779
+            ],
+            [
+              57.429146,
+              33.174572
+            ],
+            [
+              57.422445,
+              33.177931
+            ],
+            [
+              57.416168,
+              33.181824
+            ],
+            [
+              57.410377,
+              33.186212
+            ],
+            [
+              57.405128,
+              33.191054
+            ],
+            [
+              57.40047,
+              33.196302
+            ],
+            [
+              57.396449,
+              33.201908
+            ],
+            [
+              57.393103,
+              33.207816
+            ],
+            [
+              57.390465,
+              33.213971
+            ],
+            [
+              57.388561,
+              33.220311
+            ],
+            [
+              57.387408,
+              33.226778
+            ],
+            [
+              57.387018,
+              33.233308
+            ],
+            [
+              57.387396,
+              33.239838
+            ],
+            [
+              57.388537,
+              33.246306
+            ],
+            [
+              57.390431,
+              33.252649
+            ],
+            [
+              57.39306,
+              33.258806
+            ],
+            [
+              57.396398,
+              33.264718
+            ],
+            [
+              57.400414,
+              33.270328
+            ],
+            [
+              57.405068,
+              33.275582
+            ],
+            [
+              57.410317,
+              33.280429
+            ],
+            [
+              57.416109,
+              33.284822
+            ],
+            [
+              57.422389,
+              33.288719
+            ],
+            [
+              57.429096,
+              33.292082
+            ],
+            [
+              57.436165,
+              33.29488
+            ],
+            [
+              57.443529,
+              33.297084
+            ],
+            [
+              57.451117,
+              33.298674
+            ],
+            [
+              57.458854,
+              33.299634
+            ],
+            [
+              57.466667,
+              33.299955
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · طبس",
+        "description": "تیراندازی در محدوده دایره‌ای به شعاع ۴ مایل دریایی پیرامون نقطه مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "B0659/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۱۰/۰۵، ۰۷:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۱۵، ۲۱:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۴ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1798255800,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "شهرستان طبس",
+        "province": "استان خراسان جنوبی",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-26 07:00",
+        "validTo:en": "2027-01-05 21:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 4 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-26 07:00",
+        "validTo:ar": "2027-01-05 21:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 4 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-26 07:00",
+        "validTo:he": "2027-01-05 21:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 4 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-26 07:00",
+        "validTo:tr": "2027-01-05 21:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "4 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-26 07:00",
+        "validTo:ckb": "2027-01-05 21:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 4 میلی دەریایی",
+        "name:en": "Aeronautical Notice · Navigation Warning · Tabas",
+        "description:en": "Shooting will take place within a circular area with a radius of 4 nautical miles around the specified point.",
+        "city:en": "Tabas County",
+        "province:en": "South Khorasan",
+        "name:ar": "إشعار طيران · تحذير ملاحي · طبس",
+        "description:ar": "سيتم إطلاق النار في منطقة دائرية بنصف قطر 4 أميال البحرية حول النقطة المحمدة.",
+        "city:ar": "طبس",
+        "province:ar": "خراسان الجنوبية",
+        "name:he": "הודעת תעופה · אזהרת ניווט · טבס",
+        "description:he": "ירי יבוצע באזור מעגלי ברדיוס של 4 מיל ימי מסביב לנקודה המסומנת.",
+        "city:he": "מחוז טבס",
+        "province:he": "ח'וראסאן הדרומית",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Tıbes",
+        "description:tr": "Atışlar, belirtilen noktanın etrafındaki 4 deniz mili yarıçapındaki dairesel alanda gerçekleştirilecektir.",
+        "city:tr": "Tıbes",
+        "province:tr": "Güney Horasan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی هاتوچۆی دەریایی و ئاسمانی · تەبەس",
+        "description:ckb": "تیربارانکردن لە سنووری بازنەیەکدا بە تیشکۆیی ٤ میل دەریایی لە دەوروبەری خاڵی دیاریکراودا ئەنجام درێت.",
+        "city:ckb": "تەبەس",
+        "province:ckb": "خوراسانی باشوور",
+        "id": "Mzg6bm90YW0tb2lpeC1iMDY1OS0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1iMDY1OS0yNg",
+        "sourceId": "notam-oiix-b0659-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-05T17:30:00.000Z",
+        "createdAt": "2026-12-07T14:46:26.994Z",
+        "updatedAt": "2026-12-07T14:46:26.994Z"
+      }
     }
   ],
   "metadata": {
-    "total": 7,
+    "total": 15,
     "layerId": 38,
     "clustered": false,
     "simplified": false

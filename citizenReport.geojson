@@ -17897,10 +17897,110 @@
         "createdAt": "2026-12-06T06:44:07.724Z",
         "updatedAt": "2026-12-06T06:44:07.724Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138873,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.596742146779576,
+          37.25626454902685
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش فعالیت بالگرد",
+        "city": "رشت",
+        "province": "استان گیلان",
+        "date": 1796654151,
+        "description": "امروز بعد از فعال شدن پدافند رشت به مدت ۲ ساعت هلیکوپتر ارتش شهر را دور زد",
+        "sources": "",
+        "name:en": "Helicopter Activity Report",
+        "description:en": "Today, after the activation of Rasht's air defense, an army helicopter circled the city for 2 hours.",
+        "city:en": "Rasht",
+        "province:en": "Gilan",
+        "name:ar": "تقرير عن نشاط مروحية",
+        "description:ar": "اليوم، وبعد تفعيل الدفاع الجوي في رشت، جابت مروحية تابعة للجيش في سماء المدينة لمدة ساعتين",
+        "city:ar": "رشت",
+        "province:ar": "جيلان",
+        "name:he": "דיווח על פעילות מסוק",
+        "description:he": "היום, לאחר שהופעלה ההגנה האווירית של רשת, חג מסוק של הצבא מעל העיר במשך שעתיים",
+        "city:he": "רשת",
+        "province:he": "גילאן",
+        "name:tr": "Helikopter Faaliyet Raporu",
+        "description:tr": "Bugün Reşt hava savunması aktif hale geldikten sonra, ordu helikopteri 2 saat boyunca şehir turu attı.",
+        "city:tr": "Reşt",
+        "province:tr": "Gilan",
+        "name:ckb": "ڕاپۆرتی چالاکیی هێلیکۆپتەر",
+        "description:ckb": "ئەمڕۆ دوای چالاکبوونی بەرگریی ئاسمانیی ڕەشت بۆ ماوەی ٢ کاتژمێر هێلیکۆپتەری سوپا بە دەوری شاردا گەڕا",
+        "city:ckb": "ڕەشت",
+        "province:ckb": "گیلان",
+        "id": "MzY6MDhkYWQ5YjhiNGJl",
+        "publicId": "MzY6MDhkYWQ5YjhiNGJl",
+        "sourceId": "08dad9b8b4be",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-07T19:56:47.709Z",
+        "updatedAt": "2026-12-07T19:56:55.468Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138874,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.593898337334394,
+          37.24919739791547
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش فعالیت پدافندی",
+        "city": "رشت",
+        "province": "استان گیلان",
+        "date": 1796653974,
+        "description": "فعال شدن پدافند هوایی رشت حوالی مسکن مهر",
+        "sources": "",
+        "name:en": "Air Defense Activity Report",
+        "description:en": "Activation of the Rasht air defense around Maskan-e Mehr",
+        "city:en": "Rasht",
+        "province:en": "Gilan",
+        "name:ar": "تقرير عن نشاط الدفاع الجوي",
+        "description:ar": "تفعيل الدفاع الجوي في رشت بالقرب من مشروع مسكن مهر",
+        "city:ar": "رشت",
+        "province:ar": "جيلان",
+        "name:he": "דיווח על פעילות הגנה אווירית",
+        "description:he": "הפעלת ההגנה האווירית של רשת בסביבות מסכן-א מהר",
+        "city:he": "רשת",
+        "province:he": "גילאן",
+        "name:tr": "Hava savunma faaliyet raporu",
+        "description:tr": "Reşt'te Mesken-e Mehr civarında hava savunmasının devreye girmesi",
+        "city:tr": "Reşt",
+        "province:tr": "Gilan",
+        "name:ckb": "ڕاپۆرتی چالاکیی بەرگریی ئاسمانی",
+        "description:ckb": "چالاکبوونی بەرگریی ئاسمانیی ڕەشت لە نزیک مەسکەنی مەهر",
+        "city:ckb": "ڕەشت",
+        "province:ckb": "گیلان",
+        "id": "MzY6ZDVmYWQ0OWQ1MjQ0",
+        "publicId": "MzY6ZDVmYWQ0OWQ1MjQ0",
+        "sourceId": "d5fad49d5244",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-07T19:58:02.787Z",
+        "updatedAt": "2026-12-07T19:58:02.787Z"
+      }
     }
   ],
   "metadata": {
-    "total": 367,
+    "total": 369,
     "layerId": 36,
     "clustered": false,
     "simplified": false

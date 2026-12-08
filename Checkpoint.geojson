@@ -15202,10 +15202,109 @@
         "createdAt": "2026-12-05T01:26:01.901Z",
         "updatedAt": "2026-12-05T01:26:01.901Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138868,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.32294800132513,
+          35.753426902855196
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1796668109,
+        "description": "ایست بازرسی به هدف اذیت کردن مردم در بلوار سردار جنگل، پونک تهران.",
+        "sources": "",
+        "name:en": "Checkpost",
+        "description:en": "A checkpost aimed at harassing people on Sardar Jangal Boulevard, Poonak, Tehran.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "نقطة تفتيش",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מחסום בידוק",
+        "description:he": "מחסום בידוק שמטרתו להציק לאנשים בשדרות סרדאר-א ג'אנגאל, פונאק, טהראן.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Tahran'ın Ponak semtindeki Sardar Cengel Bulvarı'nda halkı taciz etmek amacıyla kurulan kontrol noktası.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "خاڵی پشکنین بە ئامانجی ئازاردانی خەڵک لە بلواری سەردار جەنگەڵ، پۆنەکی تاران.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "Mzk6N2E4MDRmMjRiMjlj",
+        "publicId": "Mzk6N2E4MDRmMjRiMjlj",
+        "sourceId": "7a804f24b29c",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-07T19:48:46.035Z",
+        "updatedAt": "2026-12-07T19:48:46.035Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138872,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.644654113799334,
+          37.372366057579015
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "اشکیک",
+        "province": "استان گیلان",
+        "date": 1796654250,
+        "description": "ایست بازرسی شبانه سپاه پاسداران در دهستان چوکام (مسیر انزلی - رشت)",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "Nighttime checkpoint of the Islamic Revolutionary Guard Corps in Chukam rural district (Anzali - Rasht route)",
+        "city:en": "Ashkik",
+        "province:en": "Gilan",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "نقطة تفتيش ليلية لحرس الثورة الإسلامية في ناحية شوكام (طريق بندرانزلي - رشت)",
+        "city:ar": "أشكيك",
+        "province:ar": "جيلان",
+        "name:he": "מחסום בדיקה",
+        "description:he": "מחסום בדיקה לילי של משמרות המהפכה במועצה האזורית צ'וכאם (בציר אנזאלי - רשת)",
+        "city:he": "אשכיכ",
+        "province:he": "גילאן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Çukam köyünde (Anzeli - Reşt güzergahı) Devrim Muhafızları'nın gece kontrol noktası",
+        "city:tr": "Eşkik",
+        "province:tr": "Gilan",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "خاڵی پشکنینی شەوانەی سوپای پاسداران لە دێهستانی چوکام (ڕێگای ئەنزەلی - ڕەشت)",
+        "city:ckb": "ئەشکیک",
+        "province:ckb": "گیلان",
+        "id": "Mzk6MzAzYTIzODI0NzY4",
+        "publicId": "Mzk6MzAzYTIzODI0NzY4",
+        "sourceId": "303a23824768",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-07T19:55:06.213Z",
+        "updatedAt": "2026-12-07T19:55:06.213Z"
+      }
     }
   ],
   "metadata": {
-    "total": 312,
+    "total": 314,
     "layerId": 39,
     "clustered": false,
     "simplified": false

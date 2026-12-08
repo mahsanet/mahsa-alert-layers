@@ -107709,10 +107709,60 @@
         "createdAt": "2026-12-05T07:52:51.413Z",
         "updatedAt": "2026-12-05T07:52:51.413Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138875,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.06641639859947,
+          26.965012518068875
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج",
+        "date": 1796633419,
+        "city": "درگهان",
+        "province": "استان هرمزگان",
+        "name:en": "Basij Base",
+        "description:en": "Basij Base",
+        "city:en": "Dargahan",
+        "province:en": "Hormozgan",
+        "name:ar": "قاعدة البسيط (البسيج)",
+        "description:ar": "قاعدة البسيط (البسيج)",
+        "city:ar": "دركهان",
+        "province:ar": "هرمزكان",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג'",
+        "city:he": "דרגהאן",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Besih Üssü",
+        "description:tr": "Besih üssü",
+        "city:tr": "Dergihan",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج",
+        "city:ckb": "دەرگەهان",
+        "province:ckb": "ھورمزگان",
+        "id": "MTpmZjIyZDkxOTZjMTg",
+        "publicId": "MTpmZjIyZDkxOTZjMTg",
+        "sourceId": "ff22d9196c18",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-07T19:59:40.568Z",
+        "updatedAt": "2026-12-07T20:00:40.883Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2417,
+    "total": 2418,
     "layerId": 1,
     "clustered": false,
     "simplified": false

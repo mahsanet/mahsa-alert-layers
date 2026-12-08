@@ -13202,10 +13202,61 @@
         "createdAt": "2026-11-29T00:22:07.895Z",
         "updatedAt": "2026-11-29T00:22:49.653Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138867,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.41055154679631,
+          35.70463367019828
+        ]
+      },
+      "properties": {
+        "status": "active",
+        "name:fa": "اعتراضات دانشجویی امیرکبیر",
+        "date": 1796639400,
+        "sources": "https://x.com/ScarFace_2582/status/2129923743476584602, https://x.com/nany892865hassa/status/2129924735496561089, ",
+        "geolocates": "",
+        "description": "هم‌زمان با شکل‌گیری اعتراضات گسترده ضدحکومتی در دانشگاه‌های ایران، دانشجویان دانشگاه صنعتی امیرکبیر تهران در جریان تجمع اعتراضی خود شعار «ننگ بر سه فاسد، ملا، چپی، مجاهد» سر دادند.",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Amirkabir Student Protests",
+        "description:en": "Simultaneously with the formation of widespread anti-government protests in Iranian universities, students at Tehran's Amirkabir University of Technology chanted 'Shame on the three corrupt ones: mullah, leftist, mojahed' during their protest gathering.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "الاحتجاجات الطلابية في أمير كبير",
+        "description:ar": "بالتزامن مع تشكّل الاحتجاجات المناهضة للحكومة على نطاق واسع في الجامعات الإيرانية، ردد طلاب جامعة أمير كبير للتكنولوجيا في طهران خلال تجمعهم الاحتجاجي شعار «العار لثلاثة فاسدين: الملا، واليساري، والمجاهد».",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מחאות הסטודנטים באמיר כביר",
+        "description:he": "במקביל להתרחבות המחאות הנרחבות נגד המשטר באוניברסיטאות באיראן, סטודנטים מאוניברסיטת אמיר כביר לטכנולוגיה בטהראן קראו במהלך הפגנתם את הסיסמה \"חרפה לשלושת המושחתים: מולא, שמאלני, מוג'אהד\".",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Amirkebir Öğrenci Protestoları",
+        "description:tr": "İran üniversitelerinde geniş çaplı hükümet karşıtı protestoların şekillenmesiyle eş zamanlı olarak, Tahran Amirkebir Teknoloji Üniversitesi öğrencileri düzenledikleri protesto gösterisinde 'Üç yobaza lanet olsun: mollaya, solcuya, mücahide' sloganı attılar.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "ناڕەزایەتییە خوێندکارییەکانی ئەمیرکەبیر",
+        "description:ckb": "هاوکات لەگەڵ سەرهەڵدانی ناڕەزایەتییە بەرفراوانەکانی دژەحکومەتی لە زانکۆکانی ئێران، خوێندکارانی زانکۆی سەعنەتیی ئەمیرکەبیری تاران لە ڕەوتی کۆبوونەوەی ناڕەزایەتییاندا دروشمی «ننگ بر سه فاسد، ملا، چپی، مجاهد»یان وتەوە.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTU6ZTZiMmMxMDQ3OTBk",
+        "publicId": "MTU6ZTZiMmMxMDQ3OTBk",
+        "sourceId": "e6b2c104790d",
+        "layerId": 15,
+        "type": "event",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-07T19:46:11.321Z",
+        "updatedAt": "2026-12-07T19:47:09.528Z"
+      }
     }
   ],
   "metadata": {
-    "total": 291,
+    "total": 292,
     "layerId": 15,
     "clustered": false,
     "simplified": false
