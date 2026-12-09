@@ -25829,10 +25829,110 @@
         "createdAt": "2026-12-07T19:49:23.695Z",
         "updatedAt": "2026-12-07T19:49:23.695Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138890,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.303855534642935,
+          35.75138987750891
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروی انتظامی",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1796682813,
+        "description": "استقرار چند دستگاه سمند نیروی انتظامی",
+        "sources": "",
+        "name:en": "Law Enforcement Gathering",
+        "description:en": "Stationing of several Law Enforcement Samand vehicles",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "تجمع قوى الأمن الداخلي",
+        "description:ar": "انتشار عدة سيارات من طراز سمند تابعة لقوى الأمن الداخلي",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "התקהלות של כוחות הפיקוח המשטרתי",
+        "description:he": "פריסה של מספר כלי רכב מסוג סמנד של כוחות הפיקוח המשטרתי",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Emniyet Güçleri Toplanması",
+        "description:tr": "Emniyet güçlerine ait birkaç Samand tipi aracın konuşlandırılması",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "خۆپیشاندانی هێزی ئانتزامی",
+        "description:ckb": "گیرساندنەوەی چەند ئۆتۆمبێلێکی سەمەندی هێزی ئانتزامی",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDA6ZDE5Y2U3YmU4MWEz",
+        "publicId": "NDA6ZDE5Y2U3YmU4MWEz",
+        "sourceId": "d19ce7be81a3",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-08T03:03:09.558Z",
+        "updatedAt": "2026-12-08T03:03:09.558Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138892,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.841340160329366,
+          28.965366346787818
+        ]
+      },
+      "properties": {
+        "name:fa": "استقرار نیروهای سرکوب",
+        "city": "بوشهر",
+        "province": "استان بوشهر",
+        "date": 1796674089,
+        "description": "بیشتر اوقات نیروهای سرکوب در این مکان مستقر هستند به دلیل نزدیکی به مرکز شهر.",
+        "sources": "",
+        "name:en": "Stationing of suppression forces",
+        "description:en": "Most of the time, suppression forces are stationed at this location due to its proximity to the city center.",
+        "city:en": "Bushehr",
+        "province:en": "Bushehr",
+        "name:ar": "انتشار قوات القمع",
+        "description:ar": "في معظم الأوقات تتمركز قوات القمع في هذا الموقع بسبب قربه من وسط المدينة.",
+        "city:ar": "بوشهر",
+        "province:ar": "بوشهر",
+        "name:he": "פריסת כוחות דיכוי",
+        "description:he": "רוב הזמן כוחות הדיכוי פרוסים במקום זה בשל קרבתו למרכז העיר.",
+        "city:he": "בושהר",
+        "province:he": "בושהר",
+        "name:tr": "Baskı güçlerinin konuşlanması",
+        "description:tr": "Şehir merkezine yakınlığı nedeniyle baskı güçleri çoğunlukla bu konumda konuşlanmaktadır.",
+        "city:tr": "Buşehr",
+        "province:tr": "Buşehr",
+        "name:ckb": "جێگیربوونی هێزە سەرکوتکەرەکان",
+        "description:ckb": "زۆربەی کات هێزە سەرکوتکەرەکان لەم شوێنەدا جێگیر دەبن بەهۆی نزیکییان لە ناوەندی شارەوە.",
+        "city:ckb": "بووشەهر",
+        "province:ckb": "بووشەھر",
+        "id": "NDA6OTIxZjk4NmIyOTYy",
+        "publicId": "NDA6OTIxZjk4NmIyOTYy",
+        "sourceId": "921f986b2962",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-08T03:04:37.520Z",
+        "updatedAt": "2026-12-08T03:04:43.554Z"
+      }
     }
   ],
   "metadata": {
-    "total": 526,
+    "total": 528,
     "layerId": 40,
     "clustered": false,
     "simplified": false

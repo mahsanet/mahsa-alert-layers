@@ -1395,98 +1395,6 @@
     },
     {
       "type": "Feature",
-      "id": 138770,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              49.6,
-              37.45833
-            ],
-            [
-              49.69306,
-              37.58611
-            ],
-            [
-              49.50833,
-              37.58611
-            ],
-            [
-              49.6,
-              37.45833
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · منطقه پروازی تهران (ایران)",
-        "description": "تیراندازی در محدوده مشخص‌شده انجام خواهد شد.",
-        "notamNumber": "A2755/26",
-        "fir": "منطقه پروازی تهران (ایران)",
-        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
-        "validFrom": "۱۴۰۵/۰۹/۱۷، ۰۷:۰۰",
-        "validTo": "۱۴۰۵/۰۹/۱۷، ۰۹:۰۰",
-        "shapeSource": "منطقه OID45 طبق AIP ایران",
-        "notamSource": "FAA NMS-API",
-        "date": 1796700600,
-        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
-        "areaCodes": "OID45",
-        "fir:en": "Tehran FIR (Iran)",
-        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
-        "validFrom:en": "2026-12-08 07:00",
-        "validTo:en": "2026-12-08 09:00",
-        "flBand:en": "From ground level to unlimited",
-        "shapeSource:en": "Area OID45 per Iran AIP",
-        "fir:ar": "منطقة طيران طهران (إيران)",
-        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
-        "validFrom:ar": "2026-12-08 07:00",
-        "validTo:ar": "2026-12-08 09:00",
-        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
-        "shapeSource:ar": "المنطقة OID45 وفق AIP إيران",
-        "fir:he": "מרחב הטיסה טהראן (איראן)",
-        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
-        "validFrom:he": "2026-12-08 07:00",
-        "validTo:he": "2026-12-08 09:00",
-        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
-        "shapeSource:he": "אזור OID45 לפי AIP איראן",
-        "fir:tr": "Tahran uçuş bölgesi (İran)",
-        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
-        "validFrom:tr": "2026-12-08 07:00",
-        "validTo:tr": "2026-12-08 09:00",
-        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
-        "shapeSource:tr": "İran AIP'ye göre OID45 bölgesi",
-        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
-        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
-        "validFrom:ckb": "2026-12-08 07:00",
-        "validTo:ckb": "2026-12-08 09:00",
-        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
-        "shapeSource:ckb": "ناوچەی OID45 بەپێی AIP ئێران",
-        "name:en": "Aviation Notice · Airspace Restriction · Tehran Flight Zone (Iran)",
-        "description:en": "Shooting will take place within the specified area.",
-        "name:ar": "إشعار الطيران · قيود على المجال الجوي · منطقة الطيران في طهران (إيران)",
-        "description:ar": "سيتناول إطلاق النار في النطاق المحدد.",
-        "name:he": "הודעת תעופה · הגבלת המרחב האווירי · אזור הטיסה טהראן (איראן)",
-        "description:he": "ירי יבוצע בתוך האזור המוגדר.",
-        "name:tr": "Havacılık Duyurusu · Hava Sahası Kısıtlaması · Tahran Uçuş Bölgesi (İran)",
-        "description:tr": "Belirtilen alanda atış yapılacaktır.",
-        "name:ckb": "ئاستانەی فڕۆکەوانی · سنووردارکردنی بۆشایی ئاسمانی · ناوچەی فڕینی تاران (ئێران)",
-        "description:ckb": "تەقەکردن لە سنووری دیاریکراودا ئەنجام دەدرێت.",
-        "id": "Mzg6bm90YW0tb2lpeC1hMjc1NS0yNg",
-        "publicId": "Mzg6bm90YW0tb2lpeC1hMjc1NS0yNg",
-        "sourceId": "notam-oiix-a2755-26",
-        "layerId": 38,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": "2026-12-08T05:30:00.000Z",
-        "createdAt": "2026-12-06T10:49:25.700Z",
-        "updatedAt": "2026-12-06T10:49:25.700Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 138815,
       "geometry": {
         "type": "Polygon",
@@ -3065,7 +2973,7 @@
     }
   ],
   "metadata": {
-    "total": 15,
+    "total": 14,
     "layerId": 38,
     "clustered": false,
     "simplified": false

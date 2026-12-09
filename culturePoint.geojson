@@ -74782,117 +74782,6 @@
     },
     {
       "type": "Feature",
-      "id": 3259,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              52.532231,
-              29.6258394
-            ],
-            [
-              52.5326486,
-              29.6255781
-            ],
-            [
-              52.5325519,
-              29.6254613
-            ],
-            [
-              52.5324577,
-              29.6255203
-            ],
-            [
-              52.5324291,
-              29.6254858
-            ],
-            [
-              52.5323704,
-              29.6255225
-            ],
-            [
-              52.5323637,
-              29.6255144
-            ],
-            [
-              52.5320532,
-              29.6257086
-            ],
-            [
-              52.5320599,
-              29.6257168
-            ],
-            [
-              52.532016,
-              29.6257443
-            ],
-            [
-              52.5320548,
-              29.6257912
-            ],
-            [
-              52.5320462,
-              29.6257966
-            ],
-            [
-              52.5320632,
-              29.6258172
-            ],
-            [
-              52.5320707,
-              29.6258126
-            ],
-            [
-              52.5321137,
-              29.6258645
-            ],
-            [
-              52.5322046,
-              29.6258076
-            ],
-            [
-              52.532231,
-              29.6258394
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "id": "MTc6OTcxNA",
-        "city": "شیراز",
-        "osm_id": "w537229883",
-        "name:fa": "استانداری فارس",
-        "province": "استان فارس",
-        "name:en": "Fars Provincial Governorship",
-        "city:en": "Shiraz",
-        "province:en": "Fars",
-        "name:ar": "مبنى محافظة فارس",
-        "city:ar": "شيراز",
-        "province:ar": "فارس",
-        "name:he": "ממשל מחוז פארס",
-        "city:he": "שיראז",
-        "province:he": "פארס",
-        "name:tr": "Fars Valiliği",
-        "city:tr": "Şiraz",
-        "province:tr": "Fars",
-        "name:ckb": "پارێزگاریی فارس",
-        "city:ckb": "شیراز",
-        "province:ckb": "فارس",
-        "publicId": "MTc6OTcxNA",
-        "sourceId": "9714",
-        "layerId": 17,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-11T20:52:43.628Z",
-        "updatedAt": "2026-03-11T20:52:43.628Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 3260,
       "geometry": {
         "type": "Polygon",
@@ -125419,6 +125308,84 @@
         "expirationDate": null,
         "createdAt": "2026-12-07T21:56:49.764Z",
         "updatedAt": "2026-12-07T21:58:04.839Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 138893,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.53234424816145,
+              29.625164321229718
+            ],
+            [
+              52.53170836036091,
+              29.62570128762114
+            ],
+            [
+              52.53220789892262,
+              29.62624347001885
+            ],
+            [
+              52.53284856272032,
+              29.625790571187423
+            ],
+            [
+              52.53264525812213,
+              29.62551730920329
+            ],
+            [
+              52.5325232493752,
+              29.62538215593885
+            ],
+            [
+              52.53247581814239,
+              29.625310966334723
+            ],
+            [
+              52.53241451551233,
+              29.62529735083079
+            ],
+            [
+              52.53234424816145,
+              29.625164321229718
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "city": "شیراز",
+        "name:fa": "استانداری فارس",
+        "province": "استان فارس",
+        "name:en": "Fars Governorate",
+        "city:en": "Shiraz",
+        "province:en": "Fars",
+        "name:ar": "مبنى محافظة فارس",
+        "city:ar": "شيراز",
+        "province:ar": "فارس",
+        "name:he": "ממשל מחוז פארס",
+        "city:he": "שיראז",
+        "province:he": "פארס",
+        "name:tr": "Fars Valiliği",
+        "city:tr": "Şiraz",
+        "province:tr": "Fars",
+        "name:ckb": "ئەنجومەنی پارێزگای فارس",
+        "city:ckb": "شیراز",
+        "province:ckb": "فارس",
+        "id": "MTc6N2VlZWM2ODViZTYw",
+        "publicId": "MTc6N2VlZWM2ODViZTYw",
+        "sourceId": "7eeec685be60",
+        "layerId": 17,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-08T03:05:44.500Z",
+        "updatedAt": "2026-12-08T03:05:44.500Z"
       }
     }
   ],

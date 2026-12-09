@@ -17997,10 +17997,60 @@
         "createdAt": "2026-12-07T19:58:02.787Z",
         "updatedAt": "2026-12-07T19:58:02.787Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138891,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.36878447270729,
+          38.08129907909532
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش فعالیت جنگنده",
+        "city": "شهرستان تبریز",
+        "province": "استان آذربایجان شرقی",
+        "date": 1796682133,
+        "description": "گزارش فعالیت جنگنده در تبریز",
+        "sources": "",
+        "name:en": "Fighter jet activity report",
+        "description:en": "Report of fighter jet activity in Tabriz",
+        "city:en": "Tabriz",
+        "province:en": "East Azerbaijan",
+        "name:ar": "تقرير عن نشاط مقاتلات",
+        "description:ar": "تقرير عن نشاط طائرات مقاتلة في تبريز",
+        "city:ar": "تبريز",
+        "province:ar": "أذربيجان الشرقية",
+        "name:he": "דיווח על פעילות מטוסי קרב",
+        "description:he": "דיווח על פעילות מטוסי קרב בתבריז",
+        "city:he": "מחוז תבריז",
+        "province:he": "אזרבייג'ן המזרחית",
+        "name:tr": "Savaş uçağı faaliyet raporu",
+        "description:tr": "Tebriz'de savaş uçağı faaliyet raporu",
+        "city:tr": "Tebriz",
+        "province:tr": "Doğu Azerbaycan",
+        "name:ckb": "ڕاپۆرتی چالاکیی فڕۆکەی جەنگی",
+        "description:ckb": "ڕاپۆرتی چالاکیی فڕۆکەی جەنگی لە تەورێز",
+        "city:ckb": "تەورێز",
+        "province:ckb": "ئازەربایجانی ڕۆژھەڵات",
+        "id": "MzY6M2I0NjcyZDk5OWJk",
+        "publicId": "MzY6M2I0NjcyZDk5OWJk",
+        "sourceId": "3b4672d999bd",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-08T03:03:42.051Z",
+        "updatedAt": "2026-12-08T03:03:46.572Z"
+      }
     }
   ],
   "metadata": {
-    "total": 369,
+    "total": 370,
     "layerId": 36,
     "clustered": false,
     "simplified": false
