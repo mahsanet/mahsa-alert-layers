@@ -25929,10 +25929,110 @@
         "createdAt": "2026-12-08T03:04:37.520Z",
         "updatedAt": "2026-12-08T03:04:43.554Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139009,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.5840185880661,
+          37.28933729185209
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای سپاه",
+        "city": "رشت",
+        "province": "استان گیلان",
+        "date": 1796822737,
+        "description": "چندین سپاهی با موتور و اسلحه جلوی بانک صادرات و رستورانی ایستاده‌اند",
+        "sources": "",
+        "name:en": "IRGC Forces Gathering",
+        "description:en": "Several IRGC members with motorcycles and firearms are standing in front of Bank Saderat and a restaurant.",
+        "city:en": "Rasht",
+        "province:en": "Gilan",
+        "name:ar": "تجمع قوات الحرس الثوري",
+        "description:ar": "يقف العديد من عناصر الحرس الثوري مع دراجات نارية وأسلحة أمام بنك صادرات ومطعم",
+        "city:ar": "رشت",
+        "province:ar": "جيلان",
+        "name:he": "התקהלות כוחות משמרות המהפכה",
+        "description:he": "מספר אנשי משמרות המהפכה עם אופנועים ונשק עומדים מול בנק סאדראת ומסעדה",
+        "city:he": "רשת",
+        "province:he": "גילאן",
+        "name:tr": "Devrim Muhafızları Güçlerinin Toplanması",
+        "description:tr": "Motosikletli ve silahlı birkaç Devrim Muhafızları mensubu Sadırat Bankası ve bir restoranın önünde duruyor.",
+        "city:tr": "Reşt",
+        "province:tr": "Gilan",
+        "name:ckb": "کۆوبوونەوەی هێزەکانی سوپا",
+        "description:ckb": "چەند ئەندامێکی سوپا بە مۆتۆرسکیل و چەکەوە لە بەردەم بانکی صادرات و چێشتخانەیەک وەستاون",
+        "city:ckb": "ڕەشت",
+        "province:ckb": "گیلان",
+        "id": "NDA6NThjMTk2ZDgyZmMw",
+        "publicId": "NDA6NThjMTk2ZDgyZmMw",
+        "sourceId": "58c196d82fc0",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-09T21:30:37.128Z",
+        "updatedAt": "2026-12-09T21:30:37.128Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139011,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.66695577429266,
+          32.65309795642443
+        ]
+      },
+      "properties": {
+        "name:fa": "اختفای نیروهای سرکوب ",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "date": 1796725263,
+        "description": "مکان اختفای نیروهای سرکوب اعزامی از حشد الشعبی در گلخانه، شاهزاده ابراهیم، اصفهان",
+        "sources": "",
+        "name:en": "Hideout of suppression forces",
+        "description:en": "Hideout of suppression forces dispatched from Hashd al-Shaabi in the greenhouse, Shahzadeh Ebrahim, Isfahan",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "مخبأ قوات القمع",
+        "description:ar": "موقع اختباء قوات القمع المرسلة من الحشد الشعبي في الدفيئة الزراعية (الحميمة)، شاهزاده إبراهيم، أصفهان",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "מסתור כוחות הדיכוי",
+        "description:he": "מקום המסתור של כוחות הדיכוי שנשלחו מאל-חשד א-שעבי בחממה, שאהזאדה אבראהים, אספהאן",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Baskı güçlerinin saklanması",
+        "description:tr": "Haşdi Şabi'den gönderilen baskı güçlerinin İsfahan'daki Şehzade İbrahim'de bulunan serada saklanma yeri",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "شاردنەوەی هێزە سەرکوتگەرەکان",
+        "description:ckb": "شوێنی شاردنەوەی هێزە سەرکوتگەرە نێردراوەکانی حەشدی شەعبی لە گوڵخانە، شاهزادە ابراهیم، اصفهان",
+        "city:ckb": "اصفهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "NDA6YzdjZGY2MDQ3MTU0",
+        "publicId": "NDA6YzdjZGY2MDQ3MTU0",
+        "sourceId": "c7cdf6047154",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-09T21:36:09.976Z",
+        "updatedAt": "2026-12-09T21:36:14.121Z"
+      }
     }
   ],
   "metadata": {
-    "total": 528,
+    "total": 530,
     "layerId": 40,
     "clustered": false,
     "simplified": false

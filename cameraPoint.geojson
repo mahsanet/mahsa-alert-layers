@@ -820061,10 +820061,56 @@
         "createdAt": "2026-12-01T20:46:31.232Z",
         "updatedAt": "2026-12-01T20:46:31.232Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 138933,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.46089474325149,
+          29.636291306527824
+        ]
+      },
+      "properties": {
+        "name:fa": "دوربین تشخیص چهره پل عابر پیاده",
+        "lastReport": "",
+        "date": "",
+        "addressDescription": "",
+        "description": "",
+        "city": "شیراز",
+        "province": "استان فارس",
+        "name:en": "Pedestrian Bridge Facial Recognition Camera",
+        "city:en": "Shiraz",
+        "province:en": "Fars",
+        "name:ar": "كاميرا التعرف على الوجوه على جسر المشاة",
+        "city:ar": "شيراز",
+        "province:ar": "فارس",
+        "name:he": "מצלמת זיהוי פנים בגשר הולכי רגל",
+        "city:he": "שיראז",
+        "province:he": "פארס",
+        "name:tr": "Yaya Geçidi Yüz Tanıma Kamerası",
+        "city:tr": "Şiraz",
+        "province:tr": "Fars",
+        "name:ckb": "کامیرای ناسینەوەی ڕوخسار لە سەر پردی پەڕینەوەی پیاده",
+        "city:ckb": "شیراز",
+        "province:ckb": "فارس",
+        "id": "MjA6MjdmZDg0Y2M3YWU2",
+        "publicId": "MjA6MjdmZDg0Y2M3YWU2",
+        "sourceId": "27fd84cc7ae6",
+        "layerId": 20,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-09T03:24:52.762Z",
+        "updatedAt": "2026-12-09T03:24:52.762Z"
+      }
     }
   ],
   "metadata": {
-    "total": 18709,
+    "total": 18710,
     "layerId": 20,
     "clustered": false,
     "simplified": false

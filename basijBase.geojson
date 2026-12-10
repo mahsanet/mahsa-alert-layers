@@ -106200,56 +106200,6 @@
     },
     {
       "type": "Feature",
-      "id": 115833,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.72339493408799,
-          32.65807699635616
-        ]
-      },
-      "properties": {
-        "name:fa": "پایگاه بسیج",
-        "unofficial_name:fa": "",
-        "description": "بسیج سلمان فارسی. محل ماینر رمز ارز.",
-        "date": 1794197811,
-        "city": "اصفهان",
-        "province": "استان اصفهان",
-        "name:en": "Basij Base",
-        "description:en": "Salman Farsi Basij. Cryptocurrency miner location.",
-        "city:en": "Isfahan",
-        "province:en": "Isfahan",
-        "name:ar": "قاعدة البسيج",
-        "description:ar": "بسيج سلمان الفارسي. موقع تعدين العملات المشفرة.",
-        "city:ar": "أصفهان",
-        "province:ar": "أصفهان",
-        "name:he": "בסיס באסיג'",
-        "description:he": "באסיג' סלמאן פארסי. מקום לכריית מטבעות מבוזרים (מיינר).",
-        "city:he": "אספהאן",
-        "province:he": "אספהאן",
-        "name:tr": "Besyç Üssü",
-        "description:tr": "Selman Farsı Besyç üssü. Kripto para madencisi yeri.",
-        "city:tr": "İsfahan",
-        "province:tr": "İsfahan",
-        "name:ckb": "بنکەی بسیج",
-        "description:ckb": "بسیجی سەلمانی فارسی. شوێنی ماینەری دراوی دیجیتال.",
-        "city:ckb": "ئیسفەهان",
-        "province:ckb": "ئەسفەھان",
-        "id": "MTo2OGMyOTczODgzYmU",
-        "publicId": "MTo2OGMyOTczODgzYmU",
-        "sourceId": "68c2973883be",
-        "layerId": 1,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": "not-verified",
-        "expirationDate": null,
-        "createdAt": "2026-11-10T02:39:14.222Z",
-        "updatedAt": "2026-11-23T17:14:23.582Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 115853,
       "geometry": {
         "type": "Point",
@@ -107868,6 +107818,80 @@
         "expirationDate": null,
         "createdAt": "2026-12-08T03:05:56.477Z",
         "updatedAt": "2026-12-08T03:05:56.477Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139010,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.72331140403108,
+              32.65802215618699
+            ],
+            [
+              51.72340726985888,
+              32.658339845395176
+            ],
+            [
+              51.72356997791687,
+              32.658327996867015
+            ],
+            [
+              51.72347850960401,
+              32.65801623190232
+            ],
+            [
+              51.72335186116905,
+              32.65799253475814
+            ],
+            [
+              51.72331140403108,
+              32.65802215618699
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "بر اساس گزارش در این پایگاه با برق مردم رمز ارز استخراج میکنند. این گزارش در دست برسی است و هنوز تایید نشده.",
+        "date": "",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Basij Base",
+        "description:en": "According to the report, cryptocurrency is being mined using public electricity at this base. This report is under review and has not yet been confirmed.",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "قاعدة البسيج",
+        "description:ar": "وفقاً للتقارير، يتم استخراج العملات المشفرة في هذه القاعدة باستخدام الكهرباء العامة الخاص بالسكّان. هذا التقرير قيد التحقيق ولم يتم تأكيده بعد.",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "בסיס באסיג'",
+        "description:he": "על פי דיווח, בבסיס זה כורים מטבעות מבוזרים (קריפטו) באמצעות החשמל של התושבים. דיווח זה נמצא בבדיקה וטרם אושר.",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Besih Üssü",
+        "description:tr": "Rapora göre bu üste halkın elektriğiyle kripto para madenciliği yapılıyor. Bu rapor incelenmektedir ve henüz doğrulanmamıştır.",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "بنکەی بەسیج",
+        "description:ckb": "بەپێی ڕاپۆرت لەم بنکەیەدا بە کارەبای خەڵک دراوی دیجیتال دەردەهێنرێت. ئەم ڕاپۆرتە لەژێر لێکۆڵینەوەدایە و هێشتا پەسەند نەکراوە.",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "MTo2MTQ2NjIzNmYzODA",
+        "publicId": "MTo2MTQ2NjIzNmYzODA",
+        "sourceId": "61466236f380",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-09T21:34:18.740Z",
+        "updatedAt": "2026-12-09T21:34:18.740Z"
       }
     }
   ],
