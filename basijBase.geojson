@@ -107893,10 +107893,55 @@
         "createdAt": "2026-12-09T21:34:18.740Z",
         "updatedAt": "2026-12-09T21:34:18.740Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139014,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.33758350769483,
+          35.721858060645246
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Basij Base",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "قاعدة البسيج",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "בסיס באסיג'",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Besic Karargahı",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی بەسیج",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTpiMjlmZmIyZjVhOGE",
+        "publicId": "MTpiMjlmZmIyZjVhOGE",
+        "sourceId": "b29ffb2f5a8a",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-10T06:16:36.343Z",
+        "updatedAt": "2026-12-10T06:16:36.343Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2419,
+    "total": 2420,
     "layerId": 1,
     "clustered": false,
     "simplified": false

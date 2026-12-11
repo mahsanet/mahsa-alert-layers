@@ -14305,49 +14305,6 @@
     },
     {
       "type": "Feature",
-      "id": 19844,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.3375302,
-          35.7218394
-        ]
-      },
-      "properties": {
-        "id": "NDo1NjE4",
-        "city": "تهران",
-        "osm_id": "n5301836985",
-        "name:fa": "مسجد امام جعفر صادق",
-        "province": "استان تهران",
-        "name:en": "Imam Ja'far Sadeq Mosque",
-        "city:en": "Tehran",
-        "province:en": "Tehran",
-        "name:ar": "مسجد الإمام جعفر الصادق",
-        "city:ar": "طهران",
-        "province:ar": "طهران",
-        "name:he": "מסגד אימאם ג'עפר צאדק",
-        "city:he": "טהראן",
-        "province:he": "טהראן",
-        "name:tr": "İmam Cafer Sadık Camii",
-        "city:tr": "Tahran",
-        "province:tr": "Tahran",
-        "name:ckb": "مزگەوتی ئیمام جەعفەری صادق",
-        "city:ckb": "تاران",
-        "province:ckb": "تاران",
-        "publicId": "NDo1NjE4",
-        "sourceId": "5618",
-        "layerId": 4,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-11T20:53:47.750Z",
-        "updatedAt": "2026-03-11T20:53:47.750Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 19845,
       "geometry": {
         "type": "Point",
@@ -256364,6 +256321,82 @@
         "expirationDate": null,
         "createdAt": "2026-12-07T20:00:33.386Z",
         "updatedAt": "2026-12-07T20:00:33.386Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139013,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.33732359249822,
+              35.72199629347243
+            ],
+            [
+              51.337592932024336,
+              35.72198061063763
+            ],
+            [
+              51.33764712184953,
+              35.72192702759361
+            ],
+            [
+              51.33757898214665,
+              35.72169221553183
+            ],
+            [
+              51.337568858445024,
+              35.721615012737075
+            ],
+            [
+              51.337496356076656,
+              35.72162164247992
+            ],
+            [
+              51.33729783889606,
+              35.72172488822031
+            ],
+            [
+              51.33732359249822,
+              35.72199629347243
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام جعفر صادق",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Imam Jafar Sadegh Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مسجد الإمام جعفر الصادق",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מסגד אמאם ג'עפר סאדק",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "İmam Cafer Sadık Camii",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "مزگەوتی ئیمام جەعفەر سادق",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDpiODYxOTlmODg3Y2I",
+        "publicId": "NDpiODYxOTlmODg3Y2I",
+        "sourceId": "b86199f887cb",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-10T06:15:55.642Z",
+        "updatedAt": "2026-12-10T06:15:55.642Z"
       }
     }
   ],
