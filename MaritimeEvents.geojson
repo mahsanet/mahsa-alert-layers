@@ -11180,10 +11180,71 @@
         "createdAt": "2026-12-09T13:14:06.761Z",
         "updatedAt": "2026-12-09T13:14:06.761Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139119,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4,
+          26.383333333333333
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · تنگه هرمز",
+        "description": "گزارشی با تأخیر از وقوع یک حادثه در ۱۵ مایل دریایی شمال شرقی خصب، عمان دریافت شده است. یک نفت‌کش هنگام عبور به سمت بیرون در تنگه هرمز، از سمت چپ (پورت) مورد اصابت یک پرتابه ناشناس قرار گرفته است. گزارش شده که تمامی خدمه سالم و در دسترس هستند. هیچ‌گونه اثرات زیست‌محیطی گزارش نشده است.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1797003300,
+        "area": "تنگه هرمز",
+        "flags": "گزارش با تأخیر",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Strait of Hormuz",
+        "flags:en": "Delayed report",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "مضيق هرمز",
+        "flags:ar": "بلاغ متأخر",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "מצר הורמוז",
+        "flags:he": "דיווח מאוחר",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Hürmüz Boğazı",
+        "flags:tr": "Gecikmeli bildirim",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "گەرووی هورمز",
+        "flags:ckb": "ڕاپۆرتی دواکەوتوو",
+        "name:en": "Maritime Report · Attack · Strait of Hormuz",
+        "description:en": "A delayed report has been received regarding the occurrence of an incident 15 nautical miles northeast of Khasab, Oman. While transiting outward in the Strait of Hormuz, an oil tanker was struck on the port side by an unknown projectile. It is reported that all crew members are safe and accounted for. No environmental impacts have been reported.",
+        "name:ar": "تقرير بحري · هجوم · مضيق هرمز",
+        "description:ar": "تم تلقي تقرير متأخر عن وقوع حادث على بعد 15 ميلاً بحرياً شمال شرق خصب، عمان. تعرضت ناقلة نفط لإصابة بقذيفة مجهولة من الجانب الأيسر (البورت) أثناء عبورها نحو الخارج في مضيق هرمز. أفادت التقارير أن جميع أفراد الطاقم بخير وبأمان. ولم يتم الإبلاغ عن أي آثار بيئية.",
+        "name:he": "דיווח ימי · תקיפה · מצר הורמוז",
+        "description:he": "דיווח באיחור התקבל על אירוע שארע 15 מיל ימי מצפון-מזרח לחסב, עומאן. מיכלית נפט נפגעה מצדה השמאלי (פורט) מקרסיע לא מזוהה בעת שחלפה כלפי חוץ במצר הורמוז. דווח כי כל אנשי הצוות בריאים ושלמים. לא דווח על השפעות סביבתיות כלשהן.",
+        "name:tr": "Deniz Raporu · Saldırı · Hürmüz Boğazı",
+        "description:tr": "Umman'ın Hasab şehrinin 15 deniz mili kuzeydoğusunda bir olayın meydana geldiğine dair gecikmeli bir rapor alınmıştır. Bir petrol tankerinin, Hürmüz Boğazı'ndan dışarıya doğru seyrettiği sırada iskele tarafından meçhul bir mermi ile vurulduğu bildirilmiştir. Tüm mürettebatın iyi durumda ve ulaşılabilir olduğu rapor edilmiştir. Herhangi bir çevresel etki bildirilmemiştir.",
+        "name:ckb": "ڕاپۆرت دەریایی · هێرش · تەنگەی هورمز",
+        "description:ckb": "ڕاپۆرتێکی دواکەوتوو سەبارەت بە روودانی رووداوێک لە ١٥ مایلی دەریایی باکووری ڕۆژھەڵاتی خەسب، عومان وەگیراوە. نەوتھەڵگرێک لە کاتی تێپەڕبوون بەرەو دەرەوە لە تەنگەی هورمز، لەلای چەپەوە (پۆرت) کەوتووەتە بەر پەلاماری مووشەکێکی نادیار. ڕاپۆرت کراوە کە سەرجەم تاقمەکە سەلامەتن و لەبەردەستدان. ھیچ کاریگەرییەکی ژینگەیی ڕاپۆرت نەکراوە.",
+        "id": "Mzc6bWFyLTI0MA",
+        "publicId": "Mzc6bWFyLTI0MA",
+        "sourceId": "mar-240",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-12T00:32:24.385Z",
+        "updatedAt": "2026-12-12T00:32:24.385Z"
+      }
     }
   ],
   "metadata": {
-    "total": 187,
+    "total": 188,
     "layerId": 37,
     "clustered": false,
     "simplified": false

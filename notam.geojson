@@ -3,117 +3,6 @@
   "features": [
     {
       "type": "Feature",
-      "id": 116027,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              52.367222,
-              27.912222
-            ],
-            [
-              52.424167,
-              27.861389
-            ],
-            [
-              52.383611,
-              27.825833
-            ],
-            [
-              52.360833,
-              27.842778
-            ],
-            [
-              52.325,
-              27.887222
-            ],
-            [
-              52.367222,
-              27.912222
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · جم",
-        "description": "تیراندازی در یک محدوده مشخص‌شده انجام خواهد شد. این فعالیت از سطح زمین تا ارتفاع نامحدود صورت می‌گیرد.",
-        "notamNumber": "B0607/26",
-        "fir": "منطقه پروازی تهران (ایران)",
-        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
-        "validFrom": "۱۴۰۵/۰۹/۱۸، ۰۸:۰۰",
-        "validTo": "۱۴۰۵/۰۹/۲۰، ۱۵:۰۰",
-        "shapeSource": "محدوده‌ای با مختصات اعلام‌شده در نوتام",
-        "notamSource": "FAA NMS-API",
-        "date": 1796790600,
-        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
-        "city": "شهرستان جم",
-        "province": "استان بوشهر",
-        "fir:en": "Tehran FIR (Iran)",
-        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
-        "validFrom:en": "2026-12-09 08:00",
-        "validTo:en": "2026-12-11 15:00",
-        "flBand:en": "From ground level to unlimited",
-        "shapeSource:en": "Area with the coordinates stated in the NOTAM",
-        "fir:ar": "منطقة طيران طهران (إيران)",
-        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
-        "validFrom:ar": "2026-12-09 08:00",
-        "validTo:ar": "2026-12-11 15:00",
-        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
-        "shapeSource:ar": "منطقة بالإحداثيات المذكورة في الإشعار",
-        "fir:he": "מרחב הטיסה טהראן (איראן)",
-        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
-        "validFrom:he": "2026-12-09 08:00",
-        "validTo:he": "2026-12-11 15:00",
-        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
-        "shapeSource:he": "אזור לפי הקואורדינטות שבנוטאם",
-        "fir:tr": "Tahran uçuş bölgesi (İran)",
-        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
-        "validFrom:tr": "2026-12-09 08:00",
-        "validTo:tr": "2026-12-11 15:00",
-        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
-        "shapeSource:tr": "NOTAM'da belirtilen koordinatlara göre alan",
-        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
-        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
-        "validFrom:ckb": "2026-12-09 08:00",
-        "validTo:ckb": "2026-12-11 15:00",
-        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
-        "shapeSource:ckb": "ناوچەیەک بە کۆردیناتە ڕاگەیەنراوەکانی ناو نۆتام",
-        "name:en": "Aviation Notice · Navigation Warning · Jam",
-        "description:en": "Shooting will take place in a designated area. This activity will be conducted from the ground level up to an unlimited altitude.",
-        "city:en": "Jam",
-        "province:en": "Bushehr",
-        "name:ar": "إشعار للطيران · تحذير ملاحة · جم",
-        "description:ar": "سيتم إطلاق النار في منطقة محددة. ينشط هذا النشاط من سطح الأرض حتى ارتفاع غير محدود.",
-        "city:ar": "مقاطعة جم",
-        "province:ar": "بوشهر",
-        "name:he": "הודעת תעופה · אזהרת ניווט · ג'ם",
-        "description:he": "ירי יבוצע באזור מוגדר. פעילות זו תתרחש מגובה הקרקע ועד לגובה בלתי מוגבל.",
-        "city:he": "מחוז ג'ם",
-        "province:he": "בושהר",
-        "name:tr": "Havacılık Duyurusu · Seyrüsefer Uyarısı · Cem",
-        "description:tr": "Atışlar belirlenmiş bir alanda gerçekleştirilecektir. Bu faaliyet yer seviyesinden sınırsız yüksekliğe kadar yapılacaktır.",
-        "city:tr": "Cem",
-        "province:tr": "Buşehr",
-        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی هاتووچۆی دەریایی و ئاسمانی · جەم",
-        "description:ckb": "تیرباران لە ناوچەیەکی دیاریکراودا ئەنجام دەدرێت. ئەم چالاکییە لە زەوییەوە تا بەرزاییەکی نادیار بەڕێوە دەچێت.",
-        "city:ckb": "جەم",
-        "province:ckb": "بووشەھر",
-        "id": "Mzg6bm90YW0tb2lpeC1iMDYwNy0yNg",
-        "publicId": "Mzg6bm90YW0tb2lpeC1iMDYwNy0yNg",
-        "sourceId": "notam-oiix-b0607-26",
-        "layerId": 38,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": "2026-12-11T11:30:00.000Z",
-        "createdAt": "2026-11-14T10:57:37.313Z",
-        "updatedAt": "2026-11-14T10:57:37.313Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 118703,
       "geometry": {
         "type": "Polygon",
@@ -2973,7 +2862,7 @@
     }
   ],
   "metadata": {
-    "total": 14,
+    "total": 13,
     "layerId": 38,
     "clustered": false,
     "simplified": false
