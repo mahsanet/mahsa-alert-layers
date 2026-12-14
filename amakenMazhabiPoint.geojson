@@ -256398,10 +256398,586 @@
         "createdAt": "2026-12-10T06:15:55.642Z",
         "updatedAt": "2026-12-10T06:15:55.642Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139222,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.47933442792356,
+              35.646769441282515
+            ],
+            [
+              51.479395235947806,
+              35.646817524852466
+            ],
+            [
+              51.480067411134485,
+              35.64672135768369
+            ],
+            [
+              51.480001672729486,
+              35.64622582780119
+            ],
+            [
+              51.47924239415656,
+              35.64633802351557
+            ],
+            [
+              51.47933442792356,
+              35.646769441282515
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد النبی",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Al-Nabi Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مسجد النبي",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מסג'ד אל-נבי",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Nebi Mescidi",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "مزگەوتی نەبی",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDoyMDVkMzgzNjNjYTg",
+        "publicId": "NDoyMDVkMzgzNjNjYTg",
+        "sourceId": "205d38363ca8",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-13T08:52:15.986Z",
+        "updatedAt": "2026-12-13T08:52:15.986Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139225,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.72703779198093,
+          32.71079445237578
+        ]
+      },
+      "properties": {
+        "name:fa": "حرم زینب بنت موسی بن جعفر",
+        "description": "",
+        "date": "",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Shrine of Zeynab, daughter of Musa ibn Ja'far",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "حرم زينب بنت موسى بن جعفر",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "מקדש זיינב בין מוסא בן ג'עפר",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Zeyneb binti Musa bin Cafer Türbesi",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "حەرمی زەینەب بنت موسا بن جەعفەر",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "NDo5MGU2ODg4MGY4ODA",
+        "publicId": "NDo5MGU2ODg4MGY4ODA",
+        "sourceId": "90e68880f880",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-13T09:00:09.253Z",
+        "updatedAt": "2026-12-13T09:00:09.253Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139226,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.7264957935549,
+          32.7112800378447
+        ]
+      },
+      "properties": {
+        "name:fa": "هیئت بهشت حضرت حسن بن علی",
+        "description": "",
+        "date": "",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Heyat Behesht-e Hazrat-e Hassanebn-e Ali",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "هيئة جنة حضرت حسن بن علي",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "היאת בהשת חזרת חסן בן עלי",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Beheşt-i Hazret-i Hasan bin Ali Heyeti",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "هەیئەتی بەهەشتی حەزرەتی حەسەن بن عەلی",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "NDpiYWExZWVlNTRhMzE",
+        "publicId": "NDpiYWExZWVlNTRhMzE",
+        "sourceId": "baa1eee54a31",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-13T09:00:48.268Z",
+        "updatedAt": "2026-12-13T09:00:48.268Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139228,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.7745182126028,
+              35.997847099348476
+            ],
+            [
+              49.77460066175999,
+              35.997873042185816
+            ],
+            [
+              49.774648757100664,
+              35.997778536094984
+            ],
+            [
+              49.77484228359424,
+              35.99775722588288
+            ],
+            [
+              49.774807929779456,
+              35.997552462242524
+            ],
+            [
+              49.77448156853319,
+              35.997587670508324
+            ],
+            [
+              49.7745182126028,
+              35.997847099348476
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام حسین",
+        "description": "",
+        "date": "",
+        "city": "ولازجرد",
+        "province": "استان قزوین",
+        "name:en": "Imam Hossein Mosque",
+        "city:en": "Velazjerd",
+        "province:en": "Qazvin",
+        "name:ar": "مسجد الإمام الحسين",
+        "city:ar": "ولازجرد",
+        "province:ar": "قزوين",
+        "name:he": "מסג'ד אימאם חוסיין",
+        "city:he": "ולאזג'רד",
+        "province:he": "קזווין",
+        "name:tr": "İmam Hüseyin Mescidi",
+        "city:tr": "Velazcerd",
+        "province:tr": "Kazvin",
+        "name:ckb": "مزگەوتی ئیمام حوسێن",
+        "city:ckb": "ولازجەرد",
+        "province:ckb": "قەزوین",
+        "id": "NDo4ZTU3YzAxZGVkYmE",
+        "publicId": "NDo4ZTU3YzAxZGVkYmE",
+        "sourceId": "8e57c01dedba",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-13T09:02:15.408Z",
+        "updatedAt": "2026-12-13T09:02:15.408Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139282,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.719900999600014,
+          32.707782653173
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد جامع شعید مطهری",
+        "description": "",
+        "date": "",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Shaheed Motahari Jame Mosque",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "مسجد جامع الشهيد مطهري",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "מסגד ג'אמע שהיד מוטהרי",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Şehit Mutahhari Ulu Camii",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "مزگەوتی جامیعی شەهید موتەهەری",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "NDplMTk1ODNkZGM1MmQ",
+        "publicId": "NDplMTk1ODNkZGM1MmQ",
+        "sourceId": "e19583ddc52d",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:17:50.154Z",
+        "updatedAt": "2026-12-14T01:17:50.154Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139283,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.3982974901796,
+              35.66381241034726
+            ],
+            [
+              51.39841201557252,
+              35.66380445161215
+            ],
+            [
+              51.39839317915974,
+              35.663691192598904
+            ],
+            [
+              51.398600379706096,
+              35.663672214046
+            ],
+            [
+              51.3985732552712,
+              35.663565076968226
+            ],
+            [
+              51.3982628311785,
+              35.66356385254383
+            ],
+            [
+              51.3982974901796,
+              35.66381241034726
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد آیت الله ایروانی",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Ayatollah Iravani Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مسجد آية الله الإيرواني",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מסגד אייתאללה אירואני",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Ayetullah İrevani Camisi",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "مەسجیدی ئایەتوڵڵا ایروانی",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDowMWY2YzUwODU2ZDY",
+        "publicId": "NDowMWY2YzUwODU2ZDY",
+        "sourceId": "01f6c50856d6",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:20:12.321Z",
+        "updatedAt": "2026-12-14T01:20:12.321Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139290,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.40166087752627,
+              35.667554063590174
+            ],
+            [
+              51.40190113091046,
+              35.66754937875454
+            ],
+            [
+              51.402008764427194,
+              35.66785389250947
+            ],
+            [
+              51.40175505685329,
+              35.66801161456132
+            ],
+            [
+              51.40173007050123,
+              35.667992875323804
+            ],
+            [
+              51.40165895549873,
+              35.667691485318144
+            ],
+            [
+              51.40166087752627,
+              35.667554063590174
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد الاقصی",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Al-Aqsa Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مسجد الأقصى",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מסגד אל-אקצא",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Mescid-i Aksa",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "مزگەوتی ئەقسا",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDoyY2FkMTNkYjRhZTc",
+        "publicId": "NDoyY2FkMTNkYjRhZTc",
+        "sourceId": "2cad13db4ae7",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:26:36.519Z",
+        "updatedAt": "2026-12-14T01:26:36.519Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139294,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.061694275398196,
+          28.049292610418675
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد",
+        "description": "",
+        "date": "",
+        "city": "قلعه کهنه",
+        "province": "استان بوشهر",
+        "name:en": "Mosque",
+        "city:en": "Qaleh-ye Kohneh",
+        "province:en": "Bushehr",
+        "name:ar": "مسجد",
+        "city:ar": "قلعة كنه",
+        "province:ar": "بوشهر",
+        "name:he": "מסגד",
+        "city:he": "קאלעה-יה כהנה",
+        "province:he": "בושהר",
+        "name:tr": "Cami",
+        "city:tr": "Kale-i Kohne",
+        "province:tr": "Buşehr",
+        "name:ckb": "مزگەوت",
+        "city:ckb": "قەڵای کهنە",
+        "province:ckb": "بووشەھر",
+        "id": "NDpiNDZjZGFhNWM5ODE",
+        "publicId": "NDpiNDZjZGFhNWM5ODE",
+        "sourceId": "b46cdaa5c981",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:29:15.772Z",
+        "updatedAt": "2026-12-14T01:29:15.772Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139295,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.06319716453535,
+              28.052755042671407
+            ],
+            [
+              52.06330888454508,
+              28.05288569389117
+            ],
+            [
+              52.06351975606475,
+              28.052739019397308
+            ],
+            [
+              52.06354210006586,
+              28.05276613570588
+            ],
+            [
+              52.06360075307202,
+              28.052729158920528
+            ],
+            [
+              52.063469482059844,
+              28.052572623721048
+            ],
+            [
+              52.06319716453535,
+              28.052755042671407
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "امامزاده سید حبیب الله ریز",
+        "description": "",
+        "date": "",
+        "city": "شهرستان جم",
+        "province": "استان بوشهر",
+        "name:en": "Emamzadeh Seyed Habibollah Riz",
+        "city:en": "Jam County",
+        "province:en": "Bushehr",
+        "name:ar": "مرقد السيد حبيب الله ريز",
+        "city:ar": "قضاء جم",
+        "province:ar": "بوشهر",
+        "name:he": "אימאמזאדה סייד חביב אללה ריז",
+        "city:he": "ג'אם",
+        "province:he": "בושהר",
+        "name:tr": "Riz İmamzade Seyyid Habibullah",
+        "city:tr": "Cem",
+        "province:tr": "Buşehr",
+        "name:ckb": "امامزادە سەید حەبیبوڵڵای ڕیز",
+        "city:ckb": "شارستانی جەم",
+        "province:ckb": "بووشەھر",
+        "id": "NDowM2M2MDc3Njk4MGQ",
+        "publicId": "NDowM2M2MDc3Njk4MGQ",
+        "sourceId": "03c60776980d",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:30:09.157Z",
+        "updatedAt": "2026-12-14T01:30:09.157Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139296,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.07637937602314,
+          28.054885211456423
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد",
+        "description": "",
+        "date": "",
+        "city": "ریز",
+        "province": "استان بوشهر",
+        "name:en": "Mosque",
+        "city:en": "Riz",
+        "province:en": "Bushehr",
+        "name:ar": "مسجد",
+        "city:ar": "ريز",
+        "province:ar": "بوشهر",
+        "name:he": "מסגד",
+        "city:he": "ריז",
+        "province:he": "בושהר",
+        "name:tr": "Cami",
+        "city:tr": "Riz",
+        "province:tr": "Buşehr",
+        "name:ckb": "مزگەوت",
+        "city:ckb": "رێز",
+        "province:ckb": "بووشەھر",
+        "id": "NDpiMzVjNTYyNjg1Zjc",
+        "publicId": "NDpiMzVjNTYyNjg1Zjc",
+        "sourceId": "b35c562685f7",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:30:36.197Z",
+        "updatedAt": "2026-12-14T01:30:36.197Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5880,
+    "total": 5890,
     "layerId": 4,
     "clustered": false,
     "simplified": false

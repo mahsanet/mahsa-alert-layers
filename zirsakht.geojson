@@ -94363,10 +94363,49 @@
         "createdAt": "2026-11-28T20:51:35.121Z",
         "updatedAt": "2026-11-28T20:51:35.121Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139287,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.72325728652831,
+          32.70897742725869
+        ]
+      },
+      "properties": {
+        "name": "دکل",
+        "description": "",
+        "date": "",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "MzU6NDYwNTI0YjY3OGYw",
+        "publicId": "MzU6NDYwNTI0YjY3OGYw",
+        "sourceId": "460524b678f0",
+        "layerId": 35,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:23:10.598Z",
+        "updatedAt": "2026-12-14T01:23:10.598Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2038,
+    "total": 2039,
     "layerId": 35,
     "clustered": false,
     "simplified": false

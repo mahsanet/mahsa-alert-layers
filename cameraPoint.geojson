@@ -820107,10 +820107,112 @@
         "createdAt": "2026-12-09T03:24:52.762Z",
         "updatedAt": "2026-12-09T03:24:52.762Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139288,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.398250851780176,
+          35.66041550907414
+        ]
+      },
+      "properties": {
+        "name:fa": "دوربین طرح ترافیک",
+        "lastReport": "",
+        "date": 1797176559,
+        "addressDescription": "",
+        "description": "دوربین مربوط به طرح ترافیک و امنیتی در ابتدای خیابان ولیعصر رو به سمت میدان راه آهن. تصویربرداری از جلو انجام می‌دهد.",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Traffic Scheme Camera",
+        "description:en": "Traffic scheme and security camera at the beginning of Valiasr Street facing toward Rah-e-Ahan Square. It performs front-facing imaging.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "كاميرا منطقة الازدحام المروري",
+        "description:ar": "كاميرا خاصة بمنطقة الازدحام المروري والأمن عند بداية شارع ولي عصر باتجاه ميدان السكة الحديدية (راه آهن). تقوم بالتصوير من الأمام.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מצלמת אזור גודש תנועה",
+        "description:he": "מצלמה הקשורה לאזור גודש התנועה ולביטחון בתחילת רחוב וליעסר לכיוון כיכר ראוהן. הצילום מתבצע מחזית הרכב.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Trafik planı kamerası",
+        "description:tr": "Veliasr caddesinin başlangıcında, Tren İstasyonu meydanına doğru yönlendirilmiş trafik planı ve güvenlik kamerası. Önden görüntü kaydı yapmaktadır.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "کامێبرای پلانی ترافیک",
+        "description:ckb": "کامێبرای پەیوەندیدار بە پلانی ترافیک و ئەمنی لە سەرەتای شەقامی وەلیعەسر بەرەو مەیدانی راهەن. وێنەگرتن لە پێشەوە ئەنجام دەدات.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MjA6ZTFlMTBiYTUzNGNm",
+        "publicId": "MjA6ZTFlMTBiYTUzNGNm",
+        "sourceId": "e1e10ba534cf",
+        "layerId": 20,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:25:24.733Z",
+        "updatedAt": "2026-12-14T01:27:02.880Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139291,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.40039511024952,
+          35.65951860292472
+        ]
+      },
+      "properties": {
+        "name:fa": "دوربین طرح ترافیک",
+        "lastReport": "",
+        "date": 1797176723,
+        "addressDescription": "",
+        "description": "دوربین مربوط به طرح ترافیک که کاربرد امنیتی دارد و از جلو تصویربرداری می‌کند.",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Traffic Scheme Camera",
+        "description:en": "Traffic scheme-related camera that has a security application and captures images from the front.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "كاميرا مخطط المرور",
+        "description:ar": "كاميرا متعلقة بمخطط المرور ذات استخدام أمني وتلتقط الصور من الأمام.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מצלמת אזור גודש התנועה",
+        "description:he": "מצלמה הקשורה לאזור גודש התנועה (תארח תראפיכ) המשמשת לצרכי אבטחה ומצלמת מחזיתה.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Trafik Planı Kamerası",
+        "description:tr": "Güvenlik amaçlı kullanılan ve önden görüntü alan trafik planı ile ilgili kamera.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "كامێرای طرح ترافیك",
+        "description:ckb": "كامێرای پەیوەندیدار بە طرحی ترافیك كە كارپێكردنی ئەمنی هەیە و لە پێشەوە وێنە دەگرێت.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MjA6YjI1MGZkZjFhM2Zj",
+        "publicId": "MjA6YjI1MGZkZjFhM2Zj",
+        "sourceId": "b250fdf1a3fc",
+        "layerId": 20,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:27:17.583Z",
+        "updatedAt": "2026-12-14T01:27:17.583Z"
+      }
     }
   ],
   "metadata": {
-    "total": 18710,
+    "total": 18712,
     "layerId": 20,
     "clustered": false,
     "simplified": false

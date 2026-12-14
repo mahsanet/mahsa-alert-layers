@@ -2859,10 +2859,464 @@
         "createdAt": "2026-12-07T14:46:26.994Z",
         "updatedAt": "2026-12-07T14:46:26.994Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139237,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              59.95,
+              29.883299
+            ],
+            [
+              59.955649,
+              29.883059
+            ],
+            [
+              59.961243,
+              29.882339
+            ],
+            [
+              59.966728,
+              29.881147
+            ],
+            [
+              59.972053,
+              29.879494
+            ],
+            [
+              59.977164,
+              29.877397
+            ],
+            [
+              59.982014,
+              29.874875
+            ],
+            [
+              59.986555,
+              29.871952
+            ],
+            [
+              59.990743,
+              29.868658
+            ],
+            [
+              59.994539,
+              29.865024
+            ],
+            [
+              59.997906,
+              29.861084
+            ],
+            [
+              60.00081,
+              29.856877
+            ],
+            [
+              60.003225,
+              29.852444
+            ],
+            [
+              60.005127,
+              29.847826
+            ],
+            [
+              60.006498,
+              29.843069
+            ],
+            [
+              60.007325,
+              29.838218
+            ],
+            [
+              60.0076,
+              29.833321
+            ],
+            [
+              60.007319,
+              29.828423
+            ],
+            [
+              60.006487,
+              29.823573
+            ],
+            [
+              60.005111,
+              29.818817
+            ],
+            [
+              60.003205,
+              29.814201
+            ],
+            [
+              60.000786,
+              29.809769
+            ],
+            [
+              59.997879,
+              29.805565
+            ],
+            [
+              59.994511,
+              29.801627
+            ],
+            [
+              59.990715,
+              29.797995
+            ],
+            [
+              59.986527,
+              29.794704
+            ],
+            [
+              59.981987,
+              29.791784
+            ],
+            [
+              59.97714,
+              29.789264
+            ],
+            [
+              59.972032,
+              29.787168
+            ],
+            [
+              59.966712,
+              29.785517
+            ],
+            [
+              59.961232,
+              29.784326
+            ],
+            [
+              59.955643,
+              29.783607
+            ],
+            [
+              59.95,
+              29.783367
+            ],
+            [
+              59.944357,
+              29.783607
+            ],
+            [
+              59.938768,
+              29.784326
+            ],
+            [
+              59.933288,
+              29.785517
+            ],
+            [
+              59.927968,
+              29.787168
+            ],
+            [
+              59.92286,
+              29.789264
+            ],
+            [
+              59.918013,
+              29.791784
+            ],
+            [
+              59.913473,
+              29.794704
+            ],
+            [
+              59.909285,
+              29.797995
+            ],
+            [
+              59.905489,
+              29.801627
+            ],
+            [
+              59.902121,
+              29.805565
+            ],
+            [
+              59.899214,
+              29.809769
+            ],
+            [
+              59.896795,
+              29.814201
+            ],
+            [
+              59.894889,
+              29.818817
+            ],
+            [
+              59.893513,
+              29.823573
+            ],
+            [
+              59.892681,
+              29.828423
+            ],
+            [
+              59.8924,
+              29.833321
+            ],
+            [
+              59.892675,
+              29.838218
+            ],
+            [
+              59.893502,
+              29.843069
+            ],
+            [
+              59.894873,
+              29.847826
+            ],
+            [
+              59.896775,
+              29.852444
+            ],
+            [
+              59.89919,
+              29.856877
+            ],
+            [
+              59.902094,
+              29.861084
+            ],
+            [
+              59.905461,
+              29.865024
+            ],
+            [
+              59.909257,
+              29.868658
+            ],
+            [
+              59.913445,
+              29.871952
+            ],
+            [
+              59.917986,
+              29.874875
+            ],
+            [
+              59.922836,
+              29.877397
+            ],
+            [
+              59.927947,
+              29.879494
+            ],
+            [
+              59.933272,
+              29.881147
+            ],
+            [
+              59.938757,
+              29.882339
+            ],
+            [
+              59.944351,
+              29.883059
+            ],
+            [
+              59.95,
+              29.883299
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · زاهدان",
+        "description": "تیراندازی در محدوده دایره‌ای به شعاع ۳ مایل دریایی در نقطه مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "B0666/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۱۰/۲۱، ۰۸:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۲۶، ۱۸:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۳ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1799641800,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2027-01-11 08:00",
+        "validTo:en": "2027-01-16 18:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 3 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2027-01-11 08:00",
+        "validTo:ar": "2027-01-16 18:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 3 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2027-01-11 08:00",
+        "validTo:he": "2027-01-16 18:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 3 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2027-01-11 08:00",
+        "validTo:tr": "2027-01-16 18:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "3 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2027-01-11 08:00",
+        "validTo:ckb": "2027-01-16 18:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 3 میلی دەریایی",
+        "name:en": "Aviation Notice · Navigation Warning · Zahedan",
+        "description:en": "Shooting will be conducted within a circular area with a radius of 3 nautical miles at the specified point.",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "إشعار الطيران · تحذير الملاحة · زاهدان",
+        "description:ar": "سيتم إجراء إطلاق النار في منطقة دائرية ينصف قطرها 3 أميال بحرية عند النقطة المحددة.",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "הודעת תעופה · אזהרת ניווט · זאהדאן",
+        "description:he": "ירי יבוצע באזור מעגלי ברדיוס של 3 מיל ימי בנקודה המצוינת.",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Havacılık Duyurusu · Seyrüsefer Uyarısı · Zahidan",
+        "description:tr": "Atış, belirtilen noktada 3 deniz mili yarıçapındaki dairesel alan içinde gerçekleştirilecektir.",
+        "city:tr": "Zahidan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی هاتوچۆی دەریایی و ئاسمانی · زاییدان",
+        "description:ckb": "تەقەکردن لە سنووری بازنەیەک بە تیشکۆیی ٣ میل دەریایی لەو خاڵەی دیاری کراوە ئەنجام دەدرێت.",
+        "city:ckb": "زاییدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "Mzg6bm90YW0tb2lpeC1iMDY2Ni0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1iMDY2Ni0yNg",
+        "sourceId": "notam-oiix-b0666-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-16T14:30:00.000Z",
+        "createdAt": "2026-12-13T11:21:31.828Z",
+        "updatedAt": "2026-12-13T11:21:31.828Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139238,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.095,
+              28.802222
+            ],
+            [
+              51.142222,
+              28.810833
+            ],
+            [
+              51.156111,
+              28.687778
+            ],
+            [
+              51.107222,
+              28.695278
+            ],
+            [
+              51.095,
+              28.802222
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · تنگستان",
+        "description": "تیراندازی در محدوده مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "A2832/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۰۹/۲۵، ۲۰:۰۰",
+        "validTo": "۱۴۰۵/۰۹/۲۶، ۱۳:۰۰",
+        "shapeSource": "محدوده‌ای با مختصات اعلام‌شده در نوتام",
+        "notamSource": "FAA NMS-API",
+        "date": 1797438600,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "شهرستان تنگستان",
+        "province": "استان بوشهر",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-16 20:00",
+        "validTo:en": "2026-12-17 13:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area with the coordinates stated in the NOTAM",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-16 20:00",
+        "validTo:ar": "2026-12-17 13:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "منطقة بالإحداثيات المذكورة في الإشعار",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-16 20:00",
+        "validTo:he": "2026-12-17 13:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור לפי הקואורדינטות שבנוטאם",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-16 20:00",
+        "validTo:tr": "2026-12-17 13:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "NOTAM'da belirtilen koordinatlara göre alan",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-16 20:00",
+        "validTo:ckb": "2026-12-17 13:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەیەک بە کۆردیناتە ڕاگەیەنراوەکانی ناو نۆتام",
+        "name:en": "Aeronautical Notice · Navigation Warning · Tangestan",
+        "description:en": "Shooting will be conducted within the specified area.",
+        "city:en": "Tangestan County",
+        "province:en": "Bushehr",
+        "name:ar": "إشعار طيران · تحذير ملاحي · تنكستان",
+        "description:ar": "سيتم إطلاق النار داخل المنطقة المحددة.",
+        "city:ar": "مقاطعة تنكستان",
+        "province:ar": "بوشهر",
+        "name:he": "הודעת תעופה · אזהרת ניווט · תנגסתאן",
+        "description:he": "ירי יבוצע באזור המוגדר.",
+        "city:he": "מחוז תנגסתאן",
+        "province:he": "בושהר",
+        "name:tr": "Havacılık Duyurusu · Seyir Uyarısı · Tangistan",
+        "description:tr": "Belirtilen sınırlar içinde ateş açılacaktır.",
+        "city:tr": "Tangistan",
+        "province:tr": "Buşehr",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی ناوبەری · تەنگەستان",
+        "description:ckb": "تەقەکردن لە سنووری دیاریکراودا ئەنجام دەدرێت.",
+        "city:ckb": "تەنگەستان",
+        "province:ckb": "بووشەھر",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjgzMi0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjgzMi0yNg",
+        "sourceId": "notam-oiix-a2832-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-17T09:30:00.000Z",
+        "createdAt": "2026-12-13T11:21:34.383Z",
+        "updatedAt": "2026-12-13T11:21:34.383Z"
+      }
     }
   ],
   "metadata": {
-    "total": 13,
+    "total": 15,
     "layerId": 38,
     "clustered": false,
     "simplified": false

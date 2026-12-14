@@ -26029,10 +26029,108 @@
         "createdAt": "2026-12-09T21:36:09.976Z",
         "updatedAt": "2026-12-09T21:36:14.121Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139223,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.47950116544962,
+          35.64663623045206
+        ]
+      },
+      "properties": {
+        "name:fa": "فعالیت نیروهای بسیج",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1797117891,
+        "description": "فعالیت‌های سازمان بسیج به‌طور مستمر در این مسجد جریان دارد. اگرچه حضور و فعالیت بسیج در مساجد امری رایج است، بر اساس گزارش‌های دریافتی، در جریان اعتراضات مردمی، از این مکان در برخی موارد برای نگهداری موقت بازداشت‌شدگان پیش از انتقال آنان به سایر مکان‌ها استفاده شده است.",
+        "sources": "",
+        "name:en": "Basij Forces Activity",
+        "description:en": "Activities of the Basij organization are continuously ongoing in this mosque. Although the presence and activity of Basij in mosques is a common practice, according to received reports, during popular protests, this location was in some cases used for the temporary detention of detainees prior to transferring them to other locations.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "نشاط قوات البسيج",
+        "description:ar": "تستمر أنشطة منظمة البسيج بشكل مستمر في هذا المسجد. على الرغم من أن حضور البسيج ونشاطه في المساجد أمر شائع، إلا أنه وفقاً للتقارير الواردة، فقد تم استخدام هذا المكان في بعض الحالات خلال الاحتجاجات الشعبية للاحتجاز المؤقت للمعتقلين قبل نقلهم إلى أماكن أخرى.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "פעילות כוחות הבסיג'",
+        "description:he": "פעילויות ארגון הבסיג' מתקיימות באופן רציף במסגד זה. על אף שנוכחות ופעילות הבסיג' במסגדים הן דבר נפוץ, על פי דיווחים שהתקבלו, במהלך המחאות העממיות נעשה במיקום זה במידת מה שימוש להחזקה זמנית של עצורים טרם העברתם למיקומים אחרים.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Besih Kuvvetlerinin Faaliyeti",
+        "description:tr": "Besih Teşkilatının faaliyetleri bu camide sürekli olarak devam etmektedir. Cami ve mescitlerde Besih varlığı ve faaliyeti yaygın bir durum olsa da, alınan raporlara göre halk protestoları sırasında bu mekan, gözaltına alınanların diğer yerlere nakledilmeden önce geçici olarak tutulması amacıyla bazı durumlarda kullanılmiştır.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "چالاكیی هێزەکانی بەسیج",
+        "description:ckb": "چالاكییەکانی ڕێكخراوی بەسیج بە شێوەیەکی بەردەوام لەم مزگەوتەدا بەڕێوەدەچن. هەرچەندە ئامادەبوون و چالاكیی بەسیج لە مزگەوتەکاندا شتێکی باوە، بە پێی ڕاپۆرتە گەیشتووەکان، لە ڕەوتی ناڕەزایەتییە جەماوەرییەکاندا، لەم شوێنە لە هەندێک حاڵەتدا بۆ دەستبەسەرکردنی کاتیی دەستبەسەرکراوان پێش گواستنەوەیان بۆ شوێنەکانی دیکە کەڵک وەرگیراوە.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDA6ZmRiYTQ4MDFkMmQ3",
+        "publicId": "NDA6ZmRiYTQ4MDFkMmQ3",
+        "sourceId": "fdba4801d2d7",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-13T08:58:50.998Z",
+        "updatedAt": "2026-12-13T08:58:50.998Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139279,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.76895057782531,
+          35.77077304070389
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای حکومتی",
+        "city": "پردیس",
+        "province": "استان تهران",
+        "date": 1797188230,
+        "description": "تجمع شبانه و پرچم‌گردانی حامیان حکومت و سپاه از ساعت ۶:۳۰ تا ۱۱ شب در خیابان طراوت فاز ۱۱ پردیس با حدود ۴۰ تا ۶۰ نفر جمعیت در جلوی مسجد و تکیه.",
+        "sources": "",
+        "name:en": "Gathering of government forces",
+        "description:en": "Nighttime gathering and flag-waving by supporters of the government and the IRGC from 6:30 to 11 PM on Taravat Street in Phase 11 of Pardis, with a crowd of about 40 to 60 people in front of the mosque and Hosseiniyeh.",
+        "city:en": "Pardis",
+        "province:en": "Tehran",
+        "name:ar": "تجمع القوات الحكومية",
+        "province:ar": "طهران",
+        "name:he": "התקהלות כוחות השלטון",
+        "description:he": "התקהלות לילית והנפת דגלים של תומכי השלטון ומשמרות המהפכה משעה 6:30 עד 11 בלילה ברחוב טראוות בפאזה 11 של פרדיס, בהשתתפות כ-40 עד 60 איש מול המסגד והתכיה.",
+        "city:he": "פרדיס",
+        "province:he": "טהראן",
+        "name:tr": "Hükümet yanlısı güçlerin toplanması",
+        "description:tr": "Hükümet ve Devrim Muhafızları yanlılarının akşam saat 18:30'dan 23:00'e kadar Pardis, Faz 11 Taravat Caddesi'nde, cami ve tekkelerin önünde yaklaşık 40 ila 60 kişilik bir kalabalıkla gerçekleştirdiği gece toplantısı ve bayrak gezdirme eylemi.",
+        "city:tr": "Pardis",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆبوونەوەی هێزە حکومییەکان",
+        "description:ckb": "کۆبوونەوەی شەوانە و بەڕێوەبردنی ئاڵا لەلایەن لایەنگرانی حوکمەت و سوپا لە کاتژمێر ٦:٣٠ بۆ ١١ی شەو لە شەقامی تەراوەت فاز ١١ی پردیس بە نزیکەی ٤٠ بۆ ٦٠ کەس حەشیمەت لەبەردەم مزگەوت و تەکیە.",
+        "city:ckb": "پەردیس",
+        "province:ckb": "تاران",
+        "id": "NDA6ZTZkYWQ0Mzc1ZDNk",
+        "publicId": "NDA6ZTZkYWQ0Mzc1ZDNk",
+        "sourceId": "e6dad4375d3d",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:13:46.479Z",
+        "updatedAt": "2026-12-14T01:13:46.479Z"
+      }
     }
   ],
   "metadata": {
-    "total": 530,
+    "total": 532,
     "layerId": 40,
     "clustered": false,
     "simplified": false

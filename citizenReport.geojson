@@ -18047,10 +18047,60 @@
         "createdAt": "2026-12-08T03:03:42.051Z",
         "updatedAt": "2026-12-08T03:03:46.572Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.66749518364668,
+          32.644247897358696
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش صدای انفجار",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "date": 1797146139,
+        "description": "گزارش دو انفجار پشت سر هم در اصفهان (محدوده سی و سه پل، باغ زرشک)",
+        "sources": "",
+        "name:en": "Explosion Sound Report",
+        "description:en": "Report of two consecutive explosions in Isfahan (Si-o-Se-Pol and Bagh-e Zoshk area)",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "تقرير عن سماع صوت انفجار",
+        "description:ar": "تقرير عن انفجارين متتاليين في أصفهان (منطقة سي وه سه بل، باغ زرشك)",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "דיווח על קול פיצוץ",
+        "description:he": "דיווח על שני פיצוצים ברצף באספהאן (באזור סי-או-סה פול, באע'-א זרשכ)",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Patlama Sesi Raporu",
+        "description:tr": "İsfahan'da art arda iki patlama rapor edildi (Si-o-Se Pol, Bağ-ı Zerşk bölgesi)",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "ڕاپۆرتی دەنگی تەقینەوە",
+        "description:ckb": "ڕاپۆرتی دوو تەقینەوەی بەدوای یەک لە اصفهان (ناوچەی سی و سە پل، باغ زەڕشک)",
+        "city:ckb": "اصفهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "MzY6ODkzMTBiZTFmOGY2",
+        "publicId": "MzY6ODkzMTBiZTFmOGY2",
+        "sourceId": "89310be1f8f6",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-13T08:50:38.774Z",
+        "updatedAt": "2026-12-13T08:50:38.774Z"
+      }
     }
   ],
   "metadata": {
-    "total": 370,
+    "total": 371,
     "layerId": 36,
     "clustered": false,
     "simplified": false

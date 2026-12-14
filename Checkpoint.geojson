@@ -15301,10 +15301,60 @@
         "createdAt": "2026-12-07T19:55:06.213Z",
         "updatedAt": "2026-12-07T19:55:06.213Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139221,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.359959468245506,
+          35.67912565647045
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1797110717,
+        "description": "ایست بازرسی نیروهای سپاه و پایگاه مقاومت بسیج",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "Checkpoint of IRGC forces and Basij resistance base",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "نقطة تفتيش تابعة لقوات الحرس الثوري وقاعدة مقاومة البسيج",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מחסום בדיקה",
+        "description:he": "מחסום בדיקה של כוחות משמרות המהפכה ובסיס התנגדות של הבסיג'",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Devrim Muhafızları güçleri ve Besic direniş üssünün kontrol noktası",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "خاڵی پشکنینی هێزەکانی سوپا و بنکەی خۆڕاگریی بەسیج",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "Mzk6ZDAyMTAyMGZmZTdm",
+        "publicId": "Mzk6ZDAyMTAyMGZmZTdm",
+        "sourceId": "d021020ffe7f",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-13T08:51:07.910Z",
+        "updatedAt": "2026-12-13T08:51:07.910Z"
+      }
     }
   ],
   "metadata": {
-    "total": 314,
+    "total": 315,
     "layerId": 39,
     "clustered": false,
     "simplified": false

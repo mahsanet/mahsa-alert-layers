@@ -230194,10 +230194,54 @@
         "createdAt": "2026-11-12T03:47:13.994Z",
         "updatedAt": "2026-11-12T03:47:13.994Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139293,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.068920183392265,
+          28.051934890046695
+        ]
+      },
+      "properties": {
+        "name:fa": "مرکز درمانی امام سجاد",
+        "description": "",
+        "date": "",
+        "city": "ریز",
+        "province": "استان بوشهر",
+        "name:en": "Imam Sajjad Medical Center",
+        "city:en": "Riz",
+        "province:en": "Bushehr",
+        "name:ar": "مركز الإمام السجاد الطبي",
+        "city:ar": "ريز",
+        "province:ar": "بوشهر",
+        "name:he": "המרכז הרפואי אימאם סג'אד",
+        "city:he": "ריז",
+        "province:he": "בושהר",
+        "name:tr": "İmam Seccad Tedavi Merkezi",
+        "city:tr": "Riz",
+        "province:tr": "Buşehr",
+        "name:ckb": "ناوەندی دەرمانی ئیمام سەجاد",
+        "city:ckb": "رێز",
+        "province:ckb": "بووشەھر",
+        "id": "MjY6OWMxODI5YThiNDc2",
+        "publicId": "MjY6OWMxODI5YThiNDc2",
+        "sourceId": "9c1829a8b476",
+        "layerId": 26,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:29:00.050Z",
+        "updatedAt": "2026-12-14T01:29:00.050Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5488,
+    "total": 5489,
     "layerId": 26,
     "clustered": false,
     "simplified": false

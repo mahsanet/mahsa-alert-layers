@@ -125387,10 +125387,54 @@
         "createdAt": "2026-12-08T03:05:44.500Z",
         "updatedAt": "2026-12-08T03:05:44.500Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139229,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.77286262653618,
+          36.00082440733428
+        ]
+      },
+      "properties": {
+        "name:fa": "دهیاری روستای ولازجرد",
+        "description": "",
+        "date": "",
+        "city": "ولازجرد",
+        "province": "استان قزوین",
+        "name:en": "Velazjerd Village Dehyari",
+        "city:en": "Velazjerd",
+        "province:en": "Qazvin",
+        "name:ar": "مبنى بلدية قرية ولازجرد",
+        "city:ar": "ولازجرد",
+        "province:ar": "قزوين",
+        "name:he": "דהיארות של הכפר ולאזג'רד",
+        "city:he": "ולאזג'רד",
+        "province:he": "קזווין",
+        "name:tr": "Velazcerd Köyü Muhtarlığı",
+        "city:tr": "Velazcerd",
+        "province:tr": "Kazvin",
+        "name:ckb": "دێهاتی گوندی ڤولازجەرد",
+        "city:ckb": "ڤولازجەرد",
+        "province:ckb": "قەزوین",
+        "id": "MTc6MzBhNjI2MDFkNTcz",
+        "publicId": "MTc6MzBhNjI2MDFkNTcz",
+        "sourceId": "30a62601d573",
+        "layerId": 17,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-13T09:02:49.619Z",
+        "updatedAt": "2026-12-13T09:02:49.619Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2464,
+    "total": 2465,
     "layerId": 17,
     "clustered": false,
     "simplified": false

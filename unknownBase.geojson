@@ -94175,10 +94175,60 @@
         "createdAt": "2026-12-06T06:53:25.980Z",
         "updatedAt": "2026-12-06T06:53:25.980Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139231,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.53171371668577,
+          32.8591916032282
+        ]
+      },
+      "properties": {
+        "name:fa": "مرکز پشتیبانی نیروهای سرکوبگر شاهین‌شهر",
+        "unofficial_name:fa": "",
+        "description": "این مکان یکی از مراکز تجهیز، پشتیبانی و سازماندهی نیروهای سرکوبگر در کشتار دی‌ماه بوده است. گزارش در دست برسی میباشد و هنوز تایید نشده.",
+        "date": 1796895505,
+        "city": "شاهین شهر",
+        "province": "استان اصفهان",
+        "name:en": "Shahin Shahr Repressive Forces Support Center",
+        "description:en": "This location has been one of the centers for equipping, supporting, and organizing repressive forces during the Dey killings. The report is under review and has not yet been confirmed.",
+        "city:en": "Shahin Shahr",
+        "province:en": "Isfahan",
+        "name:ar": "مركز دعم قوى القمع في شاهين شهر",
+        "description:ar": "كان هذا المكان أحد مراكز تجهيز ودعم وتنظيم قوى القمع في مجزرة شهر دي. التقرير قيد المراجعة ولم يتم تأكيده بعد.",
+        "city:ar": "شاهين شهر",
+        "province:ar": "أصفهان",
+        "name:he": "מרכז התמיכה של כוחות הדיכוי שאהין שהר",
+        "description:he": "מקום זה היה אחד המרכזים להצטיידות, תמיכה וארגון של כוחות הדיכוי בטבח של חודש די. הדיווח נמצא בבדיקה וטרם אושר.",
+        "city:he": "שאהין שהר",
+        "province:he": "אספהאן",
+        "name:tr": "Şahinşehr Baskı Kuvvetleri Destek Merkezi",
+        "description:tr": "Bu yer, Dey ayı katliamında baskı kuvvetlerinin teçhizat, destek ve organizasyon merkezlerinden biridir. Rapor incelenmektedir ve henüz doğrulanmamıştır.",
+        "city:tr": "Şahinşehr",
+        "province:tr": "İsfahan",
+        "name:ckb": "ناوەندی پشتگیریی هێزە سەرکوتکەرەکانی شاهینشار",
+        "description:ckb": "ئەم شوێنە یەکێک لە ناوەندەکانی ئامادەسازی، پشتگیری و رێکخستنی هێزە سەرکوتکەرەکان بووە لە کوشتاری مانگی دی (بەفرانباردا). ڕاپۆرتەکە لەژێر لێکۆڵینەوەدایە و هێشتا پەسەند نەکراوە.",
+        "city:ckb": "شاهینشار",
+        "province:ckb": "ئەسفەھان",
+        "id": "MTI6OTFkMjliNTNlYTFm",
+        "publicId": "MTI6OTFkMjliNTNlYTFm",
+        "sourceId": "91d29b53ea1f",
+        "layerId": 12,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-13T09:04:41.156Z",
+        "updatedAt": "2026-12-13T09:05:12.525Z"
+      }
     }
   ],
   "metadata": {
-    "total": 1138,
+    "total": 1139,
     "layerId": 12,
     "clustered": false,
     "simplified": false

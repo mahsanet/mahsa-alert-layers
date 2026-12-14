@@ -172783,49 +172783,6 @@
     },
     {
       "type": "Feature",
-      "id": 88396,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.7234404,
-          32.7090561
-        ]
-      },
-      "properties": {
-        "id": "Mzo2NjM1MA",
-        "city": "اصفهان",
-        "osm_id": "w497901107",
-        "name:fa": "کلانتری ۲۶ زینبیه",
-        "province": "استان اصفهان",
-        "name:en": "Police Station 26 Zeynabiyeh",
-        "city:en": "Isfahan",
-        "province:en": "Isfahan",
-        "name:ar": "مركز شرطة 26 الزينبية",
-        "city:ar": "أصفهان",
-        "province:ar": "أصفهان",
-        "name:he": "תחנת משטרה 26 זינביה",
-        "city:he": "אספהאן",
-        "province:he": "אספהאן",
-        "name:tr": "26. Zeynebiye Polis Karakolu",
-        "city:tr": "İsfahan",
-        "province:tr": "İsfahan",
-        "name:ckb": "بنکەی پۆلیسی 26ی زەینەبییە",
-        "city:ckb": "ئەسفەهان",
-        "province:ckb": "ئەسفەھان",
-        "publicId": "Mzo2NjM1MA",
-        "sourceId": "66350",
-        "layerId": 3,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-13T04:41:07.620Z",
-        "updatedAt": "2026-03-13T04:41:07.620Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 88397,
       "geometry": {
         "type": "Point",
@@ -266772,6 +266729,75 @@
         "expirationDate": null,
         "createdAt": "2026-12-05T07:07:31.765Z",
         "updatedAt": "2026-12-05T07:07:31.765Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139286,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.72312601471805,
+              32.70905819990155
+            ],
+            [
+              51.723488059956,
+              32.70926326297183
+            ],
+            [
+              51.72375727308119,
+              32.70901067728187
+            ],
+            [
+              51.72338594463264,
+              32.708776318785795
+            ],
+            [
+              51.72312601471805,
+              32.70905819990155
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "کلانتری ۲۶ زینبیه",
+        "description": "کلانتری ۲۶ زینبیه که به عمد به عنوان اداره ثبت، ثبت شده است، محل اختفای نیروهای سرکوب و بسیج بوده و فعال است.",
+        "date": "",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Zeinabiyeh Police Station 26",
+        "description:en": "Zeinabiyeh Police Station 26, which has been intentionally registered as a registration office, has been a hiding place for suppression and Basij forces and is active.",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "قسم الشرطة 26 زينبية",
+        "description:ar": "قسم الشرطة 26 زينبية، الذي أُدرج عمداً على أنه إدارة السجل المدني، كان مكاناً لاختباء قوات القمع والبسيج وهو نشط حالياً.",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "תחנת משטרה 26 זינביה",
+        "description:he": "תחנת משטרה 26 זינביה, שרשומה בכוונה כמשרד מרשם אוכלוסין, משמשת כמקום מסתור לכוחות הדיכוי והבסיג' ופעילה.",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Zeyniyye 26 Numaralı Karakolu",
+        "description:tr": "Tapu dairesi olarak kasten kaydedilmiş olan Zeyniyye 26 Numaralı Karakolu, baskı ve Besic güçlerinin saklanma yeri olmuştur ve faal durumdadır.",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "بنکەی پۆلیسی ٢۶ی زەینەبیە",
+        "description:ckb": "بنکەی پۆلیسی ٢۶ی زەینەبیە کە بە مەبەست وەک فەرمانگەی تۆمارکردن تۆمار کراوە، شوێنی خۆحەشاردانی هێزەکانی سەرکوت و بەسیج بووە و چالاکە.",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "MzphOGM2ZjcwY2RlMzA",
+        "publicId": "MzphOGM2ZjcwY2RlMzA",
+        "sourceId": "a8c6f70cde30",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:22:32.518Z",
+        "updatedAt": "2026-12-14T01:22:32.518Z"
       }
     }
   ],

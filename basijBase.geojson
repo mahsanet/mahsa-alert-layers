@@ -19540,10 +19540,13 @@
         ]
       },
       "properties": {
-        "id": "MToxMjI1NQ",
+        "name:fa": "",
+        "unofficial_name:fa": "پایگاه بسیج علمی سلاله",
+        "description": "",
+        "date": "",
         "city": "اصفهان",
         "province": "استان اصفهان",
-        "unofficial_name:fa": "پایگاه ب��یج علمی سلاله",
+        "id": "MToxMjI1NQ",
         "city:en": "Isfahan",
         "province:en": "Isfahan",
         "city:ar": "أصفهان",
@@ -19563,7 +19566,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:52:52.598Z",
-        "updatedAt": "2026-03-11T20:52:52.598Z"
+        "updatedAt": "2026-12-13T08:59:17.076Z"
       }
     },
     {
@@ -90137,51 +90140,6 @@
     },
     {
       "type": "Feature",
-      "id": 93006,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          52.07072837078704,
-          28.054980961192484
-        ]
-      },
-      "properties": {
-        "name:fa": "بسیج شهر ریز",
-        "unofficial_name:fa": "",
-        "description": "",
-        "date": 1775749514,
-        "city": "ریز",
-        "province": "استان بوشهر",
-        "name:en": "Riz City Basij",
-        "city:en": "Riz",
-        "province:en": "Bushehr",
-        "name:ar": "بسيج مدينة ريز",
-        "city:ar": "ريز",
-        "province:ar": "بوشهر",
-        "name:he": "בסיג' העיר ריז",
-        "city:he": "ריז",
-        "province:he": "בושהר",
-        "name:tr": "Riz Şehri Besic Teşkilatı",
-        "city:tr": "Riz",
-        "province:tr": "Buşehr",
-        "name:ckb": "بەسیجی شاری ڕیز",
-        "city:ckb": "ڕیز",
-        "province:ckb": "بووشەھر",
-        "id": "MTpiMmQwMDJjMmVhODc",
-        "publicId": "MTpiMmQwMDJjMmVhODc",
-        "sourceId": "b2d002c2ea87",
-        "layerId": 1,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": "not-verified",
-        "expirationDate": null,
-        "createdAt": "2026-04-09T18:30:44.662Z",
-        "updatedAt": "2026-04-09T18:30:44.662Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 93020,
       "geometry": {
         "type": "Point",
@@ -107938,10 +107896,452 @@
         "createdAt": "2026-12-10T06:16:36.343Z",
         "updatedAt": "2026-12-10T06:16:36.343Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139224,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.72768294811249,
+          32.71142875604957
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج مقداد ۱۷",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج مقداد ۱۷، محل سرکوب مردمی و اختفای نیروهای بسیج و امنیتی",
+        "date": 1796897273,
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Meghdad 17 Basij Base",
+        "description:en": "Meghdad 17 Basij Base, location for the suppression of the people and the concealment of Basij and security forces",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "قاعدة مقداد 17 للتعبئة (البسيج)",
+        "description:ar": "قاعدة مقداد 17 للتعبئة (البسيج)، مركز لقمع المواطنين واختباء قوات البسيج والأمن.",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "בסיס באסיג' מקדאד 17",
+        "description:he": "בסיס באסיג' מקדאד 17, מקום דיכוי אזרחי ומסתור לכוחות באסיג' וביטחון",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Mekdad 17 Besic Üssü",
+        "description:tr": "Mekdad 17 Besic Üssü, halkın bastırıldığı ve Besic ile güvenlik güçlerinin saklandığı yerdir",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "بنکەی سەربازیی بەسیجی میقداد ١٧",
+        "description:ckb": "بنکەی سەربازیی بەسیجی میقداد ١٧، شوێنی سەرکوتکردنی خەڵک و خۆشاردنەوەی هێزەکانی بەسیج و ئەمنی",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "MTpiODQxYzg0MTUxNDY",
+        "publicId": "MTpiODQxYzg0MTUxNDY",
+        "sourceId": "b841c8415146",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-13T08:59:30.926Z",
+        "updatedAt": "2026-12-13T08:59:30.926Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139227,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.773398623897236,
+              35.99919979430622
+            ],
+            [
+              49.773412259526566,
+              35.999323159922355
+            ],
+            [
+              49.77414114587816,
+              35.99918474970572
+            ],
+            [
+              49.77413494786518,
+              35.9991646902339
+            ],
+            [
+              49.77360811674333,
+              35.998910937474875
+            ],
+            [
+              49.773398623897236,
+              35.99919979430622
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "ولازجرد",
+        "province": "استان قزوین",
+        "name:en": "Basij Base",
+        "city:en": "Velazjerd",
+        "province:en": "Qazvin",
+        "name:ar": "قاعدة البسيط (البسيج)",
+        "city:ar": "ولازجرد",
+        "province:ar": "قزوين",
+        "name:he": "בסיס באסיג'",
+        "city:he": "ולאזג'רד",
+        "province:he": "קזווין",
+        "name:tr": "Besih Üssü",
+        "city:tr": "Velazcerd",
+        "province:tr": "Kazvin",
+        "name:ckb": "بنکەی بسیج",
+        "city:ckb": "وێلازجەرد",
+        "province:ckb": "قەزوین",
+        "id": "MTpkYTFlN2E2MzRlYmU",
+        "publicId": "MTpkYTFlN2E2MzRlYmU",
+        "sourceId": "da1e7a634ebe",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-13T09:01:37.005Z",
+        "updatedAt": "2026-12-13T09:01:37.005Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.71499526128173,
+          32.70408984393127
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج قائم",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج قائم واقع در مسجد قائم، محل اختفای نیروهای سرکوب و تجهیزات و دارای دوربین امنیتی در ابتدای خیابان عمان سامانی",
+        "date": 1797177708,
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Ghaem Basij Base",
+        "description:en": "The Ghaem Basij Base, located in the Ghaem Mosque, is a hiding place for repressive forces and equipment and features a security camera at the beginning of Oman Samani Street.",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "قاعدة بسيج القائم",
+        "description:ar": "قاعدة بسيج القائم الواقعة في مسجد القائم، وهي مكان اختباء لقوات القمع والمعدات، وتوجد بها كاميرا أمنية في بداية شارع عمان ساماني",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "בסיס באסיג' קאאם",
+        "description:he": "בסיס הבאסיג' קאאם הממוקם במסגד קאאם, מקום מסתור לכוחות הדיכוי ולציוד, ובעל מצלמת אבטחה בתחילת רחוב עמאן סאמאני",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Kaime Basij Üssü",
+        "description:tr": "Kaime Mescidi'nde yer alan Kaime Basij Üssü, baskı güçlerinin ve ekipmanların saklandığı yerdir ve Aman Samani Sokağı'nın başında güvenlik kamerasına sahiptir.",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "بنکەی بسیجی قایم",
+        "description:ckb": "بنکەی بسیجی قایم کە لە مزگەوتی قایمدا هەڵکەوتووە، شوێنی خۆشاردنەوەی هێزەکانی سەرکوت و کەرەستەکانە و دوربینێکی ئەمنیی لە سەرەتای شەقامی عومان سامانی هەیە",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "MTpiMDlhZGQ3ODMzYWI",
+        "publicId": "MTpiMDlhZGQ3ODMzYWI",
+        "sourceId": "b09add7833ab",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:16:24.323Z",
+        "updatedAt": "2026-12-14T01:16:24.323Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139281,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.71998852863908,
+          32.70781833724345
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج مسجد مطهری",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج و محل اختفای نیروهای سرکوب در مسجد مطهری",
+        "date": 1797177015,
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Motahari Mosque Basij Base",
+        "description:en": "Basij base and hiding place of suppression forces at Motahari Mosque",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "قاعدة البسيج في مسجد مطهري",
+        "description:ar": "قاعدة البسيج ومخبأ قوات القمع في مسجد مطهري",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "בסיס באסיג' מסגד מוטהרי",
+        "description:he": "בסיס באסיג' ומקום מסתור לכוחות הדיכוי במסגד מוטהרי",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Mutahhari Camii Besic Üssü",
+        "description:tr": "Mutahhari Camii'nde bulunan Besic üssü ve baskı güçlerinin saklanma yeri",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "بنکەی بسیجی مزگەوتی موتەهەری",
+        "description:ckb": "بنکەی بسیج و شوێنی حەشارگەی هێزەکانی سەرکوت لە مزگەوتی موتەهەری",
+        "city:ckb": "ئیفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "MTo2ZjhiNGEyYzU0YTY",
+        "publicId": "MTo2ZjhiNGEyYzU0YTY",
+        "sourceId": "6f8b4a2c54a6",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:17:15.395Z",
+        "updatedAt": "2026-12-14T01:17:15.395Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139284,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.398416478186846,
+          35.66359634603353
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج فاتح خیبر (بخش مردان)",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج فاتح خیبر جنب مسجد ایروانی. شامل بخش‌های مردانه و زنانه.",
+        "date": 1797177005,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Fateh-e Khaibar Basij Base (Men's Section)",
+        "description:en": "Fateh-e Khaibar Basij Base adjacent to Iravani Mosque. Includes men's and women's sections.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "قاعدة بسيج فاتح خيبر (قسم الرجال)",
+        "description:ar": "قاعدة بسيج فاتح خيبر بجوار مسجد إيرواني. تضم قسمين للرجال وللنساء.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "בסיס באסיג' פאתח ח'ייבר (אגף גברים)",
+        "description:he": "בסיס באסיג' פאתח ח'ייבר ליד מסגד אירבאני. כולל אגפי גברים ונשים.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Fateh-i Hayber Besik Karargahı (Erkekler Bölümü)",
+        "description:tr": "Fateh-i Hayber Besik Karargahı, İrevani Camii yanındadır. Erkek ve kadın bölümlerini içermektedir.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی بەسیجی فاتحی خیبەر (بەشی پیاوان)",
+        "description:ckb": "بنکەی بەسیجی فاتحی خیبەر تەنیشت مزگەوتی ایروانی. پێکهاتوو لە بەشەکانی پیاوان و ژنان.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTo1MzU2NjEyNjNhOWQ",
+        "publicId": "MTo1MzU2NjEyNjNhOWQ",
+        "sourceId": "535661263a9d",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:20:47.689Z",
+        "updatedAt": "2026-12-14T01:20:47.689Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139285,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.39835210517049,
+          35.66358245381224
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج کوثر ولایت (بخش زنان)",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج کوثر ولایت (ویژه زنان) جنب مسجد ایروانی",
+        "date": 1797177174,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Kowsar Velayat Basij Base (Women's Section)",
+        "description:en": "Kowsar Velayat Basij Base (for women) adjacent to Iravani Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "قاعدة بسيج كوثر ولايت (قسم النساء)",
+        "description:ar": "قاعدة بسيج كوثر ولايت (المخصصة للنساء) بجوار مسجد إيرواني",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "בסיס באסיג' כווסאר ולאית (זרוע הנשים)",
+        "description:he": "בסיס באסיג' כווסאר ולאית (מיועד לנשים) ליד מסגד אירבאני",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Kevser-i Velayet Besic Karargahı (Kadınlar Bölümü)",
+        "description:tr": "Kevser-i Velayet Besic Karargahı (kadınlara özel), İrevani Camii yanındadır.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی بەسیجی کەوسەری ولایت (بەشی ژنان)",
+        "description:ckb": "بنکەی بەسیجی کەوسەری ولایت (تایبەت بە ژنان) تەنیشت مزگەوتی ئیروانی",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTpkNzRmNzM0YTEwMGU",
+        "publicId": "MTpkNzRmNzM0YTEwMGU",
+        "sourceId": "d74f734a100e",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:21:07.006Z",
+        "updatedAt": "2026-12-14T01:21:07.006Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139289,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.401993203908205,
+          35.667838672171825
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج سید مصطفی عرب",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج سید مصطفی عرب جنب مسجد طوفان الاقصی",
+        "date": 1797176304,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Seyyed Mostafa Arab Basij Base",
+        "description:en": "Seyyed Mostafa Arab Basij Base next to Tofan ol-Aqsa Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "قاعدة طليعة التعبئة (البسيط) سيد مصطفى عرب",
+        "description:ar": "قاعدة طليعة التعبئة (البسيط) سيد مصطفى عرب بجوار مسجد طوفان الأقصى",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "בסיס באסיג' סייד מוסטפא ערב",
+        "description:he": "בסיס באסיג' סייד מוסטפא ערב ליד מסגד טופאן אל-אקצא",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Seyyid Mustafa Arap Besic Üssü",
+        "description:tr": "Seyyid Mustafa Arap Besic Üssü, Tufanü'l-Aksa Camii bitişiğinde yer almaktadır.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی بەسیجی سەید مستەفا عەرەب",
+        "description:ckb": "بنکەی بەسیجی سەید مستەفا عەرەب لە تەنیشت مزگەوتی تۆفانی ئەقسا",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTpiNzEzMTRmMTVhODU",
+        "publicId": "MTpiNzEzMTRmMTVhODU",
+        "sourceId": "b71314f15a85",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:25:56.766Z",
+        "updatedAt": "2026-12-14T01:25:56.766Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139292,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              52.07023305773569,
+              28.05489575640695
+            ],
+            [
+              52.070635098051696,
+              28.0554937588214
+            ],
+            [
+              52.07119212240411,
+              28.055184606934162
+            ],
+            [
+              52.07107360658435,
+              28.054629061084043
+            ],
+            [
+              52.07088529811517,
+              28.05465579243581
+            ],
+            [
+              52.070778633878206,
+              28.05470809288667
+            ],
+            [
+              52.07023305773569,
+              28.05489575640695
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "ریز",
+        "province": "استان بوشهر",
+        "name:en": "Basij Base",
+        "city:en": "Riz",
+        "province:en": "Bushehr",
+        "name:ar": "قاعدة التعبئة (البسيج)",
+        "city:ar": "ريز",
+        "province:ar": "بوشهر",
+        "name:he": "בסיס באסיג'",
+        "city:he": "ריז",
+        "province:he": "בושהר",
+        "name:tr": "Besic Üssü",
+        "city:tr": "Riz",
+        "province:tr": "Buşehr",
+        "name:ckb": "بنکەی بەسیج",
+        "city:ckb": "رێز",
+        "province:ckb": "بووشەھر",
+        "id": "MTozNmY5NDQyZTYxOGY",
+        "publicId": "MTozNmY5NDQyZTYxOGY",
+        "sourceId": "36f9442e618f",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T01:28:12.692Z",
+        "updatedAt": "2026-12-14T01:28:12.692Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2420,
+    "total": 2427,
     "layerId": 1,
     "clustered": false,
     "simplified": false
