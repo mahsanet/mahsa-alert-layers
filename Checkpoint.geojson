@@ -15351,10 +15351,60 @@
         "createdAt": "2026-12-13T08:51:07.910Z",
         "updatedAt": "2026-12-13T08:51:07.910Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139347,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.231172307202286,
+          36.47283368305432
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "شهرستان نور",
+        "province": "استان مازندران",
+        "date": 1797221306,
+        "description": "هر شب در این محل ایست بازرسی ایجاد می‌شود.",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "A checkpoint is established at this location every night.",
+        "city:en": "Noor County",
+        "province:en": "Mazandaran",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "تم إنشاء نقطة تفتيش في هذا الموقع كل ليلة.",
+        "city:ar": "نور",
+        "province:ar": "مازندران",
+        "name:he": "מחסום בודקים",
+        "description:he": "בכל לילה מוקם מחסום בודקים במקום זה.",
+        "city:he": "נור",
+        "province:he": "מאזנדראן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Bu noktada her gece kontrol noktası oluşturulmaktadır.",
+        "city:tr": "Nur",
+        "province:tr": "Mazenderan",
+        "name:ckb": "خاڵێکی پشکنین",
+        "description:ckb": "هەموو شەوێک لەم شوێنە خاڵی پشکنین دروست دەکرێت.",
+        "city:ckb": "نور",
+        "province:ckb": "مازەندەران",
+        "id": "Mzk6ZjNjZGQ4YjVhZmU5",
+        "publicId": "Mzk6ZjNjZGQ4YjVhZmU5",
+        "sourceId": "f3cdd8b5afe9",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T19:18:19.965Z",
+        "updatedAt": "2026-12-14T19:18:26.317Z"
+      }
     }
   ],
   "metadata": {
-    "total": 315,
+    "total": 316,
     "layerId": 39,
     "clustered": false,
     "simplified": false

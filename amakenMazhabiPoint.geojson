@@ -256974,10 +256974,74 @@
         "createdAt": "2026-12-14T01:30:36.197Z",
         "updatedAt": "2026-12-14T01:30:36.197Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139345,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.99145827246042,
+              35.73948452824851
+            ],
+            [
+              50.99161189712052,
+              35.739473191237465
+            ],
+            [
+              50.99158862065585,
+              35.73925684296164
+            ],
+            [
+              50.99143034070386,
+              35.73927101426408
+            ],
+            [
+              50.99145827246042,
+              35.73948452824851
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد چهارده معصوم",
+        "description": "",
+        "date": "",
+        "city": "شهرستان فردیس",
+        "province": "استان البرز",
+        "name:en": "Chahardah Masoum Mosque",
+        "city:en": "Fardis County",
+        "province:en": "Alborz",
+        "name:ar": "مسجد أربعة عشر معصوماً",
+        "city:ar": "مقاطعة فرديس",
+        "province:ar": "ألبرز",
+        "name:he": "מסג'ד צ'הארדה מעצום",
+        "city:he": "פארדיס",
+        "province:he": "אלבורז",
+        "name:tr": "Çarhedar Masum Mescidi",
+        "city:tr": "Ferdis",
+        "province:tr": "Elburz",
+        "name:ckb": "مزگەوتی چواردە مەعسووم",
+        "city:ckb": "شارستانی فەردیس",
+        "province:ckb": "ئەلبورز",
+        "id": "NDoyYzczNDVkOWE4OTI",
+        "publicId": "NDoyYzczNDVkOWE4OTI",
+        "sourceId": "2c7345d9a892",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-14T19:16:28.461Z",
+        "updatedAt": "2026-12-14T19:16:28.461Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5890,
+    "total": 5891,
     "layerId": 4,
     "clustered": false,
     "simplified": false

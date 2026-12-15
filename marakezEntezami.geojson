@@ -105931,49 +105931,6 @@
     },
     {
       "type": "Feature",
-      "id": 86604,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          46.5314086,
-          34.1142096
-        ]
-      },
-      "properties": {
-        "id": "Mzo2Mzg4OQ",
-        "city": "اسلام آباد غرب",
-        "osm_id": "w1355214772",
-        "name:fa": "کلانتری ۱۲",
-        "province": "استان کرمانشاه",
-        "name:en": "Police Station 12",
-        "city:en": "Islamabad-e Gharb",
-        "province:en": "Kermanshah",
-        "name:ar": "مركز شرطة 12",
-        "city:ar": "إسلام أباد غرب",
-        "province:ar": "كرمانشاه",
-        "name:he": "תחנת המשטרה 12",
-        "city:he": "אסלאמאבאד-אה ע'רב",
-        "province:he": "כרמאנשאה",
-        "name:tr": "12 Nolu Polis Karakolu",
-        "city:tr": "İslamabad-ı Garb",
-        "province:tr": "Kirmanşah",
-        "name:ckb": "بنکەی پۆلیسی 12",
-        "city:ckb": "ئیسلامئابادی ڕۆژئاوا",
-        "province:ckb": "کرماشان",
-        "publicId": "Mzo2Mzg4OQ",
-        "sourceId": "63889",
-        "layerId": 3,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-13T04:41:06.831Z",
-        "updatedAt": "2026-03-13T04:41:06.831Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 86605,
       "geometry": {
         "type": "Point",
@@ -266802,7 +266759,7 @@
     }
   ],
   "metadata": {
-    "total": 6120,
+    "total": 6119,
     "layerId": 3,
     "clustered": false,
     "simplified": false

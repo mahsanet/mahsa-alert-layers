@@ -108338,10 +108338,60 @@
         "createdAt": "2026-12-14T01:28:12.692Z",
         "updatedAt": "2026-12-14T01:28:12.692Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139342,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.99142109975219,
+          35.73765856122451
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج شهرک طالقانی فردیس",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج و محل استقرار موتور‌سیکلت‌های نیروهای سرکوب در شهرک طالقانی فردیس.",
+        "date": 1797259792,
+        "city": "شهرستان فردیس",
+        "province": "استان البرز",
+        "name:en": "Taleghani Township Basij Base Fardis",
+        "description:en": "Basij base and deployment location for suppression forces' motorcycles in Taleghani Township, Fardis.",
+        "city:en": "Fardis",
+        "province:en": "Alborz",
+        "name:ar": "قاعدة البسيج في مجمع طالقاني السكني في فرديس",
+        "description:ar": "قاعدة للبسيج وموقع تمركز الدراجات النارية التابعة لقوات القمع في مجمع طالقاني السكني في فرديس.",
+        "city:ar": "مقاطعة فرديس",
+        "province:ar": "ألبرز",
+        "name:he": "בסיס באסיג' בשכונת טאלקאני פארדיס",
+        "description:he": "בסיס באסיג' ומקום ההיערכות של אופנועי כוחות הדיכוי בשכונת טאלקאני פארדיס.",
+        "city:he": "מחוז פארדיס",
+        "province:he": "אלבורז",
+        "name:tr": "Fardis Talepkent Besic Üssü",
+        "description:tr": "Fardis Talepkent'te baskı güçlerinin motosikletlerinin konuşlandığı Besic üssü ve yerleşkesi.",
+        "city:tr": "Fardis",
+        "province:tr": "Elburz",
+        "name:ckb": "بنکەی بسیجی شارۆچکەی تالقانیی فردیس",
+        "description:ckb": "بنکەی بسیج و شوێنی جێگیربوونی ماتۆرسکیلی هێزە سەرکوتکەرەکان لە شارۆچکەی تالقانیی فردیس.",
+        "city:ckb": "فردیس",
+        "province:ckb": "ئەلبورز",
+        "id": "MTpiZjYzZjA0NGY5YjE",
+        "publicId": "MTpiZjYzZjA0NGY5YjE",
+        "sourceId": "bf63f044f9b1",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-14T19:14:31.388Z",
+        "updatedAt": "2026-12-14T19:14:31.388Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2427,
+    "total": 2428,
     "layerId": 1,
     "clustered": false,
     "simplified": false
