@@ -18097,10 +18097,60 @@
         "createdAt": "2026-12-13T08:50:38.774Z",
         "updatedAt": "2026-12-13T08:50:38.774Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139453,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.26475915312767,
+          35.32511490511283
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش فعالیت پدافندی",
+        "unofficial_name:fa": "",
+        "description": "گزارش شنیده شدن صدای شلیک تیرهای پدافند هوایی در محدوده نرگس ۱، بخش فشاپویه، دهستان حسن آباد",
+        "date": 1797335718,
+        "city": "شهرک صنعتی شمس آباد",
+        "province": "استان تهران",
+        "name:en": "Air Defense Activity Report",
+        "description:en": "Report of hearing the sound of anti-aircraft gunfire in the Narges 1 area, Fashapuyeh district, Hasanabad rural district",
+        "city:en": "Shamsabad Industrial Town",
+        "province:en": "Tehran",
+        "name:ar": "تقرير عن نشاط الدفاع الجوي",
+        "description:ar": "تقرير عن سماع أصوات إطلاق نيران الدفاع الجوي في منطقة نركش 1، ناحية فشابويه، قرية حسن أباد",
+        "city:ar": "مجمع شمس أباد الصناعي",
+        "province:ar": "طهران",
+        "name:he": "דיווח על פעילות הגנה אווירית",
+        "description:he": "דיווח על שמיעת קולות ירי של מערכות הגנה אווירית באזור נרגס 1, נפת פשאפויה, מועצה אזורית חסן אבאד",
+        "city:he": "אזור התעשייה שמס אבאד",
+        "province:he": "טהראן",
+        "name:tr": "Hava Savunma Faaliyet Raporu",
+        "description:tr": "Nergis 1 bölgesi, Feşapuye ilçesi, Hasanabat nahiyesi sınırları içinde hava savunma ateşi seslerinin duyulduğuna dair rapor",
+        "city:tr": "Şemsabat Organize Sanayi Bölgesi",
+        "province:tr": "Tahran",
+        "name:ckb": "ڕاپۆرتی چالاکیی بەرگریی ئاسمانی",
+        "description:ckb": "ڕاپۆرتی بیستنی دەنگی تەقەی فیشەکەکانی بەرگریی ئاسمانی لە سنووری نەڕگیس ١، بەشی فشاپوویە، دێستانی حەسەنئاباد",
+        "city:ckb": "شەهرەکی پیشەسازیی شەمسئاباد",
+        "province:ckb": "تاران",
+        "id": "MzY6ZTU1MjA2MWZlNDgz",
+        "publicId": "MzY6ZTU1MjA2MWZlNDgz",
+        "sourceId": "e552061fe483",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-16T00:57:11.360Z",
+        "updatedAt": "2026-12-16T00:58:19.856Z"
+      }
     }
   ],
   "metadata": {
-    "total": 371,
+    "total": 372,
     "layerId": 36,
     "clustered": false,
     "simplified": false

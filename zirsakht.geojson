@@ -94402,10 +94402,49 @@
         "createdAt": "2026-12-14T01:23:10.598Z",
         "updatedAt": "2026-12-14T01:23:10.598Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139459,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.42533457822327,
+          31.56128956114992
+        ]
+      },
+      "properties": {
+        "name": "دکل",
+        "description": "",
+        "date": "",
+        "city": "مهریز",
+        "province": "استان یزد",
+        "city:en": "Mehriz",
+        "province:en": "Yazd",
+        "city:ar": "مهريز",
+        "province:ar": "يزد",
+        "city:he": "מהריז",
+        "province:he": "יזד",
+        "city:tr": "Mehriz",
+        "province:tr": "Yezd",
+        "city:ckb": "مەهریز",
+        "province:ckb": "یەزد",
+        "id": "MzU6ZmZiMjIzMGVhN2My",
+        "publicId": "MzU6ZmZiMjIzMGVhN2My",
+        "sourceId": "ffb2230ea7c2",
+        "layerId": 35,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-16T01:01:40.082Z",
+        "updatedAt": "2026-12-16T01:01:40.082Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2039,
+    "total": 2040,
     "layerId": 35,
     "clustered": false,
     "simplified": false

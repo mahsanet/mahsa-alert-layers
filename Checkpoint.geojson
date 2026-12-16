@@ -15401,10 +15401,60 @@
         "createdAt": "2026-12-14T19:18:19.965Z",
         "updatedAt": "2026-12-14T19:18:26.317Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139456,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.37743439525366,
+          35.77473737610519
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی یگان ویژه",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1797358737,
+        "description": "ایست بازرسی یگان ویژه",
+        "sources": "",
+        "name:en": "Special Units Checkpoint",
+        "description:en": "Special Units Checkpoint",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "نقطة تفتيش التشكيلات الخاصة",
+        "description:ar": "نقطة تفتيش التشكيلات الخاصة",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מחסום של היחידה המיוחדת",
+        "description:he": "מחסום של היחידה המיוחדת",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Özel Birlik Kontrol Noktası",
+        "description:tr": "Özel Birlik Kontrol Noktası",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "خاڵی پشکنینی یەکەی تایبەت",
+        "description:ckb": "خاڵی پشکنینی یەکەی تایبەت",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "Mzk6N2I1ZDY5NDVmYzUw",
+        "publicId": "Mzk6N2I1ZDY5NDVmYzUw",
+        "sourceId": "7b5d6945fc50",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-16T00:59:05.116Z",
+        "updatedAt": "2026-12-16T00:59:05.116Z"
+      }
     }
   ],
   "metadata": {
-    "total": 316,
+    "total": 317,
     "layerId": 39,
     "clustered": false,
     "simplified": false

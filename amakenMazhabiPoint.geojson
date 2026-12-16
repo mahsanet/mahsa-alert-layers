@@ -257038,10 +257038,330 @@
         "createdAt": "2026-12-14T19:16:28.461Z",
         "updatedAt": "2026-12-14T19:16:28.461Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139460,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.430492327954795,
+              31.55884996005335
+            ],
+            [
+              54.43062223061122,
+              31.558936341019574
+            ],
+            [
+              54.430759022045805,
+              31.558787899892366
+            ],
+            [
+              54.43063403994441,
+              31.558708228003738
+            ],
+            [
+              54.430492327954795,
+              31.55884996005335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام حسین",
+        "description": "",
+        "date": "",
+        "city": "مهریز",
+        "province": "استان یزد",
+        "name:en": "Imam Hossein Mosque",
+        "city:en": "Mehriz",
+        "province:en": "Yazd",
+        "name:ar": "مسجد الإمام الحسين",
+        "city:ar": "مهريز",
+        "province:ar": "يزد",
+        "name:he": "מסגד אימאם חוסיין",
+        "city:he": "מהריז",
+        "province:he": "יזד",
+        "name:tr": "İmam Hüseyin Mescidi",
+        "city:tr": "Mehriz",
+        "province:tr": "Yezd",
+        "name:ckb": "مزگەوتی ئیمام حوسێن",
+        "city:ckb": "مەهریز",
+        "province:ckb": "یەزد",
+        "id": "NDpmYmE0MmEwZGNkMDI",
+        "publicId": "NDpmYmE0MmEwZGNkMDI",
+        "sourceId": "fba42a0dcd02",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-16T01:02:12.622Z",
+        "updatedAt": "2026-12-16T01:02:12.622Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139461,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.43232726451117,
+              31.560054383261473
+            ],
+            [
+              54.43238258984002,
+              31.560145757267406
+            ],
+            [
+              54.4324805449518,
+              31.560222388796618
+            ],
+            [
+              54.43293178079648,
+              31.560489230234566
+            ],
+            [
+              54.43389969525484,
+              31.56104309953153
+            ],
+            [
+              54.43475093294148,
+              31.5599567759956
+            ],
+            [
+              54.433812592252934,
+              31.559362665309024
+            ],
+            [
+              54.43378045452465,
+              31.559399779982243
+            ],
+            [
+              54.43304983669833,
+              31.558934436097402
+            ],
+            [
+              54.43302961210864,
+              31.558938744811144
+            ],
+            [
+              54.432955033937134,
+              31.559046462607213
+            ],
+            [
+              54.43242120712506,
+              31.55981806952289
+            ],
+            [
+              54.43235411258485,
+              31.55992974063861
+            ],
+            [
+              54.43232726451117,
+              31.560054383261473
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "حسینیه اعظم مزویرآباد",
+        "description": "",
+        "date": "",
+        "city": "مهریز",
+        "province": "استان یزد",
+        "name:en": "Mazvirabad Grand Hosseinieh",
+        "city:en": "Mehriz",
+        "province:en": "Yazd",
+        "name:ar": "حسينية أعظم مزويرآباد",
+        "city:ar": "مهريز",
+        "province:ar": "يزد",
+        "name:he": "חוסייניית אעזם מזוויראבאד",
+        "city:he": "מהריז",
+        "province:he": "יזד",
+        "name:tr": "Mazvirabad Büyük Hüseyniyesi",
+        "city:tr": "Mehriz",
+        "province:tr": "Yezd",
+        "name:ckb": "حوسێنییەی ئەعزەمی مزویرئاباد",
+        "city:ckb": "مەهریز",
+        "province:ckb": "یەزد",
+        "id": "NDplOWQ1ODUxYmZlOTI",
+        "publicId": "NDplOWQ1ODUxYmZlOTI",
+        "sourceId": "e9d5851bfe92",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-16T01:03:31.426Z",
+        "updatedAt": "2026-12-16T01:03:31.426Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139462,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.435121824182914,
+          31.562810128662704
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد صاحب الزمان",
+        "description": "",
+        "date": "",
+        "city": "مهریز",
+        "province": "استان یزد",
+        "name:en": "Saheb al-Zaman Mosque",
+        "city:en": "Mehriz",
+        "province:en": "Yazd",
+        "name:ar": "مسجد صاحب الزمان",
+        "city:ar": "مهريز",
+        "province:ar": "يزد",
+        "name:he": "מסג'ד סאחב אל-זמאן",
+        "city:he": "מהריז",
+        "province:he": "יזד",
+        "name:tr": "Sahib Zaman Mescidi",
+        "city:tr": "Mehriz",
+        "province:tr": "Yezd",
+        "name:ckb": "مچیدی صاحبی زەمان",
+        "city:ckb": "مەهریز",
+        "province:ckb": "یەزد",
+        "id": "NDpiMDdjMWY2NGU2MzA",
+        "publicId": "NDpiMDdjMWY2NGU2MzA",
+        "sourceId": "b07c1f64e630",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-16T01:03:54.323Z",
+        "updatedAt": "2026-12-16T01:03:54.323Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139464,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.40871574665903,
+              35.66759637504967
+            ],
+            [
+              51.409217297145574,
+              35.66759542292739
+            ],
+            [
+              51.4092465933179,
+              35.66761160900748
+            ],
+            [
+              51.409375496479726,
+              35.66804958403435
+            ],
+            [
+              51.40882238472878,
+              35.66810956738385
+            ],
+            [
+              51.40871574665903,
+              35.66759637504967
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مسجد",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מסגד",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Cami",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "مزگەوت",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDoxNmFmNzQwMDNhODY",
+        "publicId": "NDoxNmFmNzQwMDNhODY",
+        "sourceId": "16af74003a86",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-16T01:06:26.692Z",
+        "updatedAt": "2026-12-16T01:06:55.130Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139465,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.409291853518624,
+          35.667619141218736
+        ]
+      },
+      "properties": {
+        "name:fa": "حسینیه بنی هاشم خانی آباد",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Bani Hashem Hosseiniyeh, Khaniabad",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "حسينية بني هاشم في خاني آباد",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "חוסייניית בני האשם ח'אני אבאד",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Beni Haşim Hüseyniyesi Hanyabad",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "حوسەینیەی بەنی هاوشێم خانی ئاوا",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDphMDUyMGFlNDM5MjA",
+        "publicId": "NDphMDUyMGFlNDM5MjA",
+        "sourceId": "a0520ae43920",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-16T01:07:19.490Z",
+        "updatedAt": "2026-12-16T01:07:19.490Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5891,
+    "total": 5896,
     "layerId": 4,
     "clustered": false,
     "simplified": false

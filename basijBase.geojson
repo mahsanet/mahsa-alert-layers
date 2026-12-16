@@ -108388,10 +108388,105 @@
         "createdAt": "2026-12-14T19:14:31.388Z",
         "updatedAt": "2026-12-14T19:14:31.388Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139458,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.41708850860596,
+          35.662659705271125
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج هرندی",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج در محله هرندی تهران",
+        "date": 1797332406,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Harandi Basij Base",
+        "description:en": "Basij base in the Harandi neighborhood of Tehran",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "قاعدة بسيج هرندي",
+        "description:ar": "قاعدة بسيج في حي هرندي في طهران",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "בסיס באסיג' הראנדי",
+        "description:he": "בסיס באסיג' בשכונת הראנדי בטהראן",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Harandi Besiç Üssü",
+        "description:tr": "Tahran'ın Harandi mahallesinde bulunan Besiç üssü",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی بسیجی هەرەندی",
+        "description:ckb": "بنکەی بسیج لە گەڕەکی هەرەندی تاران",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTo1YWFhY2ZlN2ZlMmU",
+        "publicId": "MTo1YWFhY2ZlN2ZlMmU",
+        "sourceId": "5aaacfe7fe2e",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-16T01:00:24.075Z",
+        "updatedAt": "2026-12-16T01:00:24.075Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 139463,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.409213710576296,
+          35.66770057437954
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": 1797332530,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Basij Base",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "قاعدة البسيج",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "בסיס באסיג'",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Besim Üssü",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "بنکەی بەسیج",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTpiNmRhMzFmMWU1MTk",
+        "publicId": "MTpiNmRhMzFmMWU1MTk",
+        "sourceId": "b6da31f1e519",
+        "layerId": 1,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-16T01:05:13.759Z",
+        "updatedAt": "2026-12-16T01:05:13.759Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2428,
+    "total": 2430,
     "layerId": 1,
     "clustered": false,
     "simplified": false

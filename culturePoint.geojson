@@ -86361,48 +86361,6 @@
     },
     {
       "type": "Feature",
-      "id": 3502,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.422651,
-          36.650831
-        ]
-      },
-      "properties": {
-        "id": "MTc6MTEzNDE",
-        "city": "چالوس",
-        "name:fa": "دفتر امام جمعه",
-        "province": "استان مازندران",
-        "name:en": "Office of the Friday Prayer Imam",
-        "city:en": "Chalus",
-        "province:en": "Mazandaran",
-        "name:ar": "مكتب إمام الجمعة",
-        "city:ar": "تشالوس",
-        "province:ar": "مازندران",
-        "name:he": "לשכת אימאם יום השישי",
-        "city:he": "צ'אלוס",
-        "province:he": "מאזנדראן",
-        "name:tr": "Cuma İmamı Ofisi",
-        "city:tr": "Çalus",
-        "province:tr": "Mazenderan",
-        "name:ckb": "نووسینگەی ئیمامی جومعە",
-        "city:ckb": "چالوس",
-        "province:ckb": "مازەندەران",
-        "publicId": "MTc6MTEzNDE",
-        "sourceId": "11341",
-        "layerId": 17,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-11T20:52:43.734Z",
-        "updatedAt": "2026-03-11T20:52:43.734Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 3503,
       "geometry": {
         "type": "Point",
@@ -125434,7 +125392,7 @@
     }
   ],
   "metadata": {
-    "total": 2465,
+    "total": 2464,
     "layerId": 17,
     "clustered": false,
     "simplified": false
