@@ -3098,10 +3098,118 @@
         "createdAt": "2026-12-13T11:21:34.383Z",
         "updatedAt": "2026-12-13T11:21:34.383Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139485,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48.75194,
+              35.00611
+            ],
+            [
+              48.64028,
+              34.99389
+            ],
+            [
+              48.64583,
+              34.95472
+            ],
+            [
+              48.75639,
+              34.9675
+            ],
+            [
+              48.75194,
+              35.00611
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · کبودرآهنگ (OID29)",
+        "description": "تیراندازی در محدوده مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "A2864/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۰۹/۲۸، ۰۷:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۰۱، ۱۸:۰۰",
+        "shapeSource": "منطقه OID29 طبق AIP ایران",
+        "notamSource": "FAA NMS-API",
+        "date": 1797651000,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "areaCodes": "OID29",
+        "city": "شهرستان کبودرآهنگ",
+        "province": "استان همدان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2026-12-19 07:00",
+        "validTo:en": "2026-12-22 18:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area OID29 per Iran AIP",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2026-12-19 07:00",
+        "validTo:ar": "2026-12-22 18:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "المنطقة OID29 وفق AIP إيران",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2026-12-19 07:00",
+        "validTo:he": "2026-12-22 18:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור OID29 לפי AIP איראן",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2026-12-19 07:00",
+        "validTo:tr": "2026-12-22 18:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "İran AIP'ye göre OID29 bölgesi",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2026-12-19 07:00",
+        "validTo:ckb": "2026-12-22 18:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەی OID29 بەپێی AIP ئێران",
+        "name:en": "Aeronautical Notice · Navigation Warning · Kabudarahang (OID29)",
+        "description:en": "Shooting will take place within the specified area.",
+        "city:en": "Kabudarahang County",
+        "province:en": "Hamadan",
+        "name:ar": "إشعار طيران · تحذير ملاحي · كبودراهنغ (OID29)",
+        "description:ar": "سيتم إجراء إطلاق نار في المنطقة المحتلة.",
+        "city:ar": "مقاطعة كبودراهنغ",
+        "province:ar": "همدان",
+        "name:he": "הודעת תעופה · אזהרת ניווט · כבודראחנג' (OID29)",
+        "description:he": "ירי יבוצע באזור המוגדר.",
+        "city:he": "מחוז כבודראחנג'",
+        "province:he": "המדאן",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Kebudarahand (OID29)",
+        "description:tr": "Belirtilen bölgede ateş açma işlemi gerçekleştirilecektir.",
+        "city:tr": "Kebudarahand",
+        "province:tr": "Hemedan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی هاتوچۆی دەریایی و ئاسمانی · کەموودڕەهەنگ (OID29)",
+        "description:ckb": "تەقەکردن لە ناوچەی دیاریکراودا ئەنجام دەدرێت.",
+        "city:ckb": "کەموودڕەهەنگ",
+        "province:ckb": "ھەمەدان",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjg2NC0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjg2NC0yNg",
+        "sourceId": "notam-oiix-a2864-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-22T14:30:00.000Z",
+        "createdAt": "2026-12-16T11:34:37.493Z",
+        "updatedAt": "2026-12-16T11:34:37.493Z"
+      }
     }
   ],
   "metadata": {
-    "total": 13,
+    "total": 14,
     "layerId": 38,
     "clustered": false,
     "simplified": false
