@@ -959,114 +959,6 @@
     },
     {
       "type": "Feature",
-      "id": 138815,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              60.25,
-              27.68333
-            ],
-            [
-              60.23333,
-              27.55
-            ],
-            [
-              60.3,
-              27.55
-            ],
-            [
-              60.33333,
-              27.68333
-            ],
-            [
-              60.25,
-              27.68333
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · ایرانشهر (OID123)",
-        "description": "منطقه خطر مشخص‌شده در اطلاعات هوانوردی فعال شده است.",
-        "notamNumber": "A2771/26",
-        "fir": "منطقه پروازی تهران (ایران)",
-        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
-        "validFrom": "۱۴۰۵/۰۹/۲۱، ۰۶:۰۰",
-        "validTo": "۱۴۰۵/۰۹/۲۸، ۰۰:۰۰",
-        "shapeSource": "منطقه OID123 طبق AIP ایران",
-        "notamSource": "FAA NMS-API",
-        "date": 1797042600,
-        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
-        "areaCodes": "OID123",
-        "city": "شهرستان ایرانشهر",
-        "province": "استان سیستان و بلوچستان",
-        "fir:en": "Tehran FIR (Iran)",
-        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
-        "validFrom:en": "2026-12-12 06:00",
-        "validTo:en": "2026-12-19 00:00",
-        "flBand:en": "From ground level to unlimited",
-        "shapeSource:en": "Area OID123 per Iran AIP",
-        "fir:ar": "منطقة طيران طهران (إيران)",
-        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
-        "validFrom:ar": "2026-12-12 06:00",
-        "validTo:ar": "2026-12-19 00:00",
-        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
-        "shapeSource:ar": "المنطقة OID123 وفق AIP إيران",
-        "fir:he": "מרחב הטיסה טהראן (איראן)",
-        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
-        "validFrom:he": "2026-12-12 06:00",
-        "validTo:he": "2026-12-19 00:00",
-        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
-        "shapeSource:he": "אזור OID123 לפי AIP איראן",
-        "fir:tr": "Tahran uçuş bölgesi (İran)",
-        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
-        "validFrom:tr": "2026-12-12 06:00",
-        "validTo:tr": "2026-12-19 00:00",
-        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
-        "shapeSource:tr": "İran AIP'ye göre OID123 bölgesi",
-        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
-        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
-        "validFrom:ckb": "2026-12-12 06:00",
-        "validTo:ckb": "2026-12-19 00:00",
-        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
-        "shapeSource:ckb": "ناوچەی OID123 بەپێی AIP ئێران",
-        "name:en": "Aviation Notice · Airspace Restriction · Iranshahr (OID123)",
-        "description:en": "The specified danger area in the aviation information has been activated.",
-        "city:en": "Iranshahr County",
-        "province:en": "Sistan and Baluchestan",
-        "name:ar": "إشعار الطيران · قيود على المجال الجوي · إيرانشهر (OID123)",
-        "description:ar": "تم تفعيل منطقة الخطر المحضرة في معلومات الطيران.",
-        "city:ar": "مقاطعة إيرانشهر",
-        "province:ar": "سيستان وبلوشستان",
-        "name:he": "הודעת תעופה · הגבלת המרחב האווירי · איראנשהר (OID123)",
-        "description:he": "אזור הסכנה המוגדר במידע התעופתי הופעל.",
-        "city:he": "מחוז איראנשהר",
-        "province:he": "סיסתאן ובלוצ'יסתאן",
-        "name:tr": "Havacılık Duyurusu · Hava Sahası Kısıtlaması · İrandehr (OID123)",
-        "description:tr": "Havacılık bilgilerinde belirtilen tehlike bölgesi etkinleştirilmiştir.",
-        "city:tr": "İrandehr",
-        "province:tr": "Sistan ve Belucistan",
-        "name:ckb": "ئاگاداریی فڕۆکەوانی · سنووردارکردنی بۆشاییی ئاسمانی · ئێرانشار (OID123)",
-        "description:ckb": "ناوچەی مەترسیداری دەستنیشانکراو لە زانیارییە فڕۆکەوانییەکاندا چالاک کراوە.",
-        "city:ckb": "ئێرانشار",
-        "province:ckb": "سیستان و بەلووچستان",
-        "id": "Mzg6bm90YW0tb2lpeC1hMjc3MS0yNg",
-        "publicId": "Mzg6bm90YW0tb2lpeC1hMjc3MS0yNg",
-        "sourceId": "notam-oiix-a2771-26",
-        "layerId": 38,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": "2026-12-18T20:30:00.000Z",
-        "createdAt": "2026-12-07T05:50:11.007Z",
-        "updatedAt": "2026-12-07T05:50:11.007Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 138817,
       "geometry": {
         "type": "Polygon",
@@ -2670,7 +2562,7 @@
     }
   ],
   "metadata": {
-    "total": 9,
+    "total": 8,
     "layerId": 38,
     "clustered": false,
     "simplified": false
