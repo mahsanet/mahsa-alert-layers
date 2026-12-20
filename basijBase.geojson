@@ -108483,10 +108483,109 @@
         "createdAt": "2026-12-16T01:05:13.759Z",
         "updatedAt": "2026-12-16T01:05:13.759Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140017,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.58010280504823,
+          36.328528600620686
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه مقاومت بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج آستان قدس رضوی در میدان فردوسی",
+        "date": 1797596763,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Basij Resistance Base",
+        "description:en": "Astan Quds Razavi Basij Resistance Base at Ferdowsi Square",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة مقاومة البسيج",
+        "description:ar": "قاعدة مقاومة البسيج التابعة للعتبة الرضوية المقدسة في ميدان فردوسي.",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס התקוממות בסיג'",
+        "description:he": "בסיס התקוממות בסיג' אסתאן-א קודס-א רזאווי בכיכר פרדוסי",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Beşic Direniş Üssü",
+        "description:tr": "Ferdowsi Meydani'ndaki Astan-e Quds-e Razavi Beşic Direniş Üssü",
+        "city:tr": "Mȩhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی بەرگریی بەسیج",
+        "description:ckb": "بنکەی بەرگریی بەسیجی ئاستان قودسی ڕەزەوی لە گۆڕەپانی فیردەوسی",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTo4NDc1ZmE1M2M5MDI",
+        "publicId": "MTo4NDc1ZmE1M2M5MDI",
+        "sourceId": "8475fa53c902",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:53:47.811Z",
+        "updatedAt": "2026-12-19T14:53:47.811Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140019,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.23246308393641,
+          38.075960459370606
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج ",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج که به تازگی در این محل مستقر شده است",
+        "date": 1797511692,
+        "city": "تبریز",
+        "province": "استان آذربایجان شرقی",
+        "name:en": "Basij Base",
+        "description:en": "A Basij base that has recently been stationed at this location.",
+        "city:en": "Tabriz",
+        "province:en": "East Azerbaijan",
+        "name:ar": "قاعدة التعبئة (البسيج)",
+        "description:ar": "قاعدة للتعبئة (البسيج) تم تمركزها مؤخراً في هذا الموقع",
+        "province:ar": "أذربيجان الشرقية",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג' שהוצב לאחרונה במיקום זה",
+        "city:he": "תבריז",
+        "province:he": "אזרבייג'ן המזרחית",
+        "name:tr": "Basınç Karargahı",
+        "description:tr": "Bu bölgede yeni konuşlandırılan Besic üssü",
+        "city:tr": "Tebriz",
+        "province:tr": "Doğu Azerbaycan",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج کە تازە لەم شوێنەدا جێگیر بووە",
+        "city:ckb": "تبریز",
+        "province:ckb": "ئازەربایجانی ڕۆژھەڵات",
+        "id": "MTpjOGIxN2VkMjY1MWQ",
+        "publicId": "MTpjOGIxN2VkMjY1MWQ",
+        "sourceId": "c8b17ed2651d",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:55:27.491Z",
+        "updatedAt": "2026-12-19T14:55:32.618Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2430,
+    "total": 2432,
     "layerId": 1,
     "clustered": false,
     "simplified": false

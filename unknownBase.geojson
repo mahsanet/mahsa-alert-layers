@@ -94225,10 +94225,60 @@
         "createdAt": "2026-12-13T09:04:41.156Z",
         "updatedAt": "2026-12-13T09:05:12.525Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140016,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.88473925248064,
+          35.86703755432747
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه سپاه کمالشهر",
+        "unofficial_name:fa": "",
+        "description": "پایگاه سپاه دارای تابلو در کوچه بین منازل مسکونی با ورودی مشابه خانه کوچک، نزدیک آبخوری.",
+        "date": 1797634227,
+        "city": "کمال شهر",
+        "province": "استان البرز",
+        "name:en": "IRGC Base of Kamalshahr",
+        "description:en": "The IRGC base features a sign in the alley between residential houses, with an entrance similar to a small house, near the drinking fountain.",
+        "city:en": "Kamalshahr",
+        "province:en": "Alborz",
+        "name:ar": "قاعدة الحرس الثوري في كمالشهر",
+        "description:ar": "قاعدة للحرس الثوري تحمل لافتة، تقع في زقاق بين المنازل السكنية ومدخلها يشبه مدخلاً لبيت صغير، بالقرب من براد ماء.",
+        "city:ar": "كمال شهر",
+        "province:ar": "ألبرز",
+        "name:he": "בסיס משמרות המהפכה בכמאלשהר",
+        "description:he": "בסיס משמרות המהפכה עם שלט בסמטה בין בתי מגורים, עם כניסה הדומה לבית קטן, סמוך למתקן שתייה.",
+        "city:he": "כמאל שהר",
+        "province:he": "אלבורז",
+        "name:tr": "Kamalşehir Devrim Muhafızları Üssü",
+        "description:tr": "Konut binalarının arasındaki sokakta, küçük bir ev girişine benzer girişi olan ve sebilliğe yakın tabelalı Devrim Muhafızları üssü.",
+        "city:tr": "Kamalşehir",
+        "province:tr": "Elburz",
+        "name:ckb": "بنکەی سوپای کەمالشار",
+        "description:ckb": "بنکەی سوپا تابلۆی هەیە لە کۆڵانەکەدا لەنێوان خانوو دانیشتووانەکاندا لەگەڵ دەرگای چوونەژوورەوەیەک کە لە خانووێکی بچووک دەچێت، لە نزیک ئاوخۆرییەکە.",
+        "city:ckb": "کەمالشار",
+        "province:ckb": "ئەلبورز",
+        "id": "MTI6ZDMxMzVkNjQ3Yjdh",
+        "publicId": "MTI6ZDMxMzVkNjQ3Yjdh",
+        "sourceId": "d3135d647b7a",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:52:18.279Z",
+        "updatedAt": "2026-12-19T14:52:24.586Z"
+      }
     }
   ],
   "metadata": {
-    "total": 1139,
+    "total": 1140,
     "layerId": 12,
     "clustered": false,
     "simplified": false

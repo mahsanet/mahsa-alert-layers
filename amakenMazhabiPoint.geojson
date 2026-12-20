@@ -257358,10 +257358,108 @@
         "createdAt": "2026-12-16T01:07:19.490Z",
         "updatedAt": "2026-12-16T01:07:19.490Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140021,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.74084812775254,
+          35.98477762339209
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد فاز ۱ مهستان",
+        "description": "مسجد فاز ۱ شهر مهستان",
+        "date": 1797414084,
+        "city": "مهستان",
+        "province": "استان البرز",
+        "name:en": "Phase 1 Mosque of Mahastan",
+        "description:en": "Phase 1 Mosque of Mahastan city",
+        "city:en": "Mahastan",
+        "province:en": "Alborz",
+        "name:ar": "مسجد المرحلة 1 مهستان",
+        "description:ar": "مسجد المرحلة 1 في مدينة مهستان",
+        "city:ar": "مهستان",
+        "province:ar": "ألبرز",
+        "name:he": "מסג'ד פאז 1 מהסתאן",
+        "description:he": "מסג'ד פאז 1 בעיר מהסתאן",
+        "city:he": "מהסתאן",
+        "province:he": "אלבורז",
+        "name:tr": "Mehestan 1. Aşama Mescidi",
+        "description:tr": "Mehestan şehri 1. aşama mescidi",
+        "city:tr": "Mehestan",
+        "province:tr": "Elburz",
+        "name:ckb": "مزگەوتی فازی ۱ی مەهستان",
+        "description:ckb": "مزگەوتی فازی ۱ی شاری مەهستان",
+        "city:ckb": "مەهستان",
+        "province:ckb": "ئەلبورز",
+        "id": "NDpjMjYwOTRmZWUxZTY",
+        "publicId": "NDpjMjYwOTRmZWUxZTY",
+        "sourceId": "c26094fee1e6",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:56:32.771Z",
+        "updatedAt": "2026-12-19T14:56:32.771Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140022,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.68084878847003,
+          35.9591246834281
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد جامع هشتگرد",
+        "description": "مسجد جامع شهر هشتگرد",
+        "date": 1797413764,
+        "city": "هشتگرد",
+        "province": "استان تهران",
+        "name:en": "Hashtgerd Grand Mosque",
+        "description:en": "Hashtgerd city grand mosque",
+        "city:en": "Hashtgerd",
+        "province:en": "Tehran",
+        "name:ar": "المسجد الجامع في هشتغرد",
+        "description:ar": "المسجد الجامع في مدينة هشتغرد",
+        "city:ar": "هشتغرد",
+        "province:ar": "طهران",
+        "name:he": "המסגד הגדול של האשטגרד",
+        "description:he": "המסגד הגדול של העיר האשטגרד",
+        "city:he": "האשטגרד",
+        "province:he": "טהראן",
+        "name:tr": "Heştgerd Merkez Camii",
+        "description:tr": "Heştgerd şehrinin Merkez Camii",
+        "city:tr": "Heştgerd",
+        "province:tr": "Tahran",
+        "name:ckb": "مزگەوتی گەورەی هەشتگەرد",
+        "description:ckb": "مزگەوتی گەورەی شاری هەشتگەرد",
+        "city:ckb": "هەشتگەرد",
+        "province:ckb": "تاران",
+        "id": "NDpiMzNjZmFjNmZhYWU",
+        "publicId": "NDpiMzNjZmFjNmZhYWU",
+        "sourceId": "b33cfac6faae",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:56:47.931Z",
+        "updatedAt": "2026-12-19T14:56:47.931Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5896,
+    "total": 5898,
     "layerId": 4,
     "clustered": false,
     "simplified": false

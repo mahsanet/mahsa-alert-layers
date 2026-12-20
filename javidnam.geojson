@@ -12727,7 +12727,7 @@
       "properties": {
         "id": "MTY6MTAyMTQ",
         "city": "پرند",
-        "count": 41,
+        "count": 42,
         "people": [
           {
             "date": "1767889800",
@@ -13277,6 +13277,18 @@
             "name:he": "הנגאמה ארא",
             "name:tr": "Hengame Ara",
             "name:ckb": "هەنگامە ئارا"
+          },
+          {
+            "name:fa": "کیارش خرمی‌جو",
+            "rtn_id": "3399",
+            "sources": "https://t.me/RememberTheirNames/3634",
+            "date": "1767976200",
+            "image": "photos/photo_1797698089373_51935d69.jpg",
+            "name:en": "Kiarash Khorramijou",
+            "name:ar": "كيارش خرمي جو",
+            "name:he": "קיארש ח'ורמי-ג'ו",
+            "name:tr": "Kiyarash Hurmıyucu",
+            "name:ckb": "کیاڕەش خڕمی‌جوو"
           }
         ],
         "province": "استان تهران",
@@ -13286,7 +13298,7 @@
         "province:en": "Tehran",
         "city:ar": "برند",
         "province:ar": "طهران",
-        "city:he": "פארנד",
+        "city:he": "פראנד",
         "province:he": "טהראן",
         "name:tr": "Parand",
         "description:tr": "Parand şehrindeki olaylar ve kayıplar",
@@ -13305,7 +13317,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.906Z",
-        "updatedAt": "2026-12-18T22:23:25.214Z"
+        "updatedAt": "2026-12-19T16:34:50.617Z"
       }
     },
     {
@@ -13823,7 +13835,7 @@
       "properties": {
         "id": "MTY6MTAyMjE",
         "city": "تهران",
-        "count": 962,
+        "count": 963,
         "people": [
           {
             "date": "1767889845-1768161645",
@@ -24925,14 +24937,15 @@
           {
             "name:fa": "امیر دشتی",
             "sources": "https://dey1404.org/person.html?id=iv-2960",
-            "date": "1767889800",
+            "date": "1768149000",
             "age": 40,
             "gender": "m",
             "name:en": "Amir Dashti",
             "name:ar": "أمير دشتي",
             "name:he": "אמיר דשתי",
             "name:tr": "Amir Daşti",
-            "name:ckb": "ئەمیر دەشتی"
+            "name:ckb": "ئەمیر دەشتی",
+            "image": "photos/photo_1797690878962_036bcd35.jpg"
           },
           {
             "name:fa": "عرشیا احمدی سامانی",
@@ -26572,6 +26585,19 @@
             "name:he": "פויא איאדכיא",
             "name:tr": "Puya İzedkiya",
             "name:ckb": "پویا ایزدکیا"
+          },
+          {
+            "name:fa": "هادی بدری",
+            "sources": "https://dey1404.org/person.html?id=mt-1hf0p2r9",
+            "date": "1773419400",
+            "image": "photos/photo_1797690880678_314784de.jpg",
+            "age": 20,
+            "gender": "m",
+            "name:en": "Hadi Badri",
+            "name:ar": "هادي بدري",
+            "name:he": "האדי בדרי",
+            "name:tr": "Hadi Badri",
+            "name:ckb": "هادی بەدری"
           }
         ],
         "province": "استان تهران",
@@ -26597,7 +26623,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.911Z",
-        "updatedAt": "2026-12-19T00:29:28.437Z"
+        "updatedAt": "2026-12-19T14:34:41.904Z"
       }
     },
     {
@@ -31914,7 +31940,7 @@
       "properties": {
         "id": "MTY6MTAyNDU",
         "city": "زیرآب سوادکوه",
-        "count": 7,
+        "count": 9,
         "people": [
           {
             "date": "1767976200",
@@ -32001,9 +32027,34 @@
             "name:he": "מג'יד גולאמי סוואדכוהי",
             "name:tr": "Mecid Gulamı Savadkuhi",
             "name:ckb": "مەجید غوڵامی سوادکوهی"
+          },
+          {
+            "name:fa": "جعفر امیری سوادکوهی عالیه‌کلایی",
+            "sources": "https://dey1404.org/person.html?id=ihrngo-1-1663",
+            "date": "1767976200",
+            "image": "photos/photo_1797698092693_cff916a1.jpg",
+            "age": 35,
+            "gender": "m",
+            "name:en": "Jafar Amiri Savadkuhi Aliyekalayi",
+            "name:ar": "جعفر أميري سوادكوهي عاليه‌كلايي",
+            "name:he": "ג'עפר אמיר י סוואדכוהי עאליה-כלאא'י",
+            "name:tr": "Cafer Amiri Sevadkuhi Aliyekulayi",
+            "name:ckb": "جەعفەر ئەمیری سەوادکۆهی عالیەکۆڵایی"
+          },
+          {
+            "name:fa": "رضا فولادی",
+            "sources": "https://dey1404.org/person.html?id=iv-1336",
+            "date": "1767976200",
+            "age": 34,
+            "gender": "m",
+            "name:en": "Reza Fouladi",
+            "name:ar": "رضا فولادي",
+            "name:he": "רזא פולאדי",
+            "name:tr": "Rıza Fuladi",
+            "name:ckb": "ڕەزا فولادی"
           }
         ],
-        "city:en": "Zirab Savadkuh",
+        "city:en": "Zirab",
         "province": "استان مازندران",
         "province:en": "Mazandaran",
         "city:ar": "زيرآب سوادكوه",
@@ -32023,7 +32074,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.929Z",
-        "updatedAt": "2026-12-18T22:35:29.951Z"
+        "updatedAt": "2026-12-19T22:35:13.370Z"
       }
     },
     {
@@ -42074,7 +42125,7 @@
             "image": "photos/photo_1314@26-01-2026_22-43-26.jpg",
             "rtn_id": "1326",
             "name:fa": "مهدی کاووسی",
-            "sources": "https://t.me/RememberTheirNames/1395 https://dey1404.org/person.html?id=iv-9460",
+            "sources": "https://t.me/RememberTheirNames/1395",
             "name:he": "מהדי כאווסי",
             "name:tr": "Mehdi Kavusi",
             "name:ckb": "مەهدی کاووسی",
@@ -44924,7 +44975,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.953Z",
-        "updatedAt": "2026-12-18T23:00:55.048Z"
+        "updatedAt": "2026-12-19T23:35:15.706Z"
       }
     },
     {
@@ -50413,12 +50464,14 @@
             "image": "photos/photo_985@24-01-2026_16-53-06.jpg",
             "rtn_id": "994",
             "name:fa": "محمدامین عبدی",
-            "sources": "https://t.me/RememberTheirNames/1049",
+            "sources": "https://t.me/RememberTheirNames/1049 https://dey1404.org/person.html?id=iv-2225",
             "name:ckb": "محەمەدئەمین عەبدی",
             "name:en": "Mohammadamin Abdi",
             "name:tr": "Muhammedemin Abdi",
             "name:ar": "محمد أمين عبدي",
-            "name:he": "מוחמד-אמין עבדי"
+            "name:he": "מוחמד-אמין עבדי",
+            "age": 21,
+            "gender": "m"
           },
           {
             "date": "1767889845-1768161645",
@@ -54766,7 +54819,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.967Z",
-        "updatedAt": "2026-12-18T23:18:10.046Z"
+        "updatedAt": "2026-12-19T16:34:52.158Z"
       }
     },
     {

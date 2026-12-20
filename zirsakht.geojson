@@ -94441,10 +94441,69 @@
         "createdAt": "2026-12-16T01:01:40.082Z",
         "updatedAt": "2026-12-16T01:01:40.082Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140023,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.53513032569606,
+              28.733188360565805
+            ],
+            [
+              54.535279459953216,
+              28.733380731285678
+            ],
+            [
+              54.53560376778029,
+              28.733209811995337
+            ],
+            [
+              54.535443586542016,
+              28.733017440961888
+            ],
+            [
+              54.53513032569606,
+              28.733188360565805
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "",
+        "description": "",
+        "date": "",
+        "city": "شهرستان داراب",
+        "province": "استان فارس",
+        "city:en": "Darab",
+        "province:en": "Fars",
+        "city:ar": "مقاطعة داراب",
+        "province:ar": "فارس",
+        "city:he": "מחוז דאראב",
+        "province:he": "פארס",
+        "city:tr": "Darap",
+        "province:tr": "Fars",
+        "city:ckb": "داراب",
+        "province:ckb": "فارس",
+        "id": "MzU6MmNmZjNhYmZjYzkw",
+        "publicId": "MzU6MmNmZjNhYmZjYzkw",
+        "sourceId": "2cff3abfcc90",
+        "layerId": 35,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:58:44.252Z",
+        "updatedAt": "2026-12-19T14:58:44.252Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2040,
+    "total": 2041,
     "layerId": 35,
     "clustered": false,
     "simplified": false

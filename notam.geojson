@@ -2559,10 +2559,118 @@
         "createdAt": "2026-12-16T11:34:37.493Z",
         "updatedAt": "2026-12-16T11:34:37.493Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 139932,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              46,
+              35.85
+            ],
+            [
+              46.1,
+              35.93333
+            ],
+            [
+              46.11667,
+              36
+            ],
+            [
+              46,
+              36
+            ],
+            [
+              46,
+              35.85
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · بانه (OID125)",
+        "description": "پیرو صفحه کتابراهنمای اطلاعات هوانوردی (AIP)، منطقه ممنوعه مشخص‌شده فعال شده است.",
+        "notamNumber": "A2890/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
+        "validFrom": "۱۴۰۵/۱۰/۰۱، ۰۸:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۱۰، ۲۲:۰۰",
+        "shapeSource": "منطقه OID125 طبق AIP ایران",
+        "notamSource": "FAA NMS-API",
+        "date": 1797913800,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "areaCodes": "OID125",
+        "city": "شهرستان بانه",
+        "province": "استان کردستان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
+        "validFrom:en": "2026-12-22 08:00",
+        "validTo:en": "2026-12-31 22:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area OID125 per Iran AIP",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
+        "validFrom:ar": "2026-12-22 08:00",
+        "validTo:ar": "2026-12-31 22:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "المنطقة OID125 وفق AIP إيران",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
+        "validFrom:he": "2026-12-22 08:00",
+        "validTo:he": "2026-12-31 22:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור OID125 לפי AIP איראן",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
+        "validFrom:tr": "2026-12-22 08:00",
+        "validTo:tr": "2026-12-31 22:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "İran AIP'ye göre OID125 bölgesi",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
+        "validFrom:ckb": "2026-12-22 08:00",
+        "validTo:ckb": "2026-12-31 22:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەی OID125 بەپێی AIP ئێران",
+        "name:en": "Aeronautical Notice · Airspace Restriction · Baneh (OID125)",
+        "description:en": "Pursuant to the Aeronautical Information Publication (AIP) manual page, the specified prohibited area has been activated.",
+        "city:en": "Baneh County",
+        "province:en": "Kurdistan",
+        "name:ar": "إشعار الطيران · قيود المجال الجوي · بانه (OID125)",
+        "description:ar": "وفقاً لصفحة دليل معلومات الطيران (AIP)، تم تفعيل المنطقة المحظورة المحمية المحددة.",
+        "city:ar": "مقاطعة بانه",
+        "province:ar": "كردستان",
+        "name:he": "הודעת תעופה · הגבלת המרחב האווירי · באנה (OID125)",
+        "description:he": "בהמשך לפרק מדריך המידע התעופתי (AIP), האזור האסור שצוין הופעל.",
+        "city:he": "באנה",
+        "province:he": "כורדיסטאן",
+        "name:tr": "Havacılık Bildirisi · Hava Sahası Kısıtlaması · Bane (OID125)",
+        "description:tr": "Havacılık Bilgi El Kitabı (AIP) sayfasına istinaden, belirlenen yasak bölge aktif hale getirilmiştir.",
+        "city:tr": "Bane",
+        "province:tr": "Kürdistan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · سنووردارکردنی بۆشاییی ئاسمانی · بانە (OID125)",
+        "description:ckb": "بەپێی پەڕەی کتێبی ڕێنوێنیی زانیاریی فڕۆکەوانی (AIP)، ناوچە قەدەغەکراوە دیاریکراوەکە چالاک کراوە.",
+        "city:ckb": "بانە",
+        "province:ckb": "کوردستان",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjg5MC0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjg5MC0yNg",
+        "sourceId": "notam-oiix-a2890-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2026-12-31T18:30:00.000Z",
+        "createdAt": "2026-12-19T07:12:13.192Z",
+        "updatedAt": "2026-12-19T07:12:13.192Z"
+      }
     }
   ],
   "metadata": {
-    "total": 8,
+    "total": 9,
     "layerId": 38,
     "clustered": false,
     "simplified": false

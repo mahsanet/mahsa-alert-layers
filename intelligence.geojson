@@ -20273,10 +20273,60 @@
         "createdAt": "2026-12-06T23:06:29.140Z",
         "updatedAt": "2026-12-06T23:06:29.140Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140020,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.55430494621396,
+          28.741653139051294
+        ]
+      },
+      "properties": {
+        "unofficial_name:fa": "",
+        "description": "ساختمان اطلاعات (واجا) در خیابان شهید حامدی، داراب",
+        "date": 1797487094,
+        "city": "داراب",
+        "province": "استان فارس",
+        "name:fa": "ساختمان اطلاعات داراب",
+        "name:en": "Darab Intelligence Building",
+        "description:en": "Intelligence Building (VAJA) on Shahid Hamedi Street, Darab",
+        "city:en": "Darab",
+        "province:en": "Fars",
+        "name:ar": "مبنى الاستخبارات في داراب",
+        "description:ar": "مبنى الاستخبارات (واجا) في شارع الشهيد حامدي، داراب",
+        "city:ar": "داراب",
+        "province:ar": "فارس",
+        "name:he": "בניין מודיעין דאראב",
+        "description:he": "בניין המודיעין (ואג'ה) ברחוב שהיד חאמדי, דאראב",
+        "city:he": "דאראב",
+        "province:he": "פארס",
+        "name:tr": "Darab İstihbarat Binası",
+        "description:tr": "Darab, Şehit Hamidi Caddesi'ndeki İstihbarat Binası (VAJA)",
+        "city:tr": "Darab",
+        "province:tr": "Fars",
+        "name:ckb": "بینای زانیاریی داراب",
+        "description:ckb": "بینای زانیاریی (وەجا) لە شەقامی شەهید حامدی، داراب",
+        "city:ckb": "داراب",
+        "province:ckb": "فارس",
+        "id": "MjpmOTU4M2JmNTVkNjU",
+        "publicId": "MjpmOTU4M2JmNTVkNjU",
+        "sourceId": "f9583bf55d65",
+        "layerId": 2,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:56:13.983Z",
+        "updatedAt": "2026-12-19T14:56:13.983Z"
+      }
     }
   ],
   "metadata": {
-    "total": 379,
+    "total": 380,
     "layerId": 2,
     "clustered": false,
     "simplified": false

@@ -26479,10 +26479,110 @@
         "createdAt": "2026-12-16T00:59:44.920Z",
         "updatedAt": "2026-12-16T00:59:44.920Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140012,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.991433672606945,
+          35.736797086098605
+        ]
+      },
+      "properties": {
+        "name:fa": "استقرار نیروهای امنیتی",
+        "city": "شهرستان فردیس",
+        "province": "استان البرز",
+        "date": 1797574166,
+        "description": "در زمان اعتراضات، نیروهای لباس‌شخصی و ماموران با موتور در ورودی فردیس مستقر می‌شوند و با بلوک‌های بزرگ جاده را می‌بندند.",
+        "sources": "",
+        "name:en": "Deployment of Security Forces",
+        "description:en": "During the protests, plainclothes forces and agents on motorcycles are stationed at the entrance of Fardis and block the road with large blocks.",
+        "city:en": "Fardis County",
+        "province:en": "Alborz",
+        "name:ar": "انتشار القوات الأمنية",
+        "description:ar": "في أوقات الاحتجاجات، ينتشر عناصر باللباس المدني ورجال أمن على متن دراجات نارية عند مدخل فرديس، ويغلقون الطريق باستخدام كتل خرسانية كبيرة.",
+        "city:ar": "مقاطعة فرديس",
+        "province:ar": "ألبرز",
+        "name:he": "פריסת כוחות ביטחון",
+        "description:he": "בזמן המחאות, כוחות בלבוש אזרחי ושוטרים על אופנועים הוצבו בכניסה לפארדיס וחסמו את הכביש באמצעות בלוקים גדולים.",
+        "city:he": "מחוז פארדיס",
+        "province:he": "אלבורז",
+        "name:tr": "Güvenlik güçlerinin konuşlandırılması",
+        "description:tr": "Protestolar sırasında sivil kıyafetli güçler ve motosikletli memurlar Fardis'in girişinde konuşlanmakta ve büyük bloklarla yolu kapatmaktadırlar.",
+        "city:tr": "Fardis",
+        "province:tr": "Elburz",
+        "name:ckb": "جێگیرکردنی هێزە ئەمنییەکان",
+        "description:ckb": "لە کاتی ناڕەزایەتییەکاندا، هێزە جلوبەرگ بەسادەکان و مامووران بە مۆتۆرسکیل لە دەروازەی فردیس جێگیر دەبن و بە بلۆکی گەورە ڕێگاکە دادەخەن.",
+        "city:ckb": "فردیس",
+        "province:ckb": "ئەلبورز",
+        "id": "NDA6ZDFjNjE1NmNmMDdl",
+        "publicId": "NDA6ZDFjNjE1NmNmMDdl",
+        "sourceId": "d1c6156cf07e",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:49:12.701Z",
+        "updatedAt": "2026-12-19T14:49:12.701Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140015,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.06633389368653,
+          26.96520049807998
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع آخوند و بسیجی",
+        "city": "درگهان",
+        "province": "استان هرمزگان",
+        "date": 1797640439,
+        "description": "پرچم گردانی یک گله آخوند و بسیجی",
+        "sources": "",
+        "name:en": "Cleric and Basiji Gathering",
+        "description:en": "Flag-waving by a group of clerics and Basijis",
+        "city:en": "Dargahan",
+        "province:en": "Hormozgan",
+        "name:ar": "تجمع رجال دين وميليشيا البسيج",
+        "description:ar": "مسيرة رفع أعلام لمجموعة من رجال الدين وعناصر البسيج",
+        "city:ar": "دركهان",
+        "province:ar": "هرمزكان",
+        "name:he": "התקהלות של אנשי דת ובסיג'",
+        "description:he": "צעדה עם דגלים של קבוצת אנשי דת ובסיג'",
+        "city:he": "דרגהאן",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Molla ve Besicilerin Toplantısı",
+        "description:tr": "Bir grup molla ve Besicinin bayrak sallaması",
+        "city:tr": "Dergehan",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "کۆوبوونەوەی مەلای ئایینی و بەسێجی",
+        "description:ckb": "هەڵگرتنی ئاڵا لەلایەن کۆمەڵێک مەلا و بەسێجییەوە",
+        "city:ckb": "دەرگەهان",
+        "province:ckb": "ھورمزگان",
+        "id": "NDA6MzViZDU4YzZkMzkz",
+        "publicId": "NDA6MzViZDU4YzZkMzkz",
+        "sourceId": "35bd58c6d393",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-19T14:51:46.303Z",
+        "updatedAt": "2026-12-19T14:51:46.303Z"
+      }
     }
   ],
   "metadata": {
-    "total": 539,
+    "total": 541,
     "layerId": 40,
     "clustered": false,
     "simplified": false
