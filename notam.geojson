@@ -2667,10 +2667,118 @@
         "createdAt": "2026-12-19T07:12:13.192Z",
         "updatedAt": "2026-12-19T07:12:13.192Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140158,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              47.73333,
+              37.06667
+            ],
+            [
+              47.71667,
+              37.11667
+            ],
+            [
+              47.65,
+              37.11667
+            ],
+            [
+              47.66667,
+              37.06667
+            ],
+            [
+              47.73333,
+              37.06667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · میانه (OID124)",
+        "description": "محدوده مشخص‌شده فعال شده است. برای اطلاعات بیشتر به کتابچه راهنمای اطلاعات هوانوردی مراجع شود.",
+        "notamNumber": "B0668/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
+        "validFrom": "۱۴۰۵/۱۰/۰۵، ۰۸:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۱۳، ۰۰:۰۰",
+        "shapeSource": "منطقه OID124 طبق AIP ایران",
+        "notamSource": "FAA NMS-API",
+        "date": 1798259400,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "areaCodes": "OID124",
+        "city": "شهرستان میانه",
+        "province": "استان آذربایجان شرقی",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
+        "validFrom:en": "2026-12-26 08:00",
+        "validTo:en": "2027-01-03 00:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area OID124 per Iran AIP",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
+        "validFrom:ar": "2026-12-26 08:00",
+        "validTo:ar": "2027-01-03 00:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "المنطقة OID124 وفق AIP إيران",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
+        "validFrom:he": "2026-12-26 08:00",
+        "validTo:he": "2027-01-03 00:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור OID124 לפי AIP איראן",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
+        "validFrom:tr": "2026-12-26 08:00",
+        "validTo:tr": "2027-01-03 00:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "İran AIP'ye göre OID124 bölgesi",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
+        "validFrom:ckb": "2026-12-26 08:00",
+        "validTo:ckb": "2027-01-03 00:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەی OID124 بەپێی AIP ئێران",
+        "name:en": "Aeronautical Notice · Airspace Restriction · Mianeh (OID124)",
+        "description:en": "The specified area has been activated. For more information, refer to the Aeronautical Information Manual.",
+        "city:en": "Mianeh County",
+        "province:en": "East Azerbaijan",
+        "name:ar": "إشعار الطيران · قيود على المجال الجوي · ميانه (OID124)",
+        "description:ar": "تم تفعيل المنطقة المحمدة. للمزيد من المعلومات يُرجى الرجوع إلى دليل معلومات الطيران.",
+        "city:ar": "ميانه",
+        "province:ar": "أذربيجان الشرقية",
+        "name:he": "הודעת תעופה · הגבלת מרחב אווירי · מיאנה (OID124)",
+        "description:he": "האזור המוגדר הופעל. למידע נוסף יש לעיין במדריך למידע תעופתי.",
+        "city:he": "מחוז מיאנה",
+        "province:he": "אזרבייג'ן המזרחית",
+        "name:tr": "Havacılık Duyurusu · Hava Sahası Kısıtlaması · Miyane (OID124)",
+        "description:tr": "Belirtilen alan etkinleştirilmiştir. Daha fazla bilgi için Havacılık Bilgi El Kitabına başvurulmalıdır.",
+        "city:tr": "Miyane",
+        "province:tr": "Doğu Azerbaycan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · سنووردارکردنی بۆشاییی ئاسمانی · مییانە (OID124)",
+        "description:ckb": "سنووری دیاریکراو چالاک کراوە. بۆ زانیاریی زیاتر سەردانی پەڕتووکی ڕێنوێنیی زانیاریی فڕۆکەوانی بکەن.",
+        "city:ckb": "مییانە",
+        "province:ckb": "ئازەربایجانی ڕۆژھەڵات",
+        "id": "Mzg6bm90YW0tb2lpeC1iMDY2OC0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1iMDY2OC0yNg",
+        "sourceId": "notam-oiix-b0668-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-02T20:30:00.000Z",
+        "createdAt": "2026-12-20T11:57:14.540Z",
+        "updatedAt": "2026-12-20T11:57:14.540Z"
+      }
     }
   ],
   "metadata": {
-    "total": 9,
+    "total": 10,
     "layerId": 38,
     "clustered": false,
     "simplified": false

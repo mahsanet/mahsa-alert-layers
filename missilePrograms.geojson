@@ -23369,10 +23369,60 @@
         "createdAt": "2026-11-30T06:04:24.924Z",
         "updatedAt": "2026-11-30T06:04:24.924Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140231,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.87080920115113,
+          35.86863861910979
+        ]
+      },
+      "properties": {
+        "name:fa": "مرکز تولید قطعات پهپاد و موشک کمالشهر",
+        "description": "این منطقه قطعات پهپاد و موشک تولید می‌شد که در جنگ منهدم شد.",
+        "date": 1797692205,
+        "city": "کمال شهر",
+        "province": "استان البرز",
+        "sources": "",
+        "name:en": "Kamalshahr Drone and Missile Parts Manufacturing Center",
+        "description:en": "This area produced drone and missile parts, which was destroyed in the war.",
+        "city:en": "Kamal Shahr",
+        "province:en": "Alborz",
+        "name:ar": "مركز إنتاج قطع غيار الطائرات المسيرة والصواريخ في كمال شهر",
+        "description:ar": "كانت هذه المنطقة تنتج قطع غيار للطائرات المسيرة والصواريخ، وقد دُمرت خلال الحرب.",
+        "city:ar": "كمال شهر",
+        "province:ar": "ألبرز",
+        "name:he": "המכרז לייצור חלקי כטב\"מים וטילים בבראמלשאהר",
+        "description:he": "באזור זה יוצרו חלקי כטב\"מים וטילים, והוא הושמד במהלך המלחמה.",
+        "city:he": "כמאל שאהר",
+        "province:he": "אלבורז",
+        "name:tr": "Kamalşehr İHA ve Füze Parçaları Üretim Merkezi",
+        "description:tr": "Bu bölgede savaşta imha edilen İHA ve füze parçaları üretilmekteydi.",
+        "city:tr": "Kamalşehr",
+        "province:tr": "Elburz",
+        "name:ckb": "ناوەندی بەرهەمهێنانی پارچەی درۆن و موشەکی کەمالشار",
+        "description:ckb": "لەم ناوچەیەدا پارچەی درۆن و موشەک بەرهەم دەهێنران کە لە کاتی جەنگدا تێکشکێنران.",
+        "city:ckb": "کەمالشار",
+        "province:ckb": "ئەلبورز",
+        "id": "NzozOTgzY2I0NTI2YzA",
+        "publicId": "NzozOTgzY2I0NTI2YzA",
+        "sourceId": "3983cb4526c0",
+        "layerId": 7,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-20T20:24:14.748Z",
+        "updatedAt": "2026-12-20T20:24:14.748Z"
+      }
     }
   ],
   "metadata": {
-    "total": 220,
+    "total": 221,
     "layerId": 7,
     "clustered": false,
     "simplified": false

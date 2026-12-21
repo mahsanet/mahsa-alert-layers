@@ -94275,10 +94275,60 @@
         "createdAt": "2026-12-19T14:52:18.279Z",
         "updatedAt": "2026-12-19T14:52:24.586Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140242,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.84269577264786,
+          30.332767791773136
+        ]
+      },
+      "properties": {
+        "name:fa": "محل نگهداری سلاح و تجهیزات اختیارآباد",
+        "unofficial_name:fa": "",
+        "description": "گزارش نگهداری سلاح و تجهیزات نظامی در دهستان اختیارآباد شهرستان کرمان",
+        "date": 1797802468,
+        "city": "شهرستان کرمان",
+        "province": "استان کرمان",
+        "name:en": "Ikhtiarabad Weapons and Equipment Storage Location",
+        "description:en": "Report of the storage of weapons and military equipment in the Ikhtiarabad rural district of Kerman County.",
+        "city:en": "Kerman County",
+        "province:en": "Kerman",
+        "name:ar": "موقع تخزين الأسلحة والمعدات في اختيار أباد",
+        "description:ar": "تقرير عن تخزين الأسلحة والمعدات العسكرية في قريظة اختيار أباد بمقاطعة كرمان",
+        "city:ar": "مقاطعة كرمان",
+        "province:ar": "كرمان",
+        "name:he": "אתר אחסון אמצעי לחימה וציוד באחתיאר-אבאד",
+        "description:he": "דיווח על אחסון אמצעי לחימה וציוד צבאי במועצה האזורית אחתיאר-אבאד במחוז כרמאן",
+        "city:he": "נפת כרמאן",
+        "province:he": "כרמאן",
+        "name:tr": "İhtiyarabad Silah ve Teçhizat Saklama Yeri",
+        "description:tr": "Kerman şehristanına bağlı İhtiyarabad kasabasında askeri silah ve teçhizat saklandığı rapor edilmiştir.",
+        "city:tr": "Kerman",
+        "province:tr": "Kirman",
+        "name:ckb": "شوێنی ڕاگرتنی چەک و کەلوپەل لە ئێختیارئاباد",
+        "description:ckb": "ڕاپۆرتی ڕاگرتنی چەک و کەلوپەلی سەربازی لە گوندەواری ئێختیارئابادی سەر بە شارستانی کرمان",
+        "city:ckb": "کرمان",
+        "province:ckb": "کرمان",
+        "id": "MTI6MzlkNTIxMDA5ZDJk",
+        "publicId": "MTI6MzlkNTIxMDA5ZDJk",
+        "sourceId": "39d521009d2d",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-20T22:11:10.723Z",
+        "updatedAt": "2026-12-20T22:11:10.723Z"
+      }
     }
   ],
   "metadata": {
-    "total": 1140,
+    "total": 1141,
     "layerId": 12,
     "clustered": false,
     "simplified": false

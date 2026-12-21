@@ -26579,10 +26579,109 @@
         "createdAt": "2026-12-19T14:51:46.303Z",
         "updatedAt": "2026-12-19T14:51:46.303Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140227,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.394166350364685,
+          35.64666756269297
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای حکومتی",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1797762838,
+        "description": "هر روز تجمع می‌کنند و افرادی در آنجا سخنرانی می‌کنند.",
+        "sources": "",
+        "name:en": "Gathering of government forces",
+        "description:en": "They gather every day and individuals give speeches there.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "تجمع قوات الحكومة",
+        "description:ar": "يتجمعون كل يوم ويقوم أشخاص بإلقاء خطب هناك.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "התקהלות כוחות הממשל",
+        "description:he": "מדי יום הם מתקהלים ואנשים נושאים שם נאומים.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Hükümet Güçlerinin Toplantısı",
+        "description:tr": "Her gün toplanıyorlar ve orada bazı kişiler konuşmalar yapıyor.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆبوونەوەی هێزە حکومییەکان",
+        "description:ckb": "ڕۆژانە کۆدەبنەوە و کەسانێک لەوێ وتار پێشکەش دەکەن.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDA6MWVlMzhiY2RmMmQz",
+        "publicId": "NDA6MWVlMzhiY2RmMmQz",
+        "sourceId": "1ee38bcdf2d3",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-20T20:20:18.583Z",
+        "updatedAt": "2026-12-20T20:20:18.583Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140230,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.611391596496105,
+          31.33881488830589
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای بسیج و سپاه",
+        "city": "اهواز",
+        "province": "استان خوزستان",
+        "date": 1797716423,
+        "description": "تجمع نیروهای بسیج و سپاه در البوگدیمی، دهستان الهائی. این گزارش در دست برسی است و تایید نشده.",
+        "sources": "",
+        "name:en": "Gathering of Basij and IRGC forces",
+        "description:en": "Gathering of Basij and IRGC forces in Albu Godimi, Elhaie rural district. This report is under review and has not been confirmed.",
+        "city:en": "Ahvaz",
+        "province:en": "Khuzestan",
+        "name:ar": "تجمع قوات البسيج والحرس الثوري",
+        "city:ar": "الأحواز",
+        "province:ar": "خوزستان",
+        "name:he": "התכנסות כוחות באסיג' ומשמרות המהפכה",
+        "description:he": "התכנסות של כוחות באסיג' ומשמרות המהפכה באל-בוגדימי, מועצה אזורית אל-האאאי. דיווח זה נמצא בבדיקה וטרם אושר.",
+        "city:he": "אהוואז",
+        "province:he": "ח'וזסתאן",
+        "name:tr": "Besim ve Sepah güçlerinin toplanması",
+        "description:tr": "El-Bügedimi, El-Haai kırsal mahallesinde Besim ve Sepah güçlerinin toplanması. Bu rapor incelenmektedir ve henüz doğrulanmamıştır.",
+        "city:tr": "Ahvaz",
+        "province:tr": "Huzistan",
+        "name:ckb": "کۆبوونەوەی هێزەکانی بەسیج و سپاه",
+        "description:ckb": "کۆبوونەوەی هێزەکانی بەسیج و سپاه لە ئەلبوگدیمی، گوندەواری ئەلایی. ئەم ڕاپۆرتە لەژێر لێکۆڵینەوەدایە و پەسەند نەکراوە.",
+        "city:ckb": "ئەهواز",
+        "province:ckb": "خووزستان",
+        "id": "NDA6YzhmZGM0NWVhYzcw",
+        "publicId": "NDA6YzhmZGM0NWVhYzcw",
+        "sourceId": "c8fdc45eac70",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-20T20:23:23.532Z",
+        "updatedAt": "2026-12-20T20:23:23.532Z"
+      }
     }
   ],
   "metadata": {
-    "total": 541,
+    "total": 543,
     "layerId": 40,
     "clustered": false,
     "simplified": false

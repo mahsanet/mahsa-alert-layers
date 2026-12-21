@@ -18147,10 +18147,105 @@
         "createdAt": "2026-12-16T00:57:11.360Z",
         "updatedAt": "2026-12-16T00:58:19.856Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140228,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.70653696358204,
+          27.756592909077014
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش گشت‌زنی پهپاد",
+        "city": "شهرستان لارستان",
+        "province": "استان فارس",
+        "date": 1797717458,
+        "description": "۳ پهپاد در این منطقه در حال گشت‌زنی و چرخش بودند.",
+        "sources": "",
+        "name:en": "Drone Patrol Report",
+        "description:en": "3 drones were patrolling and circling in this area.",
+        "city:en": "Larestan County",
+        "province:en": "Fars",
+        "name:ar": "تقرير دورية طائرات مسيرة",
+        "description:ar": "كانت 3 طائرات مسيرة تقوم بدوريات وتدور في هذه المنطقة.",
+        "city:ar": "مقاطعة لارستان",
+        "province:ar": "فارس",
+        "name:he": "דיווח על סיור כטב\"מים",
+        "description:he": "3 כטב\"מים סיירו וחגו באזור זה.",
+        "city:he": "מחוז משנה לארסתאן",
+        "province:he": "פארס",
+        "name:tr": "İHA Devriye Raporu",
+        "description:tr": "Bu bölgede 3 İHA devriye geziyor ve tur atıyordu.",
+        "city:tr": "Larestan",
+        "province:tr": "Fars",
+        "name:ckb": "ڕاپۆرتی گه‌شتزنیی درۆن",
+        "description:ckb": "٣ درۆن له‌م ناوچەیەدا خەریکی گه‌شتزنی و سووڕانەوە بوون.",
+        "city:ckb": "لارستان",
+        "province:ckb": "فارس",
+        "id": "MzY6M2QyMmVjNDAwNzk4",
+        "publicId": "MzY6M2QyMmVjNDAwNzk4",
+        "sourceId": "3d22ec400798",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-20T20:20:50.632Z",
+        "updatedAt": "2026-12-20T20:20:50.632Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140229,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.64407819454385,
+          31.16910167233911
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش فعالیت پهپادی",
+        "city": "شهرستان رامهرمز",
+        "province": "استان خوزستان",
+        "date": 1797789600,
+        "description": "",
+        "sources": "",
+        "name:en": "Drone Activity Report",
+        "city:en": "Ramhormoz",
+        "province:en": "Khuzestan",
+        "name:ar": "تقرير عن نشاط طائرات مسيرة",
+        "city:ar": "مقاطعة رامهرمز",
+        "province:ar": "خوزستان",
+        "name:he": "דיווח על פעילות כלי טיס בלתי מאויש",
+        "city:he": "ראמהורמוז",
+        "province:he": "ח'וזסתאן",
+        "name:tr": "İHA Faaliyet Raporu",
+        "city:tr": "Rahürmüz",
+        "province:tr": "Huzistan",
+        "name:ckb": "ڕاپۆرتی چالاکیی فڕۆکەی بێفروکاوان",
+        "city:ckb": "شارستانی ڕامهرمز",
+        "province:ckb": "خووزستان",
+        "id": "MzY6NWJiYjdjNmY4NTdh",
+        "publicId": "MzY6NWJiYjdjNmY4NTdh",
+        "sourceId": "5bbb7c6f857a",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-20T20:22:01.117Z",
+        "updatedAt": "2026-12-20T20:22:01.117Z"
+      }
     }
   ],
   "metadata": {
-    "total": 372,
+    "total": 374,
     "layerId": 36,
     "clustered": false,
     "simplified": false
