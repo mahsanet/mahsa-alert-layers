@@ -18242,10 +18242,60 @@
         "createdAt": "2026-12-20T20:22:01.117Z",
         "updatedAt": "2026-12-20T20:22:01.117Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140255,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.81588991731405,
+          35.120916530443125
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش روئیت محموله مشکوک",
+        "city": "شهرستان کبودرآهنگ",
+        "province": "استان همدان",
+        "date": 1797834276,
+        "description": "رؤیت دو دستگاه تریلی خارجی حامل محموله‌های ترافیکی مشکوک، مستقر بر روی پالت‌های بسیار بزرگ، با احتمال نظامی بودن محموله‌ها.",
+        "sources": "",
+        "name:en": "Report of Sighting Suspicious Cargo",
+        "description:en": "Sighting of two foreign trailer trucks carrying suspicious oversized traffic cargo, mounted on very large pallets, with the possibility of the cargo being military.",
+        "city:en": "Kabodarahang County",
+        "province:en": "Hamadan",
+        "name:ar": "تقرير رؤية شحنة مشبوهة",
+        "description:ar": "رؤية شاحنتين ين محملتين بشحنات مرورية مشبوهة، موضوعة على منصات نقالة (منصات خشبية) كبيرة جداً، مع احتمال كون الشحنات ذات طابع عسكري.",
+        "city:ar": "مقاطعة كبودراهنغ",
+        "province:ar": "همدان",
+        "name:he": "דיווח על צפייה במטען חשוד",
+        "description:he": "צפייה בשתי משאיות סמי-טריילר זרות הנושאות מטענים חריגים חשודים, הממוקמים על גבי משטחים גדולים מאוד, עם סבירות שהמטענים הינם צבאיים.",
+        "city:he": "קבודרארנג'",
+        "province:he": "המדאן",
+        "name:tr": "Şüpheli Yük Görülme Raporu",
+        "description:tr": "Yüklerin askerî olma ihtimali bulunan, çok büyük paletler üzerine yerleştirilmiş şüpheli trafik yükleri taşıyan iki yabancı tırın görüldüğü bildirildi.",
+        "city:tr": "Kabudarahand",
+        "province:tr": "Hemedan",
+        "name:ckb": "ڕاپۆرتی بینینی بارێکی گوماناوی",
+        "description:ckb": "بینینی دوو ئۆتۆمبێلی بارهەڵگری بیانی کە بارگەگەلێکی ترافیکیی گوماناویان هەڵگرتووە، لەسەر پالێتی زۆر گەورە جێگیر کراون، لەگەڵ ئەگەری سەربازی بوونی بارەکان.",
+        "city:ckb": "کەوودڕەهەنگ",
+        "province:ckb": "ھەمەدان",
+        "id": "MzY6ZDI3MTNkNjliYTgw",
+        "publicId": "MzY6ZDI3MTNkNjliYTgw",
+        "sourceId": "d2713d69ba80",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-21T07:14:41.617Z",
+        "updatedAt": "2026-12-21T07:14:41.617Z"
+      }
     }
   ],
   "metadata": {
-    "total": 374,
+    "total": 375,
     "layerId": 36,
     "clustered": false,
     "simplified": false

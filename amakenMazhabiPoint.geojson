@@ -257456,10 +257456,74 @@
         "createdAt": "2026-12-19T14:56:47.931Z",
         "updatedAt": "2026-12-19T14:56:47.931Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140364,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              59.63781368204286,
+              36.366288814657736
+            ],
+            [
+              59.63784558761566,
+              36.36633939524174
+            ],
+            [
+              59.637942799909496,
+              36.366302463390014
+            ],
+            [
+              59.637908900237676,
+              36.366252685649314
+            ],
+            [
+              59.63781368204286,
+              36.366288814657736
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام موسی کاظم",
+        "description": "",
+        "date": "",
+        "city": "گرجی",
+        "province": "استان خراسان رضوی",
+        "name:en": "Imam Mousa Kazem Mosque",
+        "city:en": "Gorji",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "مسجد الإمام موسى الكاظم",
+        "city:ar": "غورجي",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מסג'ד אימאם מוסא כאזם",
+        "city:he": "גורג'י",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "İmam Musa Kazım Camisi",
+        "city:tr": "Gürcü",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "مسگی ئیمام مووسا کازِم",
+        "city:ckb": "گورجی",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDpkNjQ1MzU0YTdhNTc",
+        "publicId": "NDpkNjQ1MzU0YTdhNTc",
+        "sourceId": "d645354a7a57",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-21T20:20:40.672Z",
+        "updatedAt": "2026-12-21T20:20:40.672Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5898,
+    "total": 5899,
     "layerId": 4,
     "clustered": false,
     "simplified": false

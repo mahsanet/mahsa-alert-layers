@@ -12070,10 +12070,65 @@
         "createdAt": "2026-12-21T01:07:05.473Z",
         "updatedAt": "2026-12-21T01:07:05.473Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140289,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.7,
+          24.55
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · دریای عمان",
+        "description": "گزارشی از وقوع یک حادثه در ۸ مایل دریایی شمال صحار، عمان دریافت شده است. یک نفتکش مورد اصابت یک پرتابه ناشناس قرار گرفته است. طبق گزارش‌های دریافتی، خدمه در سلامت هستند. ارزیابی کامل خسارت و تأثیرات محیط‌زیستی در زمان انتشار گزارش مشخص نیست.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1797846900,
+        "area": "دریای عمان",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Gulf of Oman",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "خليج عمان",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "מפרץ עומאן",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Umman Körfezi",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "کەنداوی عومان",
+        "name:en": "Maritime Report · Attack · Sea of Oman",
+        "description:en": "A report has been received regarding the occurrence of an incident 8 nautical miles north of Sohar, Oman. An oil tanker has been struck by an unknown projectile. According to received reports, the crew are safe. A full assessment of the damage and environmental impacts is not clear at the time of publishing the report.",
+        "name:ar": "تقرير بحري · هجوم · بحر عمان",
+        "description:ar": "ورد تقرير عن وقوع حادث على بعد 8 أعمق بحرية شمال صحار، عمان. تعرضت ناقلة نفط للإصابة بمقذوف مجهول. وفقًا للتقارير الواردة، فإن الطاقم بخير. ولا يزال التقييم الكامل للأضرار والآثار البيئية غير محدد في وقت نشر التقرير.",
+        "name:he": "דיווח ימי · תקיפה · מפרץ עומאן",
+        "description:he": "התקבל דיווח על אירוע במרחק 8 מיל ימי מצפון לצאחאר, עומאן. מכלית נפט נפגעה ממקלע/קציע בלתי מזוהה. על פי הדיווחים שהתקבלו, אנשי הצוות בריאים ושלמים. הערכה מלאה של הנזק וההשפעות הסביבתיות אינה ידועה בזמן פרסום הדיווח.",
+        "name:tr": "Deniz Raporu · Saldırı · Umman Denizi",
+        "description:tr": "Umman'ın Sohar kentinin 8 deniz mili kuzeyinde bir olay meydana geldiğine dair rapor alınmıştır. Bir tanker bilinmeyen bir mısra (fırlatılan cisim) tarafından vurulmuştur. Alınan raporlara göre mürettebat sağlıklıdır. Raporun yayımlandığı sırada tam hasar ve çevresel etki değerlendirmesi henüz belli değildir.",
+        "name:ckb": "ڕاپۆرتی دەریایی · هێرش · دەریای عومان",
+        "description:ckb": "ڕاپۆرتێک لەبارەی ڕوودانی رووداوێک لە ٨ مایل دەریایی باکووری سۆحار، عومان پێگەیشتووە. نەوتکشێک تووشی پێکران بە پرۆژیلێکی نەناسراو بووە. بەپێی ڕاپۆرتە پێگەیشتووەکان، ستاف لە سەلامەتیدان. هەڵسەنگاندنی تەواوی زیانەکان و کاریگەرییە ژینگەیییەکان لە کاتی بڵاوکردنەوەی ڕاپۆرتەکەدا دیار نییە.",
+        "id": "Mzc6bWFyLTI1OA",
+        "publicId": "Mzc6bWFyLTI1OA",
+        "sourceId": "mar-258",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-21T12:07:06.500Z",
+        "updatedAt": "2026-12-21T12:07:06.500Z"
+      }
     }
   ],
   "metadata": {
-    "total": 202,
+    "total": 203,
     "layerId": 37,
     "clustered": false,
     "simplified": false

@@ -108582,10 +108582,110 @@
         "createdAt": "2026-12-19T14:55:27.491Z",
         "updatedAt": "2026-12-19T14:55:32.618Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140362,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.62919142097235,
+          36.34681341797673
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج شهید محلاتی مشهد",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج شهید محلاتی",
+        "date": 1797884137,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Shahid Mahallati Basij Base of Mashhad",
+        "description:en": "Shahid Mahallati Basij Resistance Base",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة التعبئة (البسيج) الشهيد محلاتي في مشهد",
+        "description:ar": "قاعدة المقاومة للتعبئة (البسيج) الشهيد محلاتي",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס באסיג' שהיד מחלאתי משהד",
+        "description:he": "בסיס התנגדות באסיג' שהיד מחלאתי",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Şehit Mahallati Besi Karargahı Meşhed",
+        "description:tr": "Şehit Mahallati Direniş Besi Karargahı",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی بسیجی شەهید مەحەلاتی لە مەشهد",
+        "description:ckb": "بنکەی خۆڕاگریی بسیجی شەهید مەحەلاتی",
+        "city:ckb": "مەشهد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTpmMjBlMDg4YTNhY2M",
+        "publicId": "MTpmMjBlMDg4YTNhY2M",
+        "sourceId": "f20e088a3acc",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-21T20:17:17.422Z",
+        "updatedAt": "2026-12-21T20:17:17.422Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140363,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.63783253787929,
+          36.36630854265192
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج مسجد امام کاظم",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج مسجد امام کاظم",
+        "date": 1797884333,
+        "city": "شهرستان مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Imam Kazem Mosque Basij Base",
+        "description:en": "Imam Kazem Mosque Basij Resistance Base",
+        "city:en": "Mashhad County",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة التعبئة (البسيج) في مسجد الإمام الكاظم",
+        "description:ar": "قاعدة المقاومة التابعة للتعبئة (البسيج) في مسجد الإمام الكاظم",
+        "city:ar": "مقاطعة مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס באסיג' מסגד אימאם כאזם",
+        "description:he": "בסיס התנגדות באסיג' מסגד אימאם כאזם",
+        "city:he": "מחוז משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "İmam Kazım Mescidi Besic Karargahı",
+        "description:tr": "İmam Kazım Mescidi Besic Direniş Karargahı",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی بسیجی مەسجیدی ئیمام کازیم",
+        "description:ckb": "بنکەی خۆڕاگریی بسیجی مەسجیدی ئیمام کازیم",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTo1NDg2Y2NjNzhhM2U",
+        "publicId": "MTo1NDg2Y2NjNzhhM2U",
+        "sourceId": "5486ccc78a3e",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-21T20:20:09.186Z",
+        "updatedAt": "2026-12-21T20:21:50.881Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2432,
+    "total": 2434,
     "layerId": 1,
     "clustered": false,
     "simplified": false
