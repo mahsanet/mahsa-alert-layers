@@ -108682,10 +108682,233 @@
         "createdAt": "2026-12-21T20:20:09.186Z",
         "updatedAt": "2026-12-21T20:21:50.881Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140394,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.583079889416695,
+          36.338681360748794
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج مشهد",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج",
+        "date": 1797893261,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Mashhad Basij Base",
+        "description:en": "Basij Resistance Base",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة التعبئة (البسيج) في مشهد",
+        "description:ar": "قاعدة التعبئة (البسيج) للمقاومة",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס באסיג' משהד",
+        "description:he": "בסיס התנגדות באסיג'",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Meşhed Besic Karargahı",
+        "description:tr": "Besic Direniş Karargahı",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی بەسیجی مەشهەد",
+        "description:ckb": "بنکەی خۆڕاگریی بەسیج",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTo2YzliNDJkMjdkMDU",
+        "publicId": "MTo2YzliNDJkMjdkMDU",
+        "sourceId": "6c9b42d27d05",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-22T04:31:38.839Z",
+        "updatedAt": "2026-12-22T04:31:38.839Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140396,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.60128605365753,
+          36.3532245920467
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه مقاومت بسیج اسماعیل‌آباد",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج واقع در اسماعیل آباد",
+        "date": 1797887769,
+        "city": "شهرستان مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Esmailabad Basij Resistance Base",
+        "description:en": "The Basij resistance base located in Esmailabad.",
+        "city:en": "Mashhad County",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة إسماعيل آباد لمقاومة البسيج",
+        "description:ar": "قاعدة لمقاومة البسيج تقع في إسماعيل آباد",
+        "city:ar": "مقاطعة مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס התקוממות בסיג' אסמאעיל-אבאד",
+        "description:he": "בסיס התקוממות בסיג' הממוקם באסמאעיל אבאד",
+        "city:he": "מחוז משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "İsmailabat Besic Direniş Üssü",
+        "description:tr": "İsmailabat'ta bulunan Besic direniş üssü",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی بەرگریی بەسیجی ئیسماعیل‌آباد",
+        "description:ckb": "بنکەی بەرگریی بەسیج کە لە ئیسماعیل‌آباد هەڵکەوتووە",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTphMjcyYmNiN2M2ODc",
+        "publicId": "MTphMjcyYmNiN2M2ODc",
+        "sourceId": "a272bcb7c687",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-22T04:39:50.830Z",
+        "updatedAt": "2026-12-22T04:39:50.830Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140399,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.90034905388407,
+              35.74687885018487
+            ],
+            [
+              50.90114462920977,
+              35.74703203526691
+            ],
+            [
+              50.90126753188227,
+              35.74670518069502
+            ],
+            [
+              50.900636546236086,
+              35.74643087117822
+            ],
+            [
+              50.900557537376784,
+              35.74640059020027
+            ],
+            [
+              50.90045109488449,
+              35.74637298106407
+            ],
+            [
+              50.90034905388407,
+              35.74687885018487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "گردان امام حسین بسیج محمدشهر",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "محمد شهر",
+        "province": "استان البرز",
+        "name:en": "Imam Hossein Basij Battalion of Mohammadshahr",
+        "city:en": "Mohammadshahr",
+        "province:en": "Alborz",
+        "name:ar": "كتيبة الإمام الحسين التابعة للبسيج في محمد شهر",
+        "city:ar": "محمد شهر",
+        "province:ar": "ألبرز",
+        "name:he": "גדוד אימאם חוסיין של הבסיג' במוחמדשאהר",
+        "city:he": "מוחמדשאהר",
+        "province:he": "אלבורז",
+        "name:tr": "Muhammedşehir Besic İmam Hüseyin Taburu",
+        "city:tr": "Muhammedşehir",
+        "province:tr": "Elburz",
+        "name:ckb": "تایمی ئیمام حوسەینی بەسیج لە محەممەدشار",
+        "city:ckb": "محەممەدشار",
+        "province:ckb": "ئەلبورز",
+        "id": "MTo0Yzk2Njg5ZjMxYWY",
+        "publicId": "MTo0Yzk2Njg5ZjMxYWY",
+        "sourceId": "4c96689f31af",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-22T04:43:20.031Z",
+        "updatedAt": "2026-12-22T04:43:20.031Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140403,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.60032531991601,
+          36.33097872672123
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه مقاومت بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج",
+        "date": 1797884666,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Basij Resistance Base",
+        "description:en": "Basij Resistance Base",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة مقاومة البسيط",
+        "description:ar": "قاعدة مقاومة البسيط",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס התנגדות של הבסיג'",
+        "description:he": "בסיס התנגדות של הבסיג'",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Besih Direniş Üssü",
+        "description:tr": "Besih Direniş Üssü",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی خۆڕاگریی بەسیج",
+        "description:ckb": "بنکەی خۆڕاگریی بەسیج",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTpjZWQ4MWNmNmVhZjE",
+        "publicId": "MTpjZWQ4MWNmNmVhZjE",
+        "sourceId": "ced81cf6eaf1",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-22T04:46:47.850Z",
+        "updatedAt": "2026-12-22T04:46:47.850Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2434,
+    "total": 2438,
     "layerId": 1,
     "clustered": false,
     "simplified": false

@@ -257520,10 +257520,211 @@
         "createdAt": "2026-12-21T20:20:40.672Z",
         "updatedAt": "2026-12-21T20:20:40.672Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140395,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.60303032770753,
+          36.367011607039785
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام سجاد",
+        "description": "مسجد امام سجاد در خین عرب",
+        "date": 1797887820,
+        "city": "شهرستان مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Imam Sajjad Mosque",
+        "description:en": "Imam Sajjad Mosque in Khin Arab",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "مسجد الإمام السجاد",
+        "description:ar": "مسجد الإمام السجاد في خين عرب",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מסגד אימאם סג'אד",
+        "description:he": "מסגד אימאם סג'אד בח'ין עראב",
+        "city:he": "מחוז משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "İmam Seccad Mescidi",
+        "description:tr": "Hin Arap'ta İmam Seccad Mescidi",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "مزگەوتی ئیمام سەجاد",
+        "description:ckb": "مزگەوتی ئیمام سەجاد لە خەین عەرەب",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDo2NGMyZTlmMmNhYzc",
+        "publicId": "NDo2NGMyZTlmMmNhYzc",
+        "sourceId": "64c2e9f2cac7",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-22T04:38:54.183Z",
+        "updatedAt": "2026-12-22T04:38:54.183Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140397,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.601338929052986,
+          36.353142548128076
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد البوالفضلی",
+        "description": "",
+        "date": "",
+        "city": "شهرستان مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Abolfazli Mosque",
+        "city:en": "Mashhad County",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "مسجد أبولفضلي",
+        "city:ar": "مقاطعة مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מסג'ד אל-בואלפזלי",
+        "city:he": "מחוז משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Ebu'l-Fazl Mescidi",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "مچیدی ئەبولفەزڵی",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDozNTA0ZjgwNTJiY2Q",
+        "publicId": "NDozNTA0ZjgwNTJiY2Q",
+        "sourceId": "3504f8052bcd",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-22T04:40:45.237Z",
+        "updatedAt": "2026-12-22T04:40:45.237Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140398,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.60173157264762,
+          36.350011831218296
+        ]
+      },
+      "properties": {
+        "name:fa": "حسینیه علی ابن ابیطالب",
+        "description": "",
+        "date": "",
+        "city": "شهرستان مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Ali Ibn Abi Taleb Hosseinieh",
+        "city:en": "Mashhad County",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "حسينية علي بن أبي طالب",
+        "city:ar": "مقاطعة مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "חוסייניית עלי אבן אבי טאלב",
+        "city:he": "מחוז משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Ali İbn Ebi Talip Hüseyniyesi",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "حوسێنیەی عەلی کوڕی ئەبی تالیب",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDo4YTQwYWNmOWY5MTI",
+        "publicId": "NDo4YTQwYWNmOWY5MTI",
+        "sourceId": "8a40acf9f912",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-22T04:41:33.936Z",
+        "updatedAt": "2026-12-22T04:41:33.936Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140404,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              59.600276618967655,
+              36.33097333795112
+            ],
+            [
+              59.600352705289225,
+              36.331048433243765
+            ],
+            [
+              59.600570208597276,
+              36.3308998471889
+            ],
+            [
+              59.600500097640946,
+              36.33082378899107
+            ],
+            [
+              59.600276618967655,
+              36.33097333795112
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد و حسینیه امام حسن مجتبی",
+        "description": "",
+        "date": "",
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Imam Hassan Mojtaba Mosque and Hosseinieh",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "مسجد وحسينية الإمام الحسن المجتبى",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מסגד וחוסייניה אימאם חסן מוג'תבא",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "İmam Hasan Mücteba Mescidi ve Hüseyniyesi",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "مزگەوت و حسەینیەی ئیمام حەسەن مجتبی",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDoyZDYyMDMyMDZkYWE",
+        "publicId": "NDoyZDYyMDMyMDZkYWE",
+        "sourceId": "2d6203206daa",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-22T04:47:22.633Z",
+        "updatedAt": "2026-12-22T04:47:22.633Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5899,
+    "total": 5903,
     "layerId": 4,
     "clustered": false,
     "simplified": false
