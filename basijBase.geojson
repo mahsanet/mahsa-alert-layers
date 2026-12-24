@@ -108905,10 +108905,110 @@
         "createdAt": "2026-12-22T04:46:47.850Z",
         "updatedAt": "2026-12-22T04:46:47.850Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140611,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.412789933383465,
+          31.642448941485384
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج عشایری وردشت",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج عشایری در بخش وردشت، دهستان دره شور",
+        "date": 1797980267,
+        "city": "کزن",
+        "province": "استان اصفهان",
+        "name:en": "Vardasht Nomadic Basij Base",
+        "description:en": "Nomadic Basij base located in Vardasht district, Dareh Shur rural district.",
+        "city:en": "Kazan",
+        "province:en": "Isfahan",
+        "name:ar": "قاعدة التعبئة العشائرية في وردشت",
+        "description:ar": "قاعدة التعبئة العشائرية في منطقة وردشت، قريات دره شور",
+        "city:ar": "كزن",
+        "province:ar": "أصفهان",
+        "name:he": "בסיס באסיג' השבטים ורדשת",
+        "description:he": "בסיס באסיג' השבטים במחוז משנה ורדשת, מועצה אזורית דרה שור",
+        "city:he": "כזן",
+        "province:he": "אספהאן",
+        "name:tr": "Vardaş Aşiret Besih Karargahı",
+        "description:tr": "Vardaş ilçesi Dere Şur kırsal mahallesinde yer alan aşiret besih karargahı",
+        "city:tr": "Kezen",
+        "province:tr": "İsfahan",
+        "name:ckb": "بنکەی بسیجی عەشایری وردەشت",
+        "description:ckb": "بنکەی بسیجی عەشایری لە بەشی وردەشت، دەڤەری دەڕە شور",
+        "city:ckb": "کەزن",
+        "province:ckb": "ئەسفەھان",
+        "id": "MTozMDA3ZTJlN2M0ZTk",
+        "publicId": "MTozMDA3ZTJlN2M0ZTk",
+        "sourceId": "3007e2e7c4e9",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-23T18:32:18.222Z",
+        "updatedAt": "2026-12-23T18:32:18.222Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140615,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.479786820709705,
+          35.76156169590625
+        ]
+      },
+      "properties": {
+        "name:fa": "محل تجمیع رسانه بسیجیان",
+        "unofficial_name:fa": "",
+        "description": "زمان جنگ بالای میدان هروی یک ساختمان مورد اصابت قرار گرفت و ساکنین آن به ساختمان پرشین سنتر نقل مکان کردند.",
+        "date": 1797973486,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Basij Media Consolidation Location",
+        "description:en": "During the war, a building above Heravi Square was hit, and its residents relocated to the Persian Center building.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مركز تجمع إعلام البسيط",
+        "description:ar": "خلال فترة الحرب، أصيب مبنى فوق ميدان هروي وانتقل سكانه إلى مبنى برشيان سنتر.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מקום התכנסות תקשורת הבסיג'",
+        "description:he": "בזמן המלחמה נפגע בניין מעל כיכר הרווי והדיירים שלו עברו לבניין פרשיאן סנטר.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Besiciler Medya Toplanma Yeri",
+        "description:tr": "Savaş sırasında Herevi Meydanı'nın yukarısında bir bina isabet aldı ve sakinleri Persian Center binasına taşındı.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "شوێنی کۆکردنەوەی میدیای بەسجییان",
+        "description:ckb": "لە کاتی جەنگدا لە سەرووی مەیدانی هەرەوی بینایەک بەر مووشەک کەوت و دانیشتووانەکەی گواسترانەوە بۆ بینای پێڕشن سەنتەر.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTozMGViZmY1ZGJlY2I",
+        "publicId": "MTozMGViZmY1ZGJlY2I",
+        "sourceId": "30ebff5dbecb",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-23T18:35:12.186Z",
+        "updatedAt": "2026-12-23T18:35:19.266Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2438,
+    "total": 2440,
     "layerId": 1,
     "clustered": false,
     "simplified": false

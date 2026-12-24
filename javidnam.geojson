@@ -13941,7 +13941,7 @@
       "properties": {
         "id": "MTY6MTAyMjE",
         "city": "تهران",
-        "count": 965,
+        "count": 966,
         "people": [
           {
             "date": "1767889845-1768161645",
@@ -14152,12 +14152,14 @@
             "image": "photos/photo_90@18-01-2026_23-41-07.jpg",
             "rtn_id": "91",
             "name:fa": "بهنام درویشی",
-            "sources": "https://t.me/RememberTheirNames/122",
+            "sources": "https://t.me/RememberTheirNames/122 https://dey1404.org/person.html?id=manoto-189",
             "name:en": "Behnam Darvishi",
             "name:he": "בהנאם דרווישי",
             "name:tr": "Behnam Dervişi",
             "name:ckb": "بەنام دەروێشی",
-            "name:ar": "بهنام درويشي"
+            "name:ar": "بهنام درويشي",
+            "age": 32,
+            "gender": "m"
           },
           {
             "date": "1767889800",
@@ -22222,12 +22224,14 @@
             "image": "photos/photo_2422@08-02-2026_09-10-23.jpg",
             "rtn_id": "2437",
             "name:fa": "ابوالفضل ترک",
-            "sources": "https://t.me/RememberTheirNames/2564",
+            "sources": "https://t.me/RememberTheirNames/2564 https://dey1404.org/person.html?id=manoto-2115",
             "name:en": "Abolfazl Tork",
             "name:he": "אבולפזל תורכ",
             "name:tr": "Abolfazl Tork",
             "name:ckb": "ابولفضل تەرک",
-            "name:ar": "أبو الفضل ترك"
+            "name:ar": "أبو الفضل ترك",
+            "age": 20,
+            "gender": "m"
           },
           {
             "date": "1767889800",
@@ -25185,7 +25189,8 @@
             "name:ar": "وزير أحمد تاجيك",
             "name:he": "ווזיר-אחמד תאג'יכ",
             "name:tr": "Vezirahmet Tacik",
-            "name:ckb": "وەزیراحمەد تاجیک"
+            "name:ckb": "وەزیراحمەد تاجیک",
+            "image": "photos/photo_1798048010389_c94d7d53.jpg"
           },
           {
             "name:fa": "ستاره زیبا",
@@ -25767,13 +25772,14 @@
             "name:fa": "محمدجواد منافی راثی",
             "sources": "https://dey1404.org/person.html?id=ihrngo-1-2474",
             "date": "1767976200",
-            "age": 45,
+            "age": 31,
             "gender": "m",
             "name:en": "Mohammadjavad Monafi Rasi",
             "name:ar": "محمدجواد منافي راثي",
             "name:he": "מוחמד ג'וואד מנאפי ראת'י",
             "name:tr": "Muhammedcevad Menafi Rasi",
-            "name:ckb": "مەحمەدجەواد مەنافی ڕاسی"
+            "name:ckb": "مەحمەدجەواد مەنافی ڕاسی",
+            "image": "photos/photo_1798040800003_5df9ad2b.jpg"
           },
           {
             "name:fa": "حمید شفیعی",
@@ -26747,6 +26753,19 @@
             "name:he": "האמון עלי-ברי",
             "name:tr": "Hamun Alibari",
             "name:ckb": "هامون عەلی‌بەری"
+          },
+          {
+            "name:fa": "محمدمهیار بارانی",
+            "sources": "https://dey1404.org/person.html?id=ihrngo-1-2499",
+            "date": "1767889800",
+            "image": "photos/photo_1798048008968_b0d65546.jpg",
+            "age": 34,
+            "gender": "m",
+            "name:en": "Mohammad Mahyar Barani",
+            "name:ar": "محمد مهيار باراني",
+            "name:he": "מוחמדמהיאר באראני",
+            "name:tr": "Muhammedmeyar Barani",
+            "name:ckb": "محەمەد مەهیار بارانی"
           }
         ],
         "province": "استان تهران",
@@ -26772,7 +26791,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.911Z",
-        "updatedAt": "2026-12-22T21:40:26.377Z"
+        "updatedAt": "2026-12-23T17:46:51.307Z"
       }
     },
     {
@@ -29410,7 +29429,7 @@
       "properties": {
         "id": "MTY6MTAyNDA",
         "city": "رشت",
-        "count": 157,
+        "count": 158,
         "people": [
           {
             "date": "1767889800",
@@ -31000,7 +31019,8 @@
             "name:ar": "شهريار زرآبادي",
             "name:he": "שהריאר זראבאדי",
             "name:tr": "Şehriyar Zerabadi",
-            "name:ckb": "شەهریار زەرئابادی"
+            "name:ckb": "شەهریار زەرئابادی",
+            "image": "photos/photo_1798037191929_95f25521.jpg"
           },
           {
             "name:fa": "غلامرضا امینی",
@@ -31443,14 +31463,25 @@
             "name:fa": "مونا اسمی",
             "sources": "https://dey1404.org/person.html?id=iv-7410",
             "date": "1767889800",
-            "image": "photos/photo_1797961200274_34817a7f.jpg",
-            "age": 38,
+            "image": "photos/photo_1798037193169_4df7becf.jpg",
+            "age": 34,
             "gender": "f",
             "name:en": "Mona Esmi",
             "name:ar": "مونا اسمي",
             "name:he": "מונה אסמי",
             "name:tr": "Mona Esmi",
             "name:ckb": "مونا اسمی"
+          },
+          {
+            "name:fa": "زهرا مهدی‌نژاد بلگوری",
+            "sources": "https://dey1404.org/person.html?id=ihrngo-1-3871",
+            "date": "1767976200",
+            "gender": "f",
+            "name:en": "Zahra Mehdinejad Belgouri",
+            "name:ar": "زهراء مهدي نجاد بلكوري",
+            "name:he": "זהרא מהדי-נז'אד בלגורי",
+            "name:tr": "Zehra Mehdi-Nezhad Belguri",
+            "name:ckb": "زەهرا مەهدی‌نژاد بەلگۆری"
           }
         ],
         "province": "استان گیلان",
@@ -31458,7 +31489,7 @@
         "province:en": "Gilan",
         "city:he": "ראשת",
         "province:he": "גילאן",
-        "city:ckb": "ڕەشت",
+        "city:ckb": "رەشت",
         "province:ckb": "گیلان",
         "city:tr": "Reşt",
         "province:tr": "Gilan",
@@ -31473,7 +31504,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.925Z",
-        "updatedAt": "2026-12-22T17:40:01.340Z"
+        "updatedAt": "2026-12-23T15:46:41.098Z"
       }
     },
     {
@@ -34556,7 +34587,7 @@
       "properties": {
         "id": "MTY6MTAyNjA",
         "city": "شهرضا",
-        "count": 22,
+        "count": 21,
         "people": [
           {
             "date": "1767976200",
@@ -34759,17 +34790,6 @@
             "gender": "m"
           },
           {
-            "name:fa": "سیدحسین موسوی",
-            "sources": "https://dey1404.org/person.html?id=iv-2349",
-            "date": "1767889800",
-            "gender": "m",
-            "name:en": "Seyed Hossein Mousavi",
-            "name:ar": "سيد حسين موسوي",
-            "name:he": "סייד חוסיין מוסווי",
-            "name:tr": "Seyyid Hüseyin Musevi",
-            "name:ckb": "سیدحوسێن موسەوی"
-          },
-          {
             "name:fa": "مبین عاشوری",
             "sources": "https://dey1404.org/person.html?id=iv-9063",
             "date": "1767976200",
@@ -34865,7 +34885,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.941Z",
-        "updatedAt": "2026-12-18T22:23:31.150Z"
+        "updatedAt": "2026-12-23T13:46:26.956Z"
       }
     },
     {
@@ -35075,11 +35095,13 @@
             "rtn_id": "1191",
             "name:en": "Saeed Shahgoli",
             "name:fa": "سعید شهگُلی",
-            "sources": "https://t.me/RememberTheirNames/1257",
+            "sources": "https://t.me/RememberTheirNames/1257 https://dey1404.org/person.html?id=iv-1212",
             "name:ar": "سعيد شهغلي",
             "name:tr": "Said Şahgoli",
             "name:ckb": "سەعید شەهگولی",
-            "name:he": "סעיד שהגולי"
+            "name:he": "סעיד שהגולי",
+            "age": 39,
+            "gender": "m"
           },
           {
             "date": "1767976200",
@@ -35609,7 +35631,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.942Z",
-        "updatedAt": "2026-12-21T19:38:29.003Z"
+        "updatedAt": "2026-12-23T14:46:31.524Z"
       }
     },
     {
@@ -37655,12 +37677,14 @@
             "image": "photos/photo_2849@19-02-2026_06-47-34.jpg",
             "rtn_id": "2861",
             "name:fa": "محمد ایمان‌پور",
-            "sources": "https://t.me/RememberTheirNames/3030",
+            "sources": "https://t.me/RememberTheirNames/3030 https://dey1404.org/person.html?id=iv-3000",
             "name:en": "Mohammad Imanpour",
             "name:he": "מוחמד אימאן-פור",
             "name:tr": "Muhammed İmanpur",
             "name:ckb": "محەممەد ایمان‌پور",
-            "name:ar": "محمد إيمان بور"
+            "name:ar": "محمد إيمان بور",
+            "age": 34,
+            "gender": "m"
           },
           {
             "date": "1767889800",
@@ -38290,7 +38314,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.945Z",
-        "updatedAt": "2026-12-20T09:35:41.452Z"
+        "updatedAt": "2026-12-23T14:46:35.862Z"
       }
     },
     {
@@ -44603,7 +44627,7 @@
             "image": "photos/photo_1443@27-01-2026_22-11-22.jpg",
             "rtn_id": "1454",
             "name:fa": "سودا اکرمی‌فرد ۱۶ ساله",
-            "sources": "https://t.me/RememberTheirNames/1533 https://dey1404.org/person.html?id=iv-7107",
+            "sources": "https://t.me/RememberTheirNames/1533",
             "name:he": "סוודא אכרמי-פרד (16)",
             "name:tr": "Sevda Akremifard (16)",
             "name:ckb": "سودا ئەکرەمی‌فرد (16)",
@@ -45225,7 +45249,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.953Z",
-        "updatedAt": "2026-12-22T23:45:44.294Z"
+        "updatedAt": "2026-12-23T11:46:15.764Z"
       }
     },
     {
@@ -50831,7 +50855,7 @@
             "image": "photos/photo_1311@26-01-2026_22-37-30.jpg",
             "rtn_id": "1323",
             "name:fa": "مهدی مختاری بایگی ۱۶ ساله",
-            "sources": "https://t.me/RememberTheirNames/1392 https://dey1404.org/person.html?id=iv-4496",
+            "sources": "https://t.me/RememberTheirNames/1392",
             "name:ckb": "مەهدی موختاری بایگی (16)",
             "name:en": "Mehdi Mokhtari Baygi (16)",
             "name:tr": "Mehdi Muhtari Baygi (16)",
@@ -54559,7 +54583,9 @@
             "name:ar": "أنديشه غريبي",
             "name:he": "אנדישה ע'ריבי",
             "name:tr": "Andişe Garibi",
-            "name:ckb": "ئەندیشە غەریبی"
+            "name:ckb": "ئەندیشە غەریبی",
+            "date": "1767889800",
+            "image": "photos/photo_1798037194651_8a3d061b.jpg"
           },
           {
             "name:fa": "حمیدرضا محمدی",
@@ -55081,7 +55107,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.967Z",
-        "updatedAt": "2026-12-22T23:45:44.357Z"
+        "updatedAt": "2026-12-23T16:46:45.392Z"
       }
     },
     {
@@ -55097,7 +55123,7 @@
       "properties": {
         "id": "MTY6MTAzMTA",
         "city": "ملارد",
-        "count": 14,
+        "count": 15,
         "people": [
           {
             "date": "1767803400",
@@ -55279,6 +55305,19 @@
             "name:he": "עלי ח'ורמי-ניא",
             "name:tr": "Ali Hürreminia",
             "name:ckb": "عەلی خورەمنیا"
+          },
+          {
+            "name:fa": "سودا اکرمی‌فرد اسبفروشان",
+            "sources": "https://dey1404.org/person.html?id=hrana-children-117",
+            "date": "1767976200",
+            "image": "photos/photo_1798037190358_4ff9aa80.jpg",
+            "age": 16,
+            "gender": "f",
+            "name:en": "Sevda Akramifard Asbfroushan",
+            "name:ar": "سودا أكرمي فرد أسبفروشان",
+            "name:he": "סוודא אכרמי-פארד אסבפרושאן",
+            "name:tr": "Sevda Ekremiferd Esbfüruşan",
+            "name:ckb": "سودا ئەکڕەمی‌فەرد ئەسپفڕۆشان"
           }
         ],
         "city:en": "Malard",
@@ -55301,7 +55340,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.968Z",
-        "updatedAt": "2026-12-22T15:39:50.425Z"
+        "updatedAt": "2026-12-23T14:46:31.479Z"
       }
     },
     {
@@ -60204,7 +60243,7 @@
       },
       "properties": {
         "city": "قدس",
-        "count": 4,
+        "count": 5,
         "people": [
           {
             "name:fa": "شهاب‌الدین موسوی جهانی",
@@ -60222,14 +60261,15 @@
           {
             "name:fa": "محمد یزدانی",
             "sources": "https://dey1404.org/person.html?id=iv-3230",
-            "date": "1768062600",
+            "date": "1767976200",
             "age": 14,
             "gender": "m",
             "name:en": "Mohammad Yazdani",
             "name:ar": "محمد يزداني",
             "name:he": "מוחמד יזדאני",
             "name:tr": "Muhammed Yezdani",
-            "name:ckb": "محەمەد یەزدانی"
+            "name:ckb": "محەمەد یەزدانی",
+            "image": "photos/photo_1798048013143_014e61f5.jpg"
           },
           {
             "name:fa": "وحید مقدم بیرانوند",
@@ -60256,6 +60296,19 @@
             "name:he": "אמיר-חוסיין סרבאז מטהור",
             "name:tr": "Amirhüseyin Sarbaz Metehur",
             "name:ckb": "ئەمیرحەسەن سەرباز مەتحوور"
+          },
+          {
+            "name:fa": "امیرمحمد بخت احمدآباد گروسی",
+            "sources": "https://dey1404.org/person.html?id=ihrngo-1-726",
+            "date": "1768753800",
+            "image": "photos/photo_1798048011775_5421ddd8.jpg",
+            "age": 19,
+            "gender": "m",
+            "name:en": "Amir Mohammad Bakht Ahmadabad Garousi",
+            "name:ar": "أمير محمد بخت أحمد آباد كروسي",
+            "name:he": "אמירמוחמד בח'ת אחמדאבאד גרוסי",
+            "name:tr": "Amirmuhammed Baht Ahmetabat Gürusi",
+            "name:ckb": "ئەمیرموحەمەد بەخت ئەحمەدئاباد گەڕووسی"
           }
         ],
         "province": "استان تهران",
@@ -60279,7 +60332,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-12-18T22:17:30.045Z",
-        "updatedAt": "2026-12-21T19:38:24.976Z"
+        "updatedAt": "2026-12-23T17:46:54.144Z"
       }
     },
     {

@@ -12132,8 +12132,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          65.48333333333333,
-          25.266666666666666
+          56.63957893937038,
+          25.325449396375376
         ]
       },
       "properties": {
@@ -12184,7 +12184,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-12-22T09:04:08.300Z",
-        "updatedAt": "2026-12-22T09:04:08.300Z"
+        "updatedAt": "2026-12-23T18:42:04.939Z"
       }
     },
     {
@@ -12362,10 +12362,126 @@
         "createdAt": "2026-12-22T22:06:13.595Z",
         "updatedAt": "2026-12-22T22:06:13.595Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140562,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.31055555555555,
+          26.16027777777778
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · جنوب خلیج فارس",
+        "description": "گزارشی با تأخیر از وقوع یک حادثه در خلیج عربی دریافت شده است. ناخدای یک نفت‌کش حامل گاز طبیعی مایع (LNG) گزارش داده است که مورد اصابت یک پرتابه ناشناس قرار گرفته است. همه خدمه سالم و در دسترس هستند و ارزیابی خسارات در حال انجام است. در حال حاضر هیچ گزارشی از پیامدهای زیست‌محیطی ارسال نشده است.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1798027500,
+        "area": "جنوب خلیج فارس",
+        "flags": "گزارش با تأخیر",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Southern Persian Gulf",
+        "flags:en": "Delayed report",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "جنوب الخليج الفارسي",
+        "flags:ar": "بلاغ متأخر",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "דרום המפרץ הפרסי",
+        "flags:he": "דיווח מאוחר",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Basra Körfezi'nin güneyi",
+        "flags:tr": "Gecikmeli bildirim",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "باشووری کەنداوی فارس",
+        "flags:ckb": "ڕاپۆرتی دواکەوتوو",
+        "name:en": "Maritime Report · Attack · Southern Persian Gulf",
+        "description:en": "A delayed report has been received regarding an incident in the Arabian Gulf. The captain of a liquefied natural gas (LNG) tanker has reported being struck by an unknown projectile. All crew members are safe and accounted for, and damage assessments are underway. Currently, no reports of environmental consequences have been submitted.",
+        "name:ar": "تقرير بحري · هجوم · جنوب الخليج العربي",
+        "description:ar": "تم استلام تقرير متأخر عن وقوع حادث في الخليج العربي. أفاد قبطان ناقلة نفط تحمل الغاز الطبيعي المسال (LNG) بأنها تعرضت لإصابة بمقذوف مجهول الهوية. جميع أفراد الطاقم بخير وآمنون، وجاري تقييم الأضرار. لم يتم إرسال أي تقارير عن أضرار بيئية في الوقت الحالي.",
+        "name:he": "דיווח ימי · תקיפה · דרום המפרץ הפרסי",
+        "description:he": "דיווח באיחור התקבל על אירוע במפרץ הערבי. רב-חובל של מכלית גז טבעי נוזלי (LNG) דיווח כי הספינה נפגעה מקציע לא מזוהה. כל אנשי הצוות בריאים ושלמים ונמצאים במקום, והערכת הנזקים בעיצומה. כרגע לא נמסרו דיווחים על השלכות סביבתיות.",
+        "name:tr": "Deniz Raporu · Saldırı · Basra Körfezi'nin Güneyi",
+        "description:tr": "Arap Körfezi'nde bir olayın meydana geldiğine dair gecikmeli bir rapor alınmıştır. Sıvılaştırılmış doğal gaz (LNG) taşıyan bir tanker kaptanı, bilinmeyen bir mermi isabetine uğradığını bildirmiştir. Bütün mürettebat sağ salimdir ve ulaşılabilirdir, hasar tespiti sürmektedir. Şu an için çevresel etkilere dair herhangi bir rapor gönderilmemiştir.",
+        "name:ckb": "ڕاپۆرتی دەریایی · هێرش · باشووری گەروی عەرەبی",
+        "description:ckb": "ڕاپۆرتێک بە دواکەوتنەوە لە ڕوودانی رووداوێک لە گەروی عەرەبی پێگەیشتووە. کاپتنی نەوتکێشێک کە هەڵگری غازی سروشتی شل (LNG) بووە، ڕاگەیاندووە کە کەوتووەتە بەر پەلاماری پڕۆژیلێکی نەناسراو. تەواوی ستافەکە تەندروستن و لەبەردەستدان و هەڵسەنگاندنی زیانەکان لەبەردەوامیدایە. لە ئێستادا هیچ ڕاپۆرتێک لەسەر دەرئەنجامە ژینگەیییەکان نەنێردراوە.",
+        "id": "Mzc6bWFyLTI2NQ",
+        "publicId": "Mzc6bWFyLTI2NQ",
+        "sourceId": "mar-265",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-23T12:33:44.643Z",
+        "updatedAt": "2026-12-23T12:33:44.643Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140594,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.86666666666667,
+          29.6
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · شمال خلیج فارس",
+        "description": "گزارشی از یک حادثه در جنوب بصره، عراق دریافت شده است. مسئول امنیت شرکت کشترانی (CSO) گزارش می‌دهد که نفت‌کش مورد اصابت یک پرتابه ناشناس قرار گرفته است. همه خدمه سالم و در دسترس هستند، شناور دچار خسارت جزئی شده و همچنان عملیاتی است و در حال حاضر هیچ گزارشی از آسیب محیط زیستی مخابره نشده است.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1798042920,
+        "area": "شمال خلیج فارس",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Northern Persian Gulf",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "شمال الخليج الفارسي",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "צפון המפרץ הפרסי",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Basra Körfezi'nin kuzeyi",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "باکووری کەنداوی فارس",
+        "name:en": "Maritime Report · Attack · Northern Persian Gulf",
+        "description:en": "A report of an incident has been received south of Basra, Iraq. The Company Security Officer (CSO) reports that the oil tanker was struck by an unknown projectile. All crew members are safe and accounted for, the vessel has sustained minor damage and remains operational, and currently no reports of environmental damage have been transmitted.",
+        "name:ar": "تقرير بحري · هجوم · شمال الخليج العربي",
+        "description:ar": "تم تلقي تقرير عن حادث جنوب البصرة، العراق. أفاد مسؤول الأمن في شركة الملاحة البحرية (CSO) بأن ناقلة النفط تعرضت لإصابة بمقذوف مجهول. جميع أفراد الطاقم بخير وآمنون، وتعرضت السفينة لأضرار طفيفة وما زالت قيد التشغيل، ولم يُبلغ عن وقوع أي أضرار بيئية حتى الآن.",
+        "name:he": "דיווח ימי · תקיפה · צפון המפרץ הפרסי",
+        "description:he": "התקבל דיווח על אירוע מדרום לבצרה, עיראק. קצין ביטחון החברה (CSO) מדווח כי מכלית נפט נפגעה מקציע לא מזוהה. כל אנשי הצוות בריאים ושלמים, לכלי השיט נגרם נזק קל והוא נותר מבצעי, וכרגע לא דווח על נזק סביבתי.",
+        "name:tr": "Deniz Raporu · Saldırı · Kuzey Basra Körfezi",
+        "description:tr": "Irak'ın Basra kentinin güneyinde bir olay meydana geldiği bildirilmiştir. Denizcilik şirketi güvenlik görevlisi (CSO), bir petrol tankerinin kimliği belirsiz bir mühimmat isabeti aldığını bildiriyor. Tüm mürettebatın durumu iyi ve ulaşılabilirdir, gemide hafif hasar meydana gelmiştir ve halen faal durumdadır; şu ana kadar herhangi bir çevre zararı rapor edilmemiştir.",
+        "name:ckb": "ڕاپۆرتی دەریایی · هێرش · باکووری کەنداوی فارس",
+        "description:ckb": "ڕاپۆرتێک لە بارەی ڕووداوێک لە باشووری بەسڕە، عێراق وەرگیراوە. بەرپرسی ئاسایشی کۆمپانیای کەشتیوانی (CSO) ڕاپۆرت دەکات کە نەوتکێشەکە تووشی پێدادانی مووشەکێکی نەناسراو بووە. هەموو ستافەکە سەلامەتن و لەبەردەستدان، کەشتییەکە زیانی کەمی پێ گەیشتووە و هێشتا کارایە و تا ئێستا هیچ ڕاپۆرتێک لە بارەی زیانی ژینگەییەوە نەگەیەنراوە.",
+        "id": "Mzc6bWFyLTI2Ng",
+        "publicId": "Mzc6bWFyLTI2Ng",
+        "sourceId": "mar-266",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-23T16:32:43.716Z",
+        "updatedAt": "2026-12-23T16:32:43.716Z"
+      }
     }
   ],
   "metadata": {
-    "total": 207,
+    "total": 209,
     "layerId": 37,
     "clustered": false,
     "simplified": false
