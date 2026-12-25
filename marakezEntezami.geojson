@@ -236619,49 +236619,6 @@
     },
     {
       "type": "Feature",
-      "id": 90023,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          45.0442455,
-          37.5667164
-        ]
-      },
-      "properties": {
-        "id": "Mzo2ODgxOA",
-        "city": "ارومیه",
-        "osm_id": "",
-        "name:fa": "کلانتری 16",
-        "province": "استان آذربایجان غربی",
-        "name:en": "Police Station 16",
-        "city:en": "Urmia",
-        "province:en": "West Azerbaijan",
-        "name:ar": "مركز شرطة 16",
-        "city:ar": "أورومية",
-        "province:ar": "أذربيجان الغربية",
-        "name:he": "תחנת משטרה 16",
-        "city:he": "אורמיה",
-        "province:he": "אזרבייג'ן המערבית",
-        "name:tr": "16 Polis Karakolu",
-        "city:tr": "Urmiye",
-        "province:tr": "Batı Azerbaycan",
-        "name:ckb": "بنکەی پۆلیسی 16",
-        "city:ckb": "ورمێ",
-        "province:ckb": "ئازەربایجانی ڕۆژاوا",
-        "publicId": "Mzo2ODgxOA",
-        "sourceId": "68818",
-        "layerId": 3,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": null,
-        "createdAt": "2026-03-13T04:41:08.310Z",
-        "updatedAt": "2026-03-13T04:41:08.310Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 90024,
       "geometry": {
         "type": "Point",
@@ -266762,6 +266719,74 @@
         "expirationDate": null,
         "createdAt": "2026-12-14T01:22:32.518Z",
         "updatedAt": "2026-12-14T01:22:32.518Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140715,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.608269785873574,
+              32.68400010006417
+            ],
+            [
+              51.608365643782264,
+              32.68401808514507
+            ],
+            [
+              51.60836391141004,
+              32.68396996289296
+            ],
+            [
+              51.60835236226424,
+              32.68395732472176
+            ],
+            [
+              51.60827902519088,
+              32.68393447879181
+            ],
+            [
+              51.608269785873574,
+              32.68400010006417
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "ایستگاه شماره ۲ ‍پلیس",
+        "description": "",
+        "date": "",
+        "city": "اصفهان",
+        "province": "استان اصفهان",
+        "name:en": "Police Station No. 2",
+        "city:en": "Isfahan",
+        "province:en": "Isfahan",
+        "name:ar": "مركز الشرطة رقم 2",
+        "city:ar": "أصفهان",
+        "province:ar": "أصفهان",
+        "name:he": "תחנת משטרה מס' 2",
+        "city:he": "אספהאן",
+        "province:he": "אספהאן",
+        "name:tr": "Polis İstasyonu No. 2",
+        "city:tr": "İsfahan",
+        "province:tr": "İsfahan",
+        "name:ckb": "وێستگەی ژماره‌ ٢ی پۆلیس",
+        "city:ckb": "ئیسفەهان",
+        "province:ckb": "ئەسفەھان",
+        "id": "Mzo2M2ZhNzJhOTI0ODU",
+        "publicId": "Mzo2M2ZhNzJhOTI0ODU",
+        "sourceId": "63fa72a92485",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-24T20:30:10.846Z",
+        "updatedAt": "2026-12-24T20:30:10.846Z"
       }
     }
   ],

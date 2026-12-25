@@ -11684,10 +11684,60 @@
         "createdAt": "2026-12-06T06:55:23.622Z",
         "updatedAt": "2026-12-06T06:55:23.622Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140667,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.87104707956314,
+          35.857658112365215
+        ]
+      },
+      "properties": {
+        "name:fa": "پدافند هوایی کمالشهر کرج",
+        "unofficial_name:fa": "",
+        "description": "شلیک گلوله‌های پدافند هوایی از این منطقه در جریان جنگ‌های ۱۲ روزه و ۴۰ روزه.",
+        "date": 1797691691,
+        "city": "کمال شهر",
+        "province": "استان البرز",
+        "name:en": "Kamalshahr Air Defense, Karaj",
+        "description:en": "Firing of air defense bullets from this area during the 12-day and 40-day wars.",
+        "city:en": "Kamal Shahr",
+        "province:en": "Alborz",
+        "name:ar": "الدفاع الجوي في كمالشهر كرج",
+        "description:ar": "إطلاق قذائف الدفاع الجوي من هذه المنطقة خلال حرب الـ 12 يوماً وحرب الـ 40 يوماً.",
+        "city:ar": "كمالشهر",
+        "province:ar": "ألبرز",
+        "name:he": "הגנה אווירית כמאלשהר כרג'",
+        "description:he": "ירי פגזי הגנה אווירית מאזור זה במהלך מלחמות 12 הימים ו-40 הימים.",
+        "city:he": "כמאל שהר",
+        "province:he": "אלבורז",
+        "name:tr": "Kereç Kemalşehir Hava Savunması",
+        "description:tr": "12 günlük ve 40 günlük savaşlar sırasında bu bölgeden hava savunma mermilerinin ateşlenmesi.",
+        "city:tr": "Kemalşehir",
+        "province:tr": "Elburz",
+        "name:ckb": "پەداڤندی ئاسمانیی کەمالشاری کرماشان",
+        "description:ckb": "تەقەکردن بە گوللەکانی پەداڤندی ئاسمانی لەم ناوچەیەدا لە ڕەوتی شەڕەکانی ١٢ ڕۆژە و ٤٠ ڕۆژە.",
+        "city:ckb": "کەمالشار",
+        "province:ckb": "ئەلبورز",
+        "id": "ODpiNjVhNTRhOGE3MzE",
+        "publicId": "ODpiNjVhNTRhOGE3MzE",
+        "sourceId": "b65a54a8a731",
+        "layerId": 8,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-24T05:47:46.077Z",
+        "updatedAt": "2026-12-24T05:47:46.077Z"
+      }
     }
   ],
   "metadata": {
-    "total": 147,
+    "total": 148,
     "layerId": 8,
     "clustered": false,
     "simplified": false

@@ -15451,10 +15451,60 @@
         "createdAt": "2026-12-16T00:59:05.116Z",
         "updatedAt": "2026-12-16T00:59:05.116Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140710,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.95304489135742,
+          35.8236040364735
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "کرج",
+        "province": "استان البرز",
+        "date": 1798143099,
+        "description": "ایست‌بازرسی اطلاعات و بسیج در بلوار سرداران، گلشهر ویلا، کرج",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "Intelligence and Basij checkpoint on Sardarvaran Boulevard, Golshehr Villa, Karaj",
+        "city:en": "Karaj",
+        "province:en": "Alborz",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "نقطة تفتيش تابعة للاستخبارات والبسيج في شارع سرداران، جولهشر فيلا، كرج",
+        "city:ar": "كرج",
+        "province:ar": "ألبرز",
+        "name:he": "מחסום בדיקה",
+        "description:he": "מחסום בדיקה של המודיעין והבסיג' בשדרות סרדאראן, גולשהר וילה, כרג'",
+        "city:he": "כרג'",
+        "province:he": "אלבורז",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Karaj, Golshehr Vila, Serdaran Bulvarı'nda İstihbarat ve Besic kontrol noktası",
+        "city:tr": "Karaj",
+        "province:tr": "Elburz",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "خاڵی پشکنینی ئاتڵاعاتی و بەسیج لە بولاری سەرداران، گوڵشەهر ڤیلا، کرماشان",
+        "city:ckb": "کرج",
+        "province:ckb": "ئەلبورز",
+        "id": "Mzk6ZTYxMzhlYjQ3ZGE0",
+        "publicId": "Mzk6ZTYxMzhlYjQ3ZGE0",
+        "sourceId": "e6138eb47da4",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-24T20:23:09.639Z",
+        "updatedAt": "2026-12-24T20:23:09.639Z"
+      }
     }
   ],
   "metadata": {
-    "total": 317,
+    "total": 318,
     "layerId": 39,
     "clustered": false,
     "simplified": false

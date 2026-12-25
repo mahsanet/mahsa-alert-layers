@@ -257721,10 +257721,108 @@
         "createdAt": "2026-12-22T04:47:22.633Z",
         "updatedAt": "2026-12-22T04:47:22.633Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140664,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.62744513526559,
+          36.316849534832954
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد موسی ابن جعفر مشهد",
+        "description": "مسجد موسی ابن جعفر",
+        "date": 1798073501,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Musa ibn Ja'far Mosque, Mashhad",
+        "description:en": "Musa ibn Ja'far Mosque",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "مسجد موسى بن جعفر مشهد",
+        "description:ar": "مسجد موسى بن جعفر",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מסגד מוסא אבן ג'עפר משהד",
+        "description:he": "מסגד מוסא אבן ג'עפר",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Meşhed Musa bin Cafer Camii",
+        "description:tr": "Musa bin Cafer Camii",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "مزگەوتی موسای کوڕی جەعفەر لە مەشهد",
+        "description:ckb": "مزگەوتی موسای کوڕی جەعفەر",
+        "city:ckb": "مەشهد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDoyYWFiYTIxNTcxNmI",
+        "publicId": "NDoyYWFiYTIxNTcxNmI",
+        "sourceId": "2aaba215716b",
+        "layerId": 4,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-24T05:45:07.679Z",
+        "updatedAt": "2026-12-24T05:45:12.577Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140666,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.52187908813357,
+          36.317011759817234
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد و حسینیه ثارالله مشهد",
+        "description": "مسجد و حسینیه ثارالله، مرکز فعالیت‌های فرهنگی و سرکوب",
+        "date": 1798073118,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Tharallah Mosque and Hosseinieh of Mashhad",
+        "description:en": "Tharallah Mosque and Hosseinieh, center for cultural activities and repression",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "مسجد وحسينية ثار الله في مشهد",
+        "description:ar": "مسجد وحسينية ثار الله، مركز للأنشطة الثقافية والقمع",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מסגד וחוסייניה סארולאה משהד",
+        "description:he": "מסגד וחוסייניה סארולאה, מרכז לפעילויות תרבות ודיכוי",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Meşhed Sarallah Mescidi ve Hüseyniyesi",
+        "description:tr": "Sarallah Mescidi ve Hüseyniyesi, kültürel faaliyetlerin ve baskının merkezi",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "مەسجید و حسێنیەی سەارەڵای مەشهەد",
+        "description:ckb": "مەسجید و حسێنیەی سەارەڵا، ناوەندی چالاکییە فەرهەنگییەکان و سەرکوت",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDo0OTRjZGIzY2ZiZTA",
+        "publicId": "NDo0OTRjZGIzY2ZiZTA",
+        "sourceId": "494cdb3cfbe0",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-24T05:46:36.270Z",
+        "updatedAt": "2026-12-24T05:46:36.270Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5903,
+    "total": 5905,
     "layerId": 4,
     "clustered": false,
     "simplified": false

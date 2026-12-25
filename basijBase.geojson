@@ -109005,10 +109005,60 @@
         "createdAt": "2026-12-23T18:35:12.186Z",
         "updatedAt": "2026-12-23T18:35:19.266Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140720,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.64119866490364,
+          36.3196033966117
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج میدان بار نوغان",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج میدان بار نوغان در مرکز میدان بار",
+        "date": 1798072217,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Noghan Fruit and Vegetable Market Basij Base",
+        "description:en": "The Noghan Fruit and Vegetable Market Basij Resistance Base located in the center of the fruit and vegetable market",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة التعبئة (البسيج) في سوق سوق نوغان للخرضاوات",
+        "description:ar": "قاعدة المقاومة للتعبئة (البسيج) في سوق نوغان للخرضاوات وتقع في مركز سوق الخرضاوات",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס בסיג' מיידאן באר נוע'אן",
+        "description:he": "בסיס התנגדות בסיג' מיידאן באר נוע'אן במרכז מיידאן באר",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Noghan Meydan-e Bar Besyç Üssü",
+        "description:tr": "Meydan-e Bar'ın merkezindeki Noghan Meydan-e Bar Besyç Direniş Üssü",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی بسیجی مەیدانی بار نوغان",
+        "description:ckb": "بنکەی بەرگریی بسیجی مەیدانی بار نوغان لە ناوەندی مەیدانی باردا",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTo3NjVhZTQ1NmJjY2I",
+        "publicId": "MTo3NjVhZTQ1NmJjY2I",
+        "sourceId": "765ae456bccb",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-24T22:07:03.081Z",
+        "updatedAt": "2026-12-24T22:07:03.081Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2440,
+    "total": 2441,
     "layerId": 1,
     "clustered": false,
     "simplified": false
