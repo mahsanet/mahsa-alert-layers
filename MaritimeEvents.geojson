@@ -12649,10 +12649,71 @@
         "createdAt": "2026-12-24T18:03:40.397Z",
         "updatedAt": "2026-12-24T18:03:40.397Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140744,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.755,
+          27.436944444444446
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · شمال خلیج فارس",
+        "description": "گزارشی از وقوع یک حادثه در ۶۶ مایل دریایی در شمال شرقی الجبیل، عربستان سعودی دریافت شده است. یک طرف ثالث گزارش داده است که یک نفتکش مورد اصابت یک پرتابه ناشناس قرار گرفته و باعث بروز آتش‌سوزی شده است که این آتش‌سوزی خاموش شده و همه خدمه در سلامت هستند. هیچ‌گونه پیامد زیست‌محیطی گزارش نشده است.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1798210680,
+        "area": "شمال خلیج فارس",
+        "flags": "آتش‌سوزی",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Northern Persian Gulf",
+        "flags:en": "Fire",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "شمال الخليج الفارسي",
+        "flags:ar": "حريق",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "צפון המפרץ הפרסי",
+        "flags:he": "שריפה",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Basra Körfezi'nin kuzeyi",
+        "flags:tr": "Yangın",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "باکووری کەنداوی فارس",
+        "flags:ckb": "ئاگر",
+        "name:en": "Maritime Report · Attack · Northern Persian Gulf",
+        "description:en": "A report has been received regarding an incident 66 nautical miles northeast of Al Jubail, Saudi Arabia. A third party has reported that an oil tanker was struck by an unknown projectile, causing a fire which has been extinguished, and all crew members are safe. No environmental consequences have been reported.",
+        "name:ar": "تقرير بحري · هجوم · شمال الخليج العربي",
+        "description:ar": "ورد تقرير عن وقوع حادث على بعد 66 ميلا بحريا شمال شرق الجبيل، المملكة العربية السعودية. أفاد طرف ثالث بأن ناقلة نفط تعرضت لإصابة بلمقذوف مجهول مما أدى إلى اندلاع حريق تم إخماده، وجميع أفراد الطاقم بخير. لم يتم الإبلاغ عن أي تداعيات بيئية.",
+        "name:he": "דיווח ימי · תקיפה · צפון המפרץ הפרסי",
+        "description:he": "התקבל דיווח על אירוע במרחק 66 מיל ימי מצפון-מזרח לאל-ג'ובייל, ערב הסעודית. צד שלישי דיווח כי מכלית נפט נפגעה מקציע לא מזוהה ונגרמה שריפה. השריפה כובתה וכל אנשי הצוות בריאים ושלמים. לא דווח על השלכות סביבתיות כלשהן.",
+        "name:tr": "Deniz Raporu · Saldırı · Kuzey Basra Körfezi",
+        "description:tr": "Suudi Arabistan'ın El-Cübeyr kentinin 66 deniz mili kuzeydoğusunda bir olayın meydana geldiği bilgisi alınmıştır. Üçüncü bir taraf, bir petrol tankerinin kimliği belirsiz bir merminin isabetine uğradığını ve yangına yol açtığını, bu yangının söndürüldüğünü ve tüm mürettebatın sağlık durumunun iyi olduğunu bildirmiştir. Herhangi bir çevresel etki bildirilmemiştir.",
+        "name:ckb": "ڕاپۆڕتی دەریایی · هێرش · باکووری کەنداوی فارس",
+        "description:ckb": "ڕاپۆرتێک لەسەر ڕوودانی رووداوێک لە ٦۶ مایڵی دەریایی لە باکووری ڕۆژهەڵاتی ئەلجوبەیل، عەرەبستانی سعوودی وەرگیراوە. لایەنێکی سێیەم ڕاپۆرت کردووە کە نەوتکێشێک کەوتووەتە بەر پەلاماری پڕۆژەیەکەی نەناسراو و بووەتە هۆی دروستبوونی ئاگرکەوتنەوە کە ئەم ئاگرە کوژاوەتەوە و هەموو ستافەکە لە تەندروستیدان. هیچ پاشئاوەژوویەکی ژینگەیی ڕاپۆرت نەکراوە.",
+        "id": "Mzc6bWFyLTI3MA",
+        "publicId": "Mzc6bWFyLTI3MA",
+        "sourceId": "mar-270",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-25T15:33:42.820Z",
+        "updatedAt": "2026-12-25T15:33:42.820Z"
+      }
     }
   ],
   "metadata": {
-    "total": 212,
+    "total": 213,
     "layerId": 37,
     "clustered": false,
     "simplified": false

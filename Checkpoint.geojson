@@ -15501,10 +15501,60 @@
         "createdAt": "2026-12-24T20:23:09.639Z",
         "updatedAt": "2026-12-24T20:23:09.639Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140766,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.54855677857995,
+          34.10582880059813
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "اسلام آباد غرب",
+        "province": "استان کرمانشاه",
+        "date": 1798190000,
+        "description": "ایست بازرسی بسیج",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "Basij checkpoint",
+        "city:en": "Eslamabad-e Gharb",
+        "province:en": "Kermanshah",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "نقطة تفتيش التابعة للبسيج",
+        "city:ar": "إسلام أباد غرب",
+        "province:ar": "كرمانشاه",
+        "name:he": "מחסום בדיקה",
+        "description:he": "מחסום בדיקה של הבסיג'",
+        "city:he": "אסלאמאבאד-א-גרב",
+        "province:he": "כרמאנשאה",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Besic kontrol noktası",
+        "city:tr": "İslamabad-e Garb",
+        "province:tr": "Kirmanşah",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "خاڵی پشکنینی بەسیج",
+        "city:ckb": "اسلاماوازی ئاوا",
+        "province:ckb": "کرماشان",
+        "id": "Mzk6YjUzODYzYTI4YWE3",
+        "publicId": "Mzk6YjUzODYzYTI4YWE3",
+        "sourceId": "b53863a28aa7",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-25T19:09:37.318Z",
+        "updatedAt": "2026-12-25T19:09:37.318Z"
+      }
     }
   ],
   "metadata": {
-    "total": 318,
+    "total": 319,
     "layerId": 39,
     "clustered": false,
     "simplified": false

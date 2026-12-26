@@ -15440,12 +15440,14 @@
             "image": "photos/photo_465@21-01-2026_15-31-21.jpg",
             "rtn_id": "470",
             "name:fa": "حسین فرهی",
-            "sources": "https://t.me/RememberTheirNames/506",
+            "sources": "https://t.me/RememberTheirNames/506 https://dey1404.org/person.html?id=iv-4369",
             "name:en": "Hossein Farhi",
             "name:he": "חוסיין פרהי",
             "name:tr": "Hüseyin Farehi",
             "name:ckb": "حوسێن فەرهی",
-            "name:ar": "حسين فرهي"
+            "name:ar": "حسين فرهي",
+            "age": 30,
+            "gender": "m"
           },
           {
             "date": "1767889800",
@@ -25264,7 +25266,8 @@
             "name:ar": "خدايار (علي) باقري كحيش",
             "name:he": "ח'ודאיאר (עלי) באקרי כהיש",
             "name:tr": "Hodayar (Ali) Bagheri Kehiş",
-            "name:ckb": "خودایار (عەلی) باقری کەهیش"
+            "name:ckb": "خودایار (عەلی) باقری کەهیش",
+            "image": "photos/photo_1798192607530_6442f8fe.jpg"
           },
           {
             "name:fa": "محمدرضا عسکری",
@@ -26808,7 +26811,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.911Z",
-        "updatedAt": "2026-12-24T18:55:45.068Z"
+        "updatedAt": "2026-12-25T09:56:48.530Z"
       }
     },
     {
@@ -27280,7 +27283,7 @@
             "image": "photos/photo_1286@26-01-2026_19-28-43.jpg",
             "rtn_id": "1298",
             "name:fa": "احسان‌الله (احسان) زال‌نژاد",
-            "sources": "https://t.me/RememberTheirNames/1366 https://dey1404.org/person.html?id=ihrngo-1-1124",
+            "sources": "https://t.me/RememberTheirNames/1366",
             "name:en": "Ehsanollah (Ehsan) Zalnejad",
             "name:ar": "إحسان الله (إحسان) زال نجاد",
             "name:he": "אחסאן-אללה (אחסאן) זאל-נז'אד",
@@ -27435,7 +27438,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.915Z",
-        "updatedAt": "2026-12-18T23:00:46.878Z"
+        "updatedAt": "2026-12-25T14:57:17.705Z"
       }
     },
     {
@@ -34437,7 +34440,7 @@
       "properties": {
         "id": "MTY6MTAyNTk",
         "city": "شهر کرد",
-        "count": 10,
+        "count": 9,
         "people": [
           {
             "date": "1767889800",
@@ -34544,18 +34547,6 @@
             "cause": "executed"
           },
           {
-            "name:fa": "علیرضا احمدی",
-            "sources": "https://dey1404.org/person.html?id=iv-4392",
-            "date": "1767889800",
-            "age": 30,
-            "gender": "m",
-            "name:en": "Alireza Ahmadi",
-            "name:ar": "عليرضا احمدي",
-            "name:he": "עלירזא אחמדי",
-            "name:tr": "Alireza Ahmadi",
-            "name:ckb": "عەلیڕەزا ئەحمەدی"
-          },
-          {
             "name:fa": "علی پیشکار",
             "sources": "https://dey1404.org/person.html?id=manoto-2436",
             "date": "1767889800",
@@ -34589,7 +34580,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.941Z",
-        "updatedAt": "2026-12-18T23:24:15.132Z"
+        "updatedAt": "2026-12-25T06:56:34.887Z"
       }
     },
     {
@@ -34919,7 +34910,7 @@
       "properties": {
         "id": "MTY6MTAyNjE",
         "city": "شهریار",
-        "count": 55,
+        "count": 56,
         "people": [
           {
             "date": "1767889800",
@@ -35627,6 +35618,18 @@
             "name:he": "נעים ארזקי זנוז",
             "name:tr": "Naim Arzıki Zenuz",
             "name:ckb": "نەعیم ئەرزقی زەنوز"
+          },
+          {
+            "name:fa": "شهاب میرقوامی",
+            "rtn_id": "3402",
+            "sources": "https://t.me/RememberTheirNames/3638",
+            "date": "1767889800",
+            "image": "photos/photo_1798196213310_a1e7d5be.jpg",
+            "name:en": "Shahab Mirghavami",
+            "name:ar": "شهاب ميرقوامي",
+            "name:he": "שהאב מירקוואמי",
+            "name:tr": "Şehab Mirkuvami",
+            "name:ckb": "شەهاب میرقوامی"
           }
         ],
         "city:en": "Shahriar",
@@ -35636,7 +35639,7 @@
         "province:ar": "طهران",
         "city:tr": "Şehriyar",
         "province:tr": "Tahran",
-        "city:ckb": "شاریاڕ",
+        "city:ckb": "شارریار",
         "province:ckb": "تاران",
         "city:he": "שהריאר",
         "province:he": "טהראן",
@@ -35649,7 +35652,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.942Z",
-        "updatedAt": "2026-12-23T14:46:31.524Z"
+        "updatedAt": "2026-12-25T10:56:54.348Z"
       }
     },
     {
@@ -38220,7 +38223,8 @@
             "name:ar": "مهراد حيدري",
             "name:he": "מהראד חידרי",
             "name:tr": "Mehrad Haydari",
-            "name:ckb": "مێهراد حەیدەری"
+            "name:ckb": "مێهراد حەیدەری",
+            "image": "photos/photo_1798199820717_8a84bb33.jpg"
           },
           {
             "name:fa": "فائزه محمدی",
@@ -38334,7 +38338,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.945Z",
-        "updatedAt": "2026-12-23T14:46:35.862Z"
+        "updatedAt": "2026-12-25T11:57:02.115Z"
       }
     },
     {
@@ -38401,7 +38405,7 @@
       "properties": {
         "id": "MTY6MTAyNzA",
         "city": "فلاورجان",
-        "count": 9,
+        "count": 8,
         "people": [
           {
             "date": "1767889800",
@@ -38492,18 +38496,6 @@
             "gender": "m"
           },
           {
-            "name:fa": "علی یزدانی",
-            "sources": "https://dey1404.org/person.html?id=iv-1627",
-            "date": "1767889800",
-            "age": 19,
-            "gender": "m",
-            "name:en": "Ali Yazdani",
-            "name:ar": "علي يزداني",
-            "name:he": "עלי יזדאני",
-            "name:tr": "Ali Yezdani",
-            "name:ckb": "عەلی یەزدانی"
-          },
-          {
             "name:fa": "ابوالفضل رجایی اشترجانی",
             "sources": "https://dey1404.org/person.html?id=iv-2884",
             "date": "1767889800",
@@ -38537,7 +38529,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.947Z",
-        "updatedAt": "2026-12-18T23:12:51.026Z"
+        "updatedAt": "2026-12-25T06:56:34.742Z"
       }
     },
     {
@@ -50144,12 +50136,14 @@
             "image": "photos/photo_244@19-01-2026_21-58-47.jpg",
             "rtn_id": "249",
             "name:fa": "اشکان تراب‌زاده خراسانی",
-            "sources": "https://t.me/RememberTheirNames/280",
+            "sources": "https://t.me/RememberTheirNames/280 https://dey1404.org/person.html?id=manoto-2075",
             "name:ckb": "ئاشکان تراب‌زادە خولاسانی",
             "name:en": "Ashkan Torabzadeh Khorasani",
             "name:tr": "Eşkan Torabzade Horasani",
             "name:ar": "اشكان تراب زاده خراساني",
-            "name:he": "אשכאן טוראבזאדה ח'וראסאני"
+            "name:he": "אשכאן טוראבזאדה ח'וראסאני",
+            "age": 41,
+            "gender": "m"
           },
           {
             "date": "1767976200",
@@ -53852,12 +53846,14 @@
             "image": "photos/photo_3203@12-06-2026_09-42-04.jpg",
             "rtn_id": "3216",
             "name:fa": "محمود استخری",
-            "sources": "https://t.me/RememberTheirNames/3435",
+            "sources": "https://t.me/RememberTheirNames/3435 https://dey1404.org/person.html?id=manoto-2066",
             "name:ckb": "محموود ئەستەخری",
             "name:en": "Mahmoud Estakhri",
             "name:tr": "Mahmud İstahri",
             "name:ar": "محمود استخري",
-            "name:he": "מחמוד אסתח'רי"
+            "name:he": "מחמוד אסתח'רי",
+            "age": 41,
+            "gender": "m"
           },
           {
             "date": "1767976200",
@@ -55163,7 +55159,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.967Z",
-        "updatedAt": "2026-12-24T19:55:50.914Z"
+        "updatedAt": "2026-12-25T09:56:48.745Z"
       }
     },
     {
