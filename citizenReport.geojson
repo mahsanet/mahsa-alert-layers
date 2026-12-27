@@ -18292,10 +18292,60 @@
         "createdAt": "2026-12-21T07:14:41.617Z",
         "updatedAt": "2026-12-21T07:14:41.617Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140875,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.14347653463483,
+          35.61190819787166
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش صدای جنگنده",
+        "city": "شهرستان شهریار",
+        "province": "استان تهران",
+        "date": 1798318781,
+        "description": "گزارش شنیده شدن صدای جنگنده در حدود ساعت ۱۱:۱۵ شب در باغستان شهریار",
+        "sources": "",
+        "name:en": "Report of Fighter Jet Sound",
+        "description:en": "Report of the sound of a fighter jet being heard at around 11:15 PM in Baghestan, Shahriar.",
+        "city:en": "Shahriar",
+        "province:en": "Tehran",
+        "name:ar": "تقرير عن سماع صوت طائرة مقاتلة",
+        "description:ar": "تقرير عن سماع صوت طائرة مقاتلة في حدود الساعة 11:15 مساء في باغستان شهريار",
+        "city:ar": "مقاطعة شهريار",
+        "province:ar": "طهران",
+        "name:he": "דיווח על קול מטוס קרב",
+        "description:he": "דיווח על שמיעת קול מטוס קרב בסביבות השעה 23:15 בלילה בבאעֶ'סטאן שהריאר",
+        "city:he": "מחוז שהריאר",
+        "province:he": "טהראן",
+        "name:tr": "Savaş Uçağı Sesi Raporu",
+        "description:tr": "Bağistan Şehriyar'da gece saat 11:15 sularında savaş uçağı sesi duyulduğuna dair rapor",
+        "city:tr": "Şehriyar",
+        "province:tr": "Tahran",
+        "name:ckb": "ڕاپۆرتی دەنگی فڕۆکەی جەنگی",
+        "description:ckb": "ڕاپۆرتی بیستنی دەنگی فڕۆکەی جەنگی لە دەوروبەری سەعات ۱۱:۱۵ـی شەو لە باخستانی شهریار",
+        "city:ckb": "شهریار",
+        "province:ckb": "تاران",
+        "id": "MzY6ODBhOTgyOTY2ZGMy",
+        "publicId": "MzY6ODBhOTgyOTY2ZGMy",
+        "sourceId": "80a982966dc2",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-26T21:00:43.626Z",
+        "updatedAt": "2026-12-26T21:00:43.626Z"
+      }
     }
   ],
   "metadata": {
-    "total": 375,
+    "total": 376,
     "layerId": 36,
     "clustered": false,
     "simplified": false

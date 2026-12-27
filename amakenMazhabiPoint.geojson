@@ -257819,10 +257819,108 @@
         "createdAt": "2026-12-24T05:46:36.270Z",
         "updatedAt": "2026-12-24T05:46:36.270Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140873,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.503843411803246,
+          36.397618858254845
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد و حسینیه امام سجاد",
+        "description": "مسجد و حسینیه امام سجاد واقع در کال زرکش",
+        "date": 1798164645,
+        "city": "شهرستان مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Imam Sajjad Mosque and Hosseinieh",
+        "description:en": "Imam Sajjad Mosque and Hosseinieh located in Kal Zarkesh",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "مسجد وحسينية الإمام السجاد",
+        "description:ar": "مسجد وحسينية الإمام السجاد الواقعة في كال زر كش",
+        "city:ar": "مقاطعة مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מסגד וחוסיינייה אימאם סג'אד",
+        "description:he": "מסגד וחוסיינייה אימאם סג'אד הממוקם בכאל זרכּש",
+        "city:he": "מחוז משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "İmam Seccad Mescidi ve Hüseyniyesi",
+        "description:tr": "Kal Zerkeş'te bulunan İmam Seccad Mescidi ve Hüseyniyesi",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "مەسجید و حوسەینیەی ئیمام سەجاد",
+        "description:ckb": "مەسجید و حوسەینیەی ئیمام سەجاد کە دەكەوێتە کال زەرکەش",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDo4Y2EwYTlmZDkyY2M",
+        "publicId": "NDo4Y2EwYTlmZDkyY2M",
+        "sourceId": "8ca0a9fd92cc",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-26T20:50:57.447Z",
+        "updatedAt": "2026-12-26T20:51:09.887Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140874,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.544534869492054,
+          36.38169854472349
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام حسین",
+        "description": "مسجد امام حسین",
+        "date": 1798164824,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Imam Hossein Mosque",
+        "description:en": "Imam Hossein Mosque",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "مسجد الإمام الحسين",
+        "description:ar": "مسجد الإمام الحسين",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מסגד אימאם חוסיין",
+        "description:he": "מסגד אימאם חוסיין",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "İmam Hüseyin Mescidi",
+        "description:tr": "İmam Hüseyin Mescidi",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "مزگەوتی ئیمام حوسێن",
+        "description:ckb": "مزگەوتی ئیمام حوسێن",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NDo2YTk4YWVlYjFmYWI",
+        "publicId": "NDo2YTk4YWVlYjFmYWI",
+        "sourceId": "6a98aeeb1fab",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-26T20:51:47.974Z",
+        "updatedAt": "2026-12-26T20:51:47.974Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5905,
+    "total": 5907,
     "layerId": 4,
     "clustered": false,
     "simplified": false

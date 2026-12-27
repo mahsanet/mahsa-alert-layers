@@ -27327,10 +27327,110 @@
         "createdAt": "2026-12-24T20:27:38.613Z",
         "updatedAt": "2026-12-24T20:27:38.613Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140848,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.40445111319423,
+          35.620256119013504
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع حامیان رژیم",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1798242759,
+        "description": "تجمع حامیان رژیم هر روز از ساعت 17:30 تا ساعت 19:30",
+        "sources": "",
+        "name:en": "Pro-regime rally",
+        "description:en": "Pro-regime rally every day from 17:30 to 19:30",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "تجمع مؤيدي النظام",
+        "description:ar": "تجمع مؤيدي النظام يوميا من الساعة 17:30 حتى الساعة 19:30",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "עצרת תומכי המשטר",
+        "description:he": "עצרת תומכי המשטר מדי יום משעה 17:30 עד שעה 19:30",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Rejim Yandaşlarının Toplantısı",
+        "description:tr": "Rejim yandaşlarının toplantısı her gün saat 17:30 ile 19:30 arasındadır",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆبوونەوەی لایەنگرانی رژێم",
+        "description:ckb": "کۆبوونەوەی لایەنگرانی رژێم هەموو ڕۆژێک لە کاتژمێر 17:30 تا کاتژمێر 19:30",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDA6YTY5MDMwM2JlNDNj",
+        "publicId": "NDA6YTY5MDMwM2JlNDNj",
+        "sourceId": "a690303be43c",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-26T17:41:51.586Z",
+        "updatedAt": "2026-12-26T17:41:51.586Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140868,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.390772853046656,
+          35.70096270822266
+        ]
+      },
+      "properties": {
+        "name:fa": "تجمع نیروهای حکومتی",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1798307610,
+        "description": "تجمع خودروهای دولتی و نیروهای مسلح",
+        "sources": "",
+        "name:en": "Gathering of government forces",
+        "description:en": "Gathering of government vehicles and armed forces",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "تجمع القوات الحكومية",
+        "description:ar": "تجمع للمركبات الحكومية والقوات المسلحة",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "התקהלות כוחות הממשל",
+        "description:he": "התקהלות של כלי רכב ממשלתיים וכוחות חמושים",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Hükümet güçlerinin toplanması",
+        "description:tr": "Kamu araçlarının ve silahlı kuvvetlerin toplanması",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "کۆبوونەوەی هێزە حکومییەکان",
+        "description:ckb": "کۆبوونەوەی ئۆتۆمبێلە دەوڵەتییەکان و هێزە چەکدارەکان",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDA6ZjI0N2FhYzEzNDhl",
+        "publicId": "NDA6ZjI0N2FhYzEzNDhl",
+        "sourceId": "f247aac1348e",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-26T20:46:01.841Z",
+        "updatedAt": "2026-12-26T20:46:01.841Z"
+      }
     }
   ],
   "metadata": {
-    "total": 556,
+    "total": 558,
     "layerId": 40,
     "clustered": false,
     "simplified": false
