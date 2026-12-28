@@ -257917,10 +257917,874 @@
         "createdAt": "2026-12-26T20:51:47.974Z",
         "updatedAt": "2026-12-26T20:51:47.974Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140886,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.81535444504328,
+              34.54688686136855
+            ],
+            [
+              50.81543534374785,
+              34.54697581343626
+            ],
+            [
+              50.81541138830639,
+              34.546991663067786
+            ],
+            [
+              50.81581355195658,
+              34.5474240108
+            ],
+            [
+              50.81689043368513,
+              34.546721624577785
+            ],
+            [
+              50.81690032796891,
+              34.54672958892459
+            ],
+            [
+              50.81691247095216,
+              34.54673218196761
+            ],
+            [
+              50.816923489584894,
+              34.54673088544611
+            ],
+            [
+              50.816934733086896,
+              34.5467184758819
+            ],
+            [
+              50.81698712781133,
+              34.546683099353174
+            ],
+            [
+              50.81646850208415,
+              34.54616544852608
+            ],
+            [
+              50.81644794562865,
+              34.546179462158506
+            ],
+            [
+              50.81644097465647,
+              34.54617798040991
+            ],
+            [
+              50.816408593368806,
+              34.5461837221863
+            ],
+            [
+              50.81639330220469,
+              34.54619279789608
+            ],
+            [
+              50.81638880480273,
+              34.54620520753869
+            ],
+            [
+              50.81631326673141,
+              34.54625308683694
+            ],
+            [
+              50.81535444504328,
+              34.54688686136855
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امیرالمومنین و مصلی نماز جمعه پردیسان",
+        "description": "",
+        "date": "",
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Amir al-Mo'menin Mosque and Pardisan Friday Prayer Mosalla",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:he": "מסג'ד אמיר אל-מאמנין ומוסאלא נמאז ג'ומעה פרדיסאן",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "Pardisan İmam Ali Mescidi ve Cuma Namazı Musallası",
+        "city:tr": "Pardisan",
+        "province:tr": "Kum",
+        "name:ckb": "مزگەوتی ئەمیرولموعمەنین و مصلی نوێژی جەمعەی پەردیسان",
+        "city:ckb": "پەردیسان",
+        "province:ckb": "قوم",
+        "name:ar": "مسجد أمير المؤمنين ومصلى صلاة الجمعة في برديسان",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "id": "NDoyMTBiNTc4YmJlMTE",
+        "publicId": "NDoyMTBiNTc4YmJlMTE",
+        "sourceId": "210b578bbe11",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:19:15.301Z",
+        "updatedAt": "2026-12-27T07:19:15.301Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140888,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.78748471498676,
+              34.562614971387504
+            ],
+            [
+              50.7876521199135,
+              34.562480083299135
+            ],
+            [
+              50.78749337386279,
+              34.56235886209929
+            ],
+            [
+              50.78732885522771,
+              34.56249077927903
+            ],
+            [
+              50.78748471498676,
+              34.562614971387504
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام حسین مجتبی",
+        "description": "",
+        "date": "",
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Imam Hossein Mojtaba Mosque",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:ar": "مسجد الإمام الحسن المجتبى",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "name:he": "מסג'ד אימאם חוסיין מוג'תבא",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "İmam Hüseyin Mücteba Mescidi",
+        "city:tr": "Pardisan",
+        "province:tr": "Kum",
+        "name:ckb": "مسقدی ئیمام حوسێن موجتەبا",
+        "city:ckb": "پەردێسان",
+        "province:ckb": "قوم",
+        "id": "NDo0MzQ5ZDJiNzg1OTk",
+        "publicId": "NDo0MzQ5ZDJiNzg1OTk",
+        "sourceId": "4349d2b78599",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:20:14.152Z",
+        "updatedAt": "2026-12-27T07:20:14.152Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140889,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.804436612528065,
+              34.54739397717246
+            ],
+            [
+              50.80450242297843,
+              34.54736667670757
+            ],
+            [
+              50.80490833414282,
+              34.547456095589155
+            ],
+            [
+              50.8046466382759,
+              34.548356996384726
+            ],
+            [
+              50.80418893828215,
+              34.548252946749756
+            ],
+            [
+              50.80416934141448,
+              34.54824529470096
+            ],
+            [
+              50.8041780562765,
+              34.54821430116084
+            ],
+            [
+              50.80434555782912,
+              34.5476746730796
+            ],
+            [
+              50.804436612528065,
+              34.54739397717246
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد حضرت زینب کبری",
+        "description": "",
+        "date": "",
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Hazrat Zeinab-e Kobra Mosque",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:ar": "مسجد السيدة زينب الكبرى",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "name:he": "מסגד חזרת זיינב כברא",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "Hz. Zeynep Kübra Camii",
+        "city:tr": "Perdisan",
+        "province:tr": "Kum",
+        "name:ckb": "مزگەوتی حەزرەتی زەینەب کێبری",
+        "city:ckb": "پەردێسان",
+        "province:ckb": "قوم",
+        "id": "NDo2ZTgzYTUxODIxODQ",
+        "publicId": "NDo2ZTgzYTUxODIxODQ",
+        "sourceId": "6e83a5182184",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:21:42.953Z",
+        "updatedAt": "2026-12-27T07:21:42.953Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140890,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.807189317432574,
+          34.547215384256646
+        ]
+      },
+      "properties": {
+        "name:fa": "هیئت و گروه جهادی عشاق الحسین",
+        "description": "",
+        "date": "",
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Oshagh ol-Hossein Jihadist Group and Heyat",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:ar": "الهيئة والمجموعة الجهادية عشاق الحسين",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "name:he": "היאאת וקבוצת ג'האדי עשאק אל-חוסיין",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "Uşşak ül-Hüseyin Cihat Grubu ve Heyeti",
+        "city:tr": "Perdisan",
+        "province:tr": "Kum",
+        "name:ckb": "لژنە و گرووپی جیهادی عەشاقو الحوسەین",
+        "city:ckb": "پەردەیسان",
+        "province:ckb": "قوم",
+        "id": "NDozMzZkYjIzMTg2NmM",
+        "publicId": "NDozMzZkYjIzMTg2NmM",
+        "sourceId": "336db231866c",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:22:33.201Z",
+        "updatedAt": "2026-12-27T07:22:33.201Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140891,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.83494456190135,
+              34.55563717635235
+            ],
+            [
+              50.83540783032058,
+              34.55542747293954
+            ],
+            [
+              50.83554232760329,
+              34.555634336128904
+            ],
+            [
+              50.835460134819584,
+              34.555672205764935
+            ],
+            [
+              50.83549404652814,
+              34.555722856376065
+            ],
+            [
+              50.835205509621744,
+              34.55584971945282
+            ],
+            [
+              50.83519056547888,
+              34.55582084391877
+            ],
+            [
+              50.835081933044336,
+              34.55586155369558
+            ],
+            [
+              50.83494456190135,
+              34.55563717635235
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام سجاد",
+        "description": "",
+        "date": "",
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Imam Sajjad Mosque",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:ar": "مسجد الإمام السجاد",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "name:he": "מסגד אימאם סג'אד",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "İmam Seccad Mescidi",
+        "city:tr": "Perdisan",
+        "province:tr": "Kum",
+        "name:ckb": "مەسجیدی ئیمام سەجاد",
+        "city:ckb": "پەردیسان",
+        "province:ckb": "قوم",
+        "id": "NDo2NjVmYjVkMjI5NzY",
+        "publicId": "NDo2NjVmYjVkMjI5NzY",
+        "sourceId": "665fb5d22976",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:23:19.119Z",
+        "updatedAt": "2026-12-27T07:23:19.119Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140892,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.838577010726,
+          34.55323025622391
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد قبا",
+        "description": "",
+        "date": "",
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Quba Mosque",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:ar": "مسجد قبا",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "name:he": "מסג'ד קבא",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "Kuba Mescidi",
+        "city:tr": "Perdisan",
+        "province:tr": "Kum",
+        "name:ckb": "مسگی قبا",
+        "city:ckb": "پردیسان",
+        "province:ckb": "قوم",
+        "id": "NDpkZDRiNTMwOGZjOGQ",
+        "publicId": "NDpkZDRiNTMwOGZjOGQ",
+        "sourceId": "dd4b5308fc8d",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:23:45.078Z",
+        "updatedAt": "2026-12-27T07:23:45.078Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140893,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.779989122801396,
+              34.561325725836156
+            ],
+            [
+              50.780015685849804,
+              34.56132670730344
+            ],
+            [
+              50.780033415987674,
+              34.56134176567316
+            ],
+            [
+              50.780048729329025,
+              34.56132722885006
+            ],
+            [
+              50.78007571905789,
+              34.561327919115286
+            ],
+            [
+              50.780076110151725,
+              34.56130374991798
+            ],
+            [
+              50.7800975970668,
+              34.561293190058464
+            ],
+            [
+              50.780076803277666,
+              34.56127520975518
+            ],
+            [
+              50.78007824036473,
+              34.56125596407303
+            ],
+            [
+              50.78005046447865,
+              34.56125466083172
+            ],
+            [
+              50.780035562263635,
+              34.56124039074359
+            ],
+            [
+              50.780015115037514,
+              34.56125494623329
+            ],
+            [
+              50.77999207440027,
+              34.56125458353951
+            ],
+            [
+              50.77999120218041,
+              34.561273497345
+            ],
+            [
+              50.779971794643274,
+              34.561286625821495
+            ],
+            [
+              50.77999085561632,
+              34.56130118130311
+            ],
+            [
+              50.779989122801396,
+              34.561325725836156
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد",
+        "description": "",
+        "date": "",
+        "city": "شهرستان قم",
+        "province": "استان قم",
+        "name:en": "Mosque",
+        "city:en": "Qom County",
+        "province:en": "Qom",
+        "name:ar": "مسجد",
+        "city:ar": "مقاطعة قم",
+        "province:ar": "قم",
+        "name:he": "מסגד",
+        "city:he": "נפת קום",
+        "province:he": "קום",
+        "name:tr": "Cami",
+        "city:tr": "Kum",
+        "province:tr": "Kum",
+        "name:ckb": "مزگەوت",
+        "city:ckb": "قووم",
+        "province:ckb": "قوم",
+        "id": "NDozNGQzZDcxOTlmOGE",
+        "publicId": "NDozNGQzZDcxOTlmOGE",
+        "sourceId": "34d3d7199f8a",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:25:22.035Z",
+        "updatedAt": "2026-12-27T07:25:22.035Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140894,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.797977716755526,
+              34.56134619430077
+            ],
+            [
+              50.79751063655837,
+              34.561245909017515
+            ],
+            [
+              50.79764790971208,
+              34.56079639598819
+            ],
+            [
+              50.79778051069445,
+              34.56082046459723
+            ],
+            [
+              50.79782543266134,
+              34.56069120717072
+            ],
+            [
+              50.79817777241513,
+              34.56076118449239
+            ],
+            [
+              50.798098211824964,
+              34.56100097894284
+            ],
+            [
+              50.798108495166815,
+              34.561007664652266
+            ],
+            [
+              50.79804308617531,
+              34.56119790004291
+            ],
+            [
+              50.79806199078817,
+              34.56120989532096
+            ],
+            [
+              50.79801333889819,
+              34.56135383850118
+            ],
+            [
+              50.797977716755526,
+              34.56134619430077
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد انصار الزهرا",
+        "description": "",
+        "date": "",
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Ansar al-Zahra Mosque",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:ar": "مسجد أنصار الزهراء",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "name:he": "מסגד אנסאר אל-זהרא",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "Ansarüzzehra Mescidi",
+        "city:tr": "Perdisan",
+        "province:tr": "Kum",
+        "name:ckb": "مزگەوتی ئەنسارولزەهرا",
+        "city:ckb": "پەردێسان",
+        "province:ckb": "قوم",
+        "id": "NDo1ZjBmY2NiZTBmNWU",
+        "publicId": "NDo1ZjBmY2NiZTBmNWU",
+        "sourceId": "5f0fccbe0f5e",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:26:40.619Z",
+        "updatedAt": "2026-12-27T07:26:40.619Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140895,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              50.80442338416134,
+              34.55260709590058
+            ],
+            [
+              50.804569596417565,
+              34.55280882044126
+            ],
+            [
+              50.804516761551525,
+              34.552989196554265
+            ],
+            [
+              50.804789691933905,
+              34.55305410211443
+            ],
+            [
+              50.80487451890983,
+              34.55280362841036
+            ],
+            [
+              50.80469912755865,
+              34.552538740440355
+            ],
+            [
+              50.804618570736835,
+              34.55251916801639
+            ],
+            [
+              50.80442338416134,
+              34.55260709590058
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام خمینی",
+        "description": "",
+        "date": "",
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Imam Khomeini Mosque",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:ar": "مسجد الإمام الخميني",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "name:he": "מסגד אימאם ח'ומייני",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "İmam Humeyni Camii",
+        "city:tr": "Perdisan",
+        "province:tr": "Kum",
+        "name:ckb": "مەسجیدی ئیمام خومەینی",
+        "city:ckb": "پەردیسان",
+        "province:ckb": "قوم",
+        "id": "NDphMTQ1Yjg2YjU3N2M",
+        "publicId": "NDphMTQ1Yjg2YjU3N2M",
+        "sourceId": "a145b86b577c",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:27:36.824Z",
+        "updatedAt": "2026-12-27T07:27:36.824Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140896,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48.76901979752921,
+              35.155932126372164
+            ],
+            [
+              48.76918898193972,
+              35.15620129528946
+            ],
+            [
+              48.76931358397201,
+              35.15617886458048
+            ],
+            [
+              48.76931472710936,
+              35.15599474560908
+            ],
+            [
+              48.76916914788106,
+              35.1560037677516
+            ],
+            [
+              48.76915493836566,
+              35.155879996398
+            ],
+            [
+              48.76901979752921,
+              35.155932126372164
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد",
+        "description": "",
+        "date": "",
+        "city": "پرورق",
+        "province": "استان همدان",
+        "name:en": "Mosque",
+        "city:en": "Parvaragh",
+        "province:en": "Hamadan",
+        "name:ar": "مسجد",
+        "city:ar": "برورق",
+        "province:ar": "همدان",
+        "name:he": "מסגד",
+        "city:he": "פרוורק",
+        "province:he": "המדאן",
+        "name:tr": "Cami",
+        "city:tr": "Perverak",
+        "province:tr": "Hemedan",
+        "name:ckb": "مزگەوت",
+        "city:ckb": "پەڕوڕق",
+        "province:ckb": "ھەمەدان",
+        "id": "NDo3MzE1MjM4MTI4MzM",
+        "publicId": "NDo3MzE1MjM4MTI4MzM",
+        "sourceId": "731523812833",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:31:30.465Z",
+        "updatedAt": "2026-12-27T07:31:30.465Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140897,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48.83118252012193,
+              35.06417117213638
+            ],
+            [
+              48.8313444397763,
+              35.06464913446695
+            ],
+            [
+              48.832813774521924,
+              35.064310754345584
+            ],
+            [
+              48.83255143907124,
+              35.064006828843404
+            ],
+            [
+              48.83245920380128,
+              35.06405805795889
+            ],
+            [
+              48.832256615618434,
+              35.06380595647467
+            ],
+            [
+              48.83234885088834,
+              35.06374866057449
+            ],
+            [
+              48.83220802424614,
+              35.06359025404815
+            ],
+            [
+              48.83144625973799,
+              35.063952229351585
+            ],
+            [
+              48.83118252012193,
+              35.06417117213638
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "امامزاده عبدالله",
+        "description": "",
+        "date": "",
+        "city": "شهرستان همدان",
+        "province": "استان همدان",
+        "name:en": "Emamzadeh Abdollah",
+        "city:en": "Hamadan County",
+        "province:en": "Hamadan",
+        "name:ar": "إمام زادة عبد الله",
+        "city:ar": "مقاطعة همدان",
+        "province:ar": "همدان",
+        "name:he": "אימאמזאדה עבדאללה",
+        "city:he": "מחוז המדאן",
+        "province:he": "המדאן",
+        "name:tr": "İmamzade Abdullah",
+        "city:tr": "Hemedan",
+        "province:tr": "Hemedan",
+        "name:ckb": "امامزادی عەبدوڵڵا",
+        "city:ckb": "شارستانی هەمهدان",
+        "province:ckb": "ھەمەدان",
+        "id": "NDpkMDE1ZDkxYzE5OGU",
+        "publicId": "NDpkMDE1ZDkxYzE5OGU",
+        "sourceId": "d015d91c198e",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:33:18.373Z",
+        "updatedAt": "2026-12-27T07:33:18.373Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5907,
+    "total": 5918,
     "layerId": 4,
     "clustered": false,
     "simplified": false

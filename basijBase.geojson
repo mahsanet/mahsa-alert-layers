@@ -109254,10 +109254,55 @@
         "createdAt": "2026-12-26T20:49:45.096Z",
         "updatedAt": "2026-12-26T20:49:45.096Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140884,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.814549531787634,
+          34.54289978071486
+        ]
+      },
+      "properties": {
+        "name:fa": "گردان بسیج",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": 1798351424,
+        "city": "پردیسان",
+        "province": "استان قم",
+        "name:en": "Basij Battalion",
+        "city:en": "Pardisan",
+        "province:en": "Qom",
+        "name:ar": "كتيبة البسيج",
+        "city:ar": "برديسان",
+        "province:ar": "قم",
+        "name:he": "גדוד באסיג'",
+        "city:he": "פרדיסאן",
+        "province:he": "קום",
+        "name:tr": "Besic Taburu",
+        "city:tr": "Pardisan",
+        "province:tr": "Kum",
+        "name:ckb": "گۆڕانی بسیج",
+        "city:ckb": "پەردیسان",
+        "province:ckb": "قوم",
+        "id": "MTpjNTVjYzEwZTg5MWQ",
+        "publicId": "MTpjNTVjYzEwZTg5MWQ",
+        "sourceId": "c55cc10e891d",
+        "layerId": 1,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-27T07:14:58.583Z",
+        "updatedAt": "2026-12-27T07:14:58.583Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2445,
+    "total": 2446,
     "layerId": 1,
     "clustered": false,
     "simplified": false
