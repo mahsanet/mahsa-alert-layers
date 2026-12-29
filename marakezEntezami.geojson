@@ -266788,10 +266788,151 @@
         "createdAt": "2026-12-24T20:30:10.846Z",
         "updatedAt": "2026-12-24T20:30:10.846Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141002,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.383103378117085,
+          25.435545859515912
+        ]
+      },
+      "properties": {
+        "name:fa": "پلیس امنیت فرودگاه کنارک",
+        "description": "پلیس امنیت فرودگاه کنارک، واقع در جاده فرودگاه کنارک، بخش مرکزی شهرستان کنارک",
+        "date": 1798405213,
+        "city": "شهرستان کنارک",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Konarak Airport Security Police",
+        "description:en": "Konarak Airport Security Police, located on Konarak Airport Road, Central District of Konarak County",
+        "city:en": "Konarak County",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "شرطة أمن مطار كنارك",
+        "description:ar": "شرطة أمن مطار كنارك، الواقعة على طريق مطار كنارك، الناحية المركزية لمقاطعة كنارك",
+        "city:ar": "مقاطعة كنارك",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "משטרת הביטחון של נמל התעופה כנארכ",
+        "description:he": "משטרת הביטחון של נמל התעופה כנארכ, הממוקמת בכביש נמל התעופה כנארכ, החלק המרכזי של מחוז כנארכ",
+        "city:he": "מחוז כנארכ",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Konarak Havalimanı Güvenlik Polisi",
+        "description:tr": "Konarak Havalimanı Güvenlik Polisi, Konarak Havalimanı yolu üzerinde, Konarak şehristanı merkezî bahşinde yer almaktadır.",
+        "city:tr": "Konarak",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "پۆلیسی ئاسایشی فڕۆکەخانەی کەنارک",
+        "description:ckb": "پۆلیسی ئاسایشی فڕۆکەخانەی کەنارک، دەکەوێتە سەر رێگەی فڕۆکەخانەی کەنارک، بەشی ناوەندی شارستانی کەنارک",
+        "city:ckb": "شارستانی کەنارک",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "Mzo1NjZkNGZkY2YwN2E",
+        "publicId": "Mzo1NjZkNGZkY2YwN2E",
+        "sourceId": "566d4fdcf07a",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:09:11.396Z",
+        "updatedAt": "2026-12-28T07:09:11.396Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141006,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60.62101940417904,
+              25.334173403171704
+            ],
+            [
+              60.621379611399135,
+              25.334847458798436
+            ],
+            [
+              60.62147093153919,
+              25.334809247128376
+            ],
+            [
+              60.62153012051775,
+              25.334764921576493
+            ],
+            [
+              60.6215064449263,
+              25.334732823752702
+            ],
+            [
+              60.621636660681986,
+              25.33467321348553
+            ],
+            [
+              60.62191569444349,
+              25.334460756142917
+            ],
+            [
+              60.621641734022035,
+              25.333919676044758
+            ],
+            [
+              60.621560560564916,
+              25.333905919739337
+            ],
+            [
+              60.62110425967427,
+              25.334112749381205
+            ],
+            [
+              60.621114660256666,
+              25.334137632623623
+            ],
+            [
+              60.62101940417904,
+              25.334173403171704
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "کلانتری 14 منطقه آزاد چابهار",
+        "description": "",
+        "date": "",
+        "city": "شهرستان چابهار",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Chabahar Free Zone Police Station 14",
+        "city:en": "Chabahar",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "قسمت الشرطة 14 في منطقه شابهار الحرة",
+        "city:ar": "مقاطعة شابهار",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "תחנת משטרה 14 האזור החופשי צ'אבהאר",
+        "city:he": "נפת צ'אבהאר",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Çabahar Serbest Bölgesi 14 Numaralı Karakolu",
+        "city:tr": "Çabahar",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "بنکەی پۆلیسی 14ی ناوچەی ئازادی چابهار",
+        "city:ckb": "چابهار",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MzoxZjkxOThhMjM3N2Y",
+        "publicId": "MzoxZjkxOThhMjM3N2Y",
+        "sourceId": "1f9198a2377f",
+        "layerId": 3,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:11:53.621Z",
+        "updatedAt": "2026-12-28T07:11:53.621Z"
+      }
     }
   ],
   "metadata": {
-    "total": 6119,
+    "total": 6121,
     "layerId": 3,
     "clustered": false,
     "simplified": false

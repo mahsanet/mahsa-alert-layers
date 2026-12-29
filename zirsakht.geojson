@@ -94500,10 +94500,49 @@
         "createdAt": "2026-12-19T14:58:44.252Z",
         "updatedAt": "2026-12-19T14:58:44.252Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141001,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.65190389646676,
+          25.284249676180522
+        ]
+      },
+      "properties": {
+        "name": "دکل",
+        "description": "",
+        "date": "",
+        "city": "چابهار",
+        "province": "استان سیستان و بلوچستان",
+        "city:en": "Chabahar",
+        "province:en": "Sistan and Baluchestan",
+        "city:ar": "شابهار",
+        "province:ar": "سيستان وبلوشستان",
+        "city:he": "צ'אבהאר",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "city:tr": "Çabahar",
+        "province:tr": "Sistan ve Belucistan",
+        "city:ckb": "چابهار",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MzU6NjdmNWMzYWRlM2Q2",
+        "publicId": "MzU6NjdmNWMzYWRlM2Q2",
+        "sourceId": "67f5c3ade3d6",
+        "layerId": 35,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:08:29.640Z",
+        "updatedAt": "2026-12-28T07:08:29.640Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2041,
+    "total": 2042,
     "layerId": 35,
     "clustered": false,
     "simplified": false

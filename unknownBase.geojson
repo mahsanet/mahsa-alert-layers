@@ -94325,10 +94325,152 @@
         "createdAt": "2026-12-20T22:11:10.723Z",
         "updatedAt": "2026-12-20T22:11:10.723Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 140997,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.83775473758578,
+          29.39471170446552
+        ]
+      },
+      "properties": {
+        "name:fa": "مرکز نظامی چشمه زیارت",
+        "unofficial_name:fa": "",
+        "description": "مرکز نظامی در بخش مرکزی، دهستان چشمه زیارت",
+        "date": 1798407733,
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Cheshmeh Ziarat Military Center",
+        "description:en": "Military center in Central District, Cheshmeh Ziarat Rural District",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "name:he": "המרכז הצבאי צ'שמה זיאארת",
+        "description:he": "מרכז צבאי במחוז המרכזי, תת-מחוז (דהסתאן) צ'שמה זיאארת",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Çeşme Ziyaret Askeri Merkezi",
+        "description:tr": "Merkezi Bölüm, Çeşme Ziyaret kırsal mahallesinde askeri merkez",
+        "city:tr": "Zahidan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "ناوەندی سەربازیی چشمه زیارت",
+        "description:ckb": "ناوەندی سەربازی لە بەشی ناوەندی، گوندەواری چشمه زیارت",
+        "city:ckb": "زاهدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MTI6NDc1MTIzM2RjNWNm",
+        "publicId": "MTI6NDc1MTIzM2RjNWNm",
+        "sourceId": "4751233dc5cf",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:05:12.413Z",
+        "updatedAt": "2026-12-28T07:05:12.413Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140998,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.82289328798652,
+          29.391225283430813
+        ]
+      },
+      "properties": {
+        "name:fa": "مرکز نظامی چشمه زیارت",
+        "unofficial_name:fa": "",
+        "description": "مرکز نظامی در بزرگراه خلیج فارس، بخش مرکزی، دهستان چشمه زیارت",
+        "date": 1798407513,
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Cheshmeh Ziarat Military Center",
+        "description:en": "Military center located on Persian Gulf Highway, Central District, Cheshmeh Ziarat Rural District",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "name:he": "המרכז הצבאי צ'שמה זיאארת",
+        "description:he": "מרכז צבאי בכביש המהיר המפרץ הפרסי, המחוז המרכזי, הבלדייה צ'שמה זיאארת",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Çeşme Ziyaret Askeri Merkezi",
+        "description:tr": "Basra Körfezi Otoyolu, Merkezi Bölge, Çeşme Ziyaret Köyü'nde yer alan askeri merkez",
+        "city:tr": "Zahidan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "ناوەندی سەربازیی چشمه زیارت",
+        "description:ckb": "ناوەندی سەربازی لە ڕێگای خێرای خەلیجی فارس، بەشی ناوەندی، گوندستانی چشمه زیارت",
+        "city:ckb": "زاهدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MTI6MzNmZjFhM2Q0ZGE5",
+        "publicId": "MTI6MzNmZjFhM2Q0ZGE5",
+        "sourceId": "33ff1a3d4da9",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:05:32.322Z",
+        "updatedAt": "2026-12-28T07:05:32.322Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141009,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.38693779706955,
+          35.68566925730394
+        ]
+      },
+      "properties": {
+        "name:fa": "محل دپو تجهیزات و فرماندهی سپاه - تیپ فاطمه زهرا",
+        "unofficial_name:fa": "",
+        "description": "محل دپو تجهیزات و فرماندهی سرکوب سپاه - تیپ فاطمه زهرا",
+        "date": 1798410182,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "IRGC Equipment Depot and Command Location - Fatemeh Zahra Brigade",
+        "description:en": "Equipment depot and suppression command location of the IRGC - Fatemeh Zahra Brigade",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "موقع مستودع المعدات وقيادة الحرس الثوري - لواء فاطمة الزهراء",
+        "description:ar": "موقع مستودع المعدات وقيادة القمع التابعة للحرس الثوري - لواء فاطمة الزهراء",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "אתר אחסון ציוד ומפקדת משמרות המהפכה - חטיבת פאטמה א-זהרא",
+        "description:he": "אתר אחסון ציוד ומפקדת הדיכוי של משמרות המהפכה - חטיבת פאטמה א-זהרא",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Sepet Ekipman Deposu ve Komuta Merkezi - Fatıma Zehra Tugayı",
+        "description:tr": "Sepet ekipman ve baskı komuta merkezi - Fatıma Zehra Tugayı",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "شوێنی کۆگاکردنی کەلوپەل و فەرماندەیی سوپا - تیپی فاتمە زەهرا",
+        "description:ckb": "شوێنی کۆگاکردنی کەلوپەل و فەرماندەیی سەرکوتکردنی سوپا - تیپی فاتمە زەهرا",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTI6NWY2Y2RiYWM1MzFh",
+        "publicId": "MTI6NWY2Y2RiYWM1MzFh",
+        "sourceId": "5f6cdbac531a",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:14:21.928Z",
+        "updatedAt": "2026-12-28T07:14:35.462Z"
+      }
     }
   ],
   "metadata": {
-    "total": 1141,
+    "total": 1144,
     "layerId": 12,
     "clustered": false,
     "simplified": false

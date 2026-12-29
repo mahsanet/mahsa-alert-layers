@@ -125389,10 +125389,119 @@
         "createdAt": "2026-12-13T09:02:49.619Z",
         "updatedAt": "2026-12-13T09:02:49.619Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141000,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60.866459301619614,
+              29.486503783014
+            ],
+            [
+              60.866877290660454,
+              29.487501268264282
+            ],
+            [
+              60.86784928426724,
+              29.48716565416548
+            ],
+            [
+              60.866459301619614,
+              29.486503783014
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "ساختمان رادیو",
+        "description": "",
+        "date": "",
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Radio Building",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "مبنى الراديو",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "בניין הרדיו",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Radyo Binası",
+        "city:tr": "Zahedan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "بینای ڕادیۆ",
+        "city:ckb": "زایەدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MTc6YjgxODMxNDdjNWQ0",
+        "publicId": "MTc6YjgxODMxNDdjNWQ0",
+        "sourceId": "b8183147c5d4",
+        "layerId": 17,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:07:37.322Z",
+        "updatedAt": "2026-12-28T07:07:37.322Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141116,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.315101031214,
+          35.73005477905134
+        ]
+      },
+      "properties": {
+        "name:fa": "شهرداری منطقه ۵",
+        "description": "شهرداری منطقه ۵",
+        "date": 1798475549,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "District 5 Municipality",
+        "description:en": "District 5 Municipality",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "بلدية المنطقة 5",
+        "description:ar": "بلدية المنطقة 5",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "עיריית אזור 5",
+        "description:he": "עיריית אזור 5",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "5. Bölge Belediyesi",
+        "description:tr": "5. Bölge Belediyesi",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "شاره‌وانیی ناوچه‌ی ٥",
+        "description:ckb": "شاره‌وانیی ناوچه‌ی ٥",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MTc6YTQyNDFhNTk2NmQw",
+        "publicId": "MTc6YTQyNDFhNTk2NmQw",
+        "sourceId": "a4241a5966d0",
+        "layerId": 17,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-28T20:51:55.597Z",
+        "updatedAt": "2026-12-28T20:51:55.597Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2464,
+    "total": 2466,
     "layerId": 17,
     "clustered": false,
     "simplified": false

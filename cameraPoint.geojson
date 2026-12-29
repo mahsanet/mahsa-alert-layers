@@ -820209,10 +820209,61 @@
         "createdAt": "2026-12-14T01:27:17.583Z",
         "updatedAt": "2026-12-14T01:27:17.583Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141004,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.96958892419934,
+          35.83357879170299
+        ]
+      },
+      "properties": {
+        "name:fa": "دوربین فرش وزرا",
+        "lastReport": "",
+        "date": 1798393416,
+        "addressDescription": "",
+        "description": "دوربین بزرگ فرش وزرا",
+        "city": "کرج",
+        "province": "استان البرز",
+        "name:en": "Vozara Carpet Camera",
+        "description:en": "Large Vozara carpet camera",
+        "city:en": "Karaj",
+        "province:en": "Alborz",
+        "name:ar": "كاميرا سجاد وزراء",
+        "description:ar": "الكاميرا الكبيرة لسجاد وزراء",
+        "city:ar": "كرج",
+        "province:ar": "ألبرز",
+        "name:he": "מצלמת שטיחי וזרא",
+        "description:he": "המצלמה הגדולה של שטיחי וזרא",
+        "city:he": "כרג'",
+        "province:he": "אלבורז",
+        "name:tr": "Vezara Halı Kamerası",
+        "description:tr": "Vezara halısının büyük kamerası",
+        "city:tr": "Kerec",
+        "province:tr": "Elburz",
+        "name:ckb": "كامێراي فەرشی وەزەرا",
+        "description:ckb": "كامێرای گەورەی فەرشی وەزەرا",
+        "city:ckb": "کەرەج",
+        "province:ckb": "ئەلبورز",
+        "id": "MjA6MDQ1YmM4NzZmYTg4",
+        "publicId": "MjA6MDQ1YmM4NzZmYTg4",
+        "sourceId": "045bc876fa88",
+        "layerId": 20,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:10:52.621Z",
+        "updatedAt": "2026-12-28T07:10:52.621Z"
+      }
     }
   ],
   "metadata": {
-    "total": 18712,
+    "total": 18713,
     "layerId": 20,
     "clustered": false,
     "simplified": false

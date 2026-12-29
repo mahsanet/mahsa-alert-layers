@@ -18342,10 +18342,60 @@
         "createdAt": "2026-12-26T21:00:43.626Z",
         "updatedAt": "2026-12-26T21:00:43.626Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141008,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.44138462841511,
+          32.702957807998615
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش انفجار در نجف‌آباد",
+        "city": "شهرستان نجف آباد",
+        "province": "استان اصفهان",
+        "date": 1798355715,
+        "description": "دو انفجار در نجف‌آباد اصفهان، دهستان صفاییه. گزارش در دست برسی میباشد و تا کنون تایید نشده.",
+        "sources": "",
+        "name:en": "Report of explosion in Najafabad",
+        "description:en": "Two explosions in Najafabad, Isfahan, Safaiyeh rural district. The report is under review and has not been confirmed so far.",
+        "city:en": "Najafabad County",
+        "province:en": "Isfahan",
+        "name:ar": "تقرير عن انفجار في نجف أباد",
+        "description:ar": "انفجاران في نجف أباد بأصفهان، قرية صفائية. التقرير قيد المراجعة ولم يتم تأكيده حتى الآن.",
+        "city:ar": "مقاطعة نجف أباد",
+        "province:ar": "أصفهان",
+        "name:he": "דיווח על פיצוץ בנג'פאבאד",
+        "description:he": "שני פיצוצים בנג'פאבאד שבאספהאן, במועצה האזורית צפאאיה. הדיווח נמצא בבדיקה וטרם אושר.",
+        "city:he": "מחוז נג'פאבאד",
+        "province:he": "אספהאן",
+        "name:tr": "Najafabad'da patlama raporu",
+        "description:tr": "İsfahan'ın Najafabad kentinde, Safaiye kırsalında iki patlama. Rapor inceleme aşamasındadır ve şu ana kadar doğrulanmamıştır.",
+        "city:tr": "Najafabad",
+        "province:tr": "İsfahan",
+        "name:ckb": "ڕاپۆرتی تەقینەوە لە نەجەفاوا",
+        "description:ckb": "دوو تەقینەوە لە نەجەفاواي اصفهان، دێهستانی سەفائیە. ڕاپۆرتەکە لەژێر لێکۆڵینەوەدایە و تا ئێستا پشتڕاست نەکراوەتەوە.",
+        "city:ckb": "نەجەفاوا",
+        "province:ckb": "ئەسفەھان",
+        "id": "MzY6M2NmNmVmMGRkOWVi",
+        "publicId": "MzY6M2NmNmVmMGRkOWVi",
+        "sourceId": "3cf6ef0dd9eb",
+        "layerId": 36,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:13:28.982Z",
+        "updatedAt": "2026-12-28T07:13:28.982Z"
+      }
     }
   ],
   "metadata": {
-    "total": 376,
+    "total": 377,
     "layerId": 36,
     "clustered": false,
     "simplified": false

@@ -8159,55 +8159,6 @@
     },
     {
       "type": "Feature",
-      "id": 91641,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          60.86755033850591,
-          29.48757906130203
-        ]
-      },
-      "properties": {
-        "city": "زاهدان",
-        "date": 1772563087,
-        "name:fa": "اداره اطلاعات",
-        "province": "استان سیستان و بلوچستان",
-        "description": "اداره اطلاعات زاهدان",
-        "name:en": "Intelligence Department",
-        "description:en": "Zahedan Intelligence Department",
-        "city:en": "Zahedan",
-        "province:en": "Sistan and Baluchestan",
-        "name:ar": "إدارة الاستخبارات",
-        "description:ar": "إدارة استخبارات زاهدان",
-        "city:ar": "زاهدان",
-        "province:ar": "سيستان وبلوشستان",
-        "name:he": "מנהלת המודיעין",
-        "description:he": "מנהלת המודיעין של זאהדאן",
-        "city:he": "זאהדאן",
-        "province:he": "סיסתאן ובלוצ'יסתאן",
-        "name:tr": "İstihbarat Dairesi",
-        "description:tr": "Zahedan İstihbarat Dairesi",
-        "city:tr": "Zahedan",
-        "province:tr": "Sistan ve Belucistan",
-        "name:ckb": "ئیدارەی ئیتلاعات",
-        "description:ckb": "ئیدارەی ئیتلاعاتی زاهیدان",
-        "city:ckb": "زاهیدان",
-        "province:ckb": "سیستان و بەلووچستان",
-        "id": "MjowZTk5Y2UwZWUwMzY",
-        "publicId": "MjowZTk5Y2UwZWUwMzY",
-        "sourceId": "0e99ce0ee036",
-        "layerId": 2,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": "not-verified",
-        "expirationDate": null,
-        "createdAt": "2026-03-03T18:38:07.985Z",
-        "updatedAt": "2026-04-08T20:49:25.362Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 91642,
       "geometry": {
         "type": "Point",
@@ -20322,6 +20273,101 @@
         "expirationDate": null,
         "createdAt": "2026-12-19T14:56:13.983Z",
         "updatedAt": "2026-12-19T14:56:13.983Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 140999,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60.86689074799074,
+              29.48754794741278
+            ],
+            [
+              60.86706345598253,
+              29.487967304479696
+            ],
+            [
+              60.86715132495999,
+              29.48803983461373
+            ],
+            [
+              60.8672210141504,
+              29.48805697809219
+            ],
+            [
+              60.867293733303995,
+              29.4880437908011
+            ],
+            [
+              60.86813000357819,
+              29.487826200251675
+            ],
+            [
+              60.8683269512874,
+              29.487757626163187
+            ],
+            [
+              60.86854510874949,
+              29.487605971764864
+            ],
+            [
+              60.868631462745384,
+              29.48752552890447
+            ],
+            [
+              60.868005775022624,
+              29.48721298800608
+            ],
+            [
+              60.86795123565739,
+              29.487209031786293
+            ],
+            [
+              60.867864881661546,
+              29.487166832095767
+            ],
+            [
+              60.86687759003709,
+              29.487511395778327
+            ],
+            [
+              60.86689074799074,
+              29.48754794741278
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "unofficial_name:fa": "اداره اطلاعات زاهدان",
+        "description": "",
+        "date": "",
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "city:tr": "Zahedan",
+        "province:tr": "Sistan ve Belucistan",
+        "city:ckb": "زایەدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MjozYmRkMGI4YTk0YzQ",
+        "publicId": "MjozYmRkMGI4YTk0YzQ",
+        "sourceId": "3bdd0b8a94c4",
+        "layerId": 2,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-28T07:06:51.101Z",
+        "updatedAt": "2026-12-28T07:06:51.101Z"
       }
     }
   ],
