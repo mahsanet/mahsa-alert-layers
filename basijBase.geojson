@@ -109449,10 +109449,110 @@
         "createdAt": "2026-12-28T20:53:09.283Z",
         "updatedAt": "2026-12-28T20:53:09.283Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141236,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.54899236559868,
+          36.28343993643122
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج دانشگاه شهید منتظری مشهد",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج دانشگاه فنی شهید منتظری مشهد",
+        "date": 1798528858,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Shahid Montazeri University Basij Base, Mashhad",
+        "description:en": "Shahid Montazeri Technical University Basij Resistance Base in Mashhad",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة التعبئة (البسيج) في جامعة الشهيد منتظري بمشهد",
+        "description:ar": "قاعدة التعبئة (البسيج) للمقاومة في الجامعة التقنية للشهيد منتظري بمشهد",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס באסיג' של אוניברסיטת שהיד מונתזרי משהד",
+        "description:he": "בסיס התנגדות באסיג' של האוניברסיטה הטכנית שהיד מונתזרי משהד",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Meşhed Şehit Muntazeri Üniversitesi Besic Üssü",
+        "description:tr": "Meşhed Şehit Muntazeri Teknik Üniversitesi Besic Direniş Üssü",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی بسیجی زانکۆی شەهید مونتەزیری مەشهەد",
+        "description:ckb": "بنکەی خۆڕاگریی بسیجی زانکۆی تەکنیکیی شەهید مونتەزیری مەشهەد",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTo2MzRhZDY4MDYyNDg",
+        "publicId": "MTo2MzRhZDY4MDYyNDg",
+        "sourceId": "634ad6806248",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-29T23:41:33.850Z",
+        "updatedAt": "2026-12-29T23:41:33.850Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141238,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.48583925142884,
+          36.342928975851535
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج دانشگاه پیام نور مشهد",
+        "unofficial_name:fa": "",
+        "description": "پایگاه مقاومت بسیج دانشگاه پیام نور مشهد",
+        "date": 1798528346,
+        "city": "مشهد",
+        "province": "استان خراسان رضوی",
+        "name:en": "Mashhad Payame Noor University Basij Base",
+        "description:en": "Mashhad Payame Noor University Basij Resistance Base",
+        "city:en": "Mashhad",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "قاعدة التعبئة (البسيج) في جامعة بيام نور بمشهد",
+        "description:ar": "قاعدة المقاومة للتعبئة (البسيج) في جامعة بيام نور بمشهد",
+        "city:ar": "مشهد",
+        "province:ar": "خراسان رضوي",
+        "name:he": "בסיס באסיג' של אוניברסיטת פיאם נור משהד",
+        "description:he": "בסיס התנגדות באסיג' של אוניברסיטת פיאם נור משהד",
+        "city:he": "משהד",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "Meşhed Payam-e Nur Üniversitesi Besic Üssü",
+        "description:tr": "Meşhed Payam-e Nur Üniversitesi Besic Direniş Üssü",
+        "city:tr": "Meşhed",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "بنکەی بسیجی زانکۆی پەیام نوری مەشهەد",
+        "description:ckb": "بنکەی خۆڕاگریی بسیجی زانکۆی پەیام نوری مەشهەد",
+        "city:ckb": "مەشهەد",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MTplYTE1MTBmODhhODM",
+        "publicId": "MTplYTE1MTBmODhhODM",
+        "sourceId": "ea1510f88a83",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-29T23:43:38.542Z",
+        "updatedAt": "2026-12-29T23:43:38.542Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2449,
+    "total": 2451,
     "layerId": 1,
     "clustered": false,
     "simplified": false

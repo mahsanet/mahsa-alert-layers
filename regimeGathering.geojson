@@ -27427,10 +27427,60 @@
         "createdAt": "2026-12-26T20:46:01.841Z",
         "updatedAt": "2026-12-26T20:46:01.841Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141242,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.37733414769173,
+          35.70661521927728
+        ]
+      },
+      "properties": {
+        "name:fa": "محل تجهیز نیروهای سرکوبگر",
+        "city": "تهران",
+        "province": "استان تهران",
+        "date": 1798586018,
+        "description": "از خانه ویلایی قدیمی جهت تجهیز و پشتیبانی نیروهای سرکوبگر استفاده می‌شود. درب کرم رنگ جنب مترو مدافعان سلامت.",
+        "sources": "",
+        "name:en": "Location for equipping repressive forces",
+        "description:en": "An old villa house is being used to equip and support the repressive forces. Cream-colored door next to the Defenders of Health metro station.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "موقع تجهيز قوات القمع",
+        "description:ar": "يُستخدم منزل فيلا قديم لتجهيز ودعم قوات القمع. الباب ذو اللون البيج (الكريمي) بجوار محطة مترو \"مدافعان سلامت\".",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מקום הציוד של כוחות הדיכוי",
+        "description:he": "בית וילה ישן משמש להצטיידות ולתמיכה בכוחות הדיכוי. דלת בצבע כרם ליד תחנת המטרו מדאפעאן-א סלאמת.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Baskı kuvvetlerinin teçhizat noktası",
+        "description:tr": "Eski bir müstakil ev, baskı kuvvetlerinin teçhizatı ve lojistik desteği için kullanılmaktadır. Savunucular Sağlık Metrosu yanındaki krem renkli kapı.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "شوێنگەی ئامادەکردنی هێزە سەرکوتکەرەکان",
+        "description:ckb": "خانوویەکی ڤیلایی کۆن بۆ ئامادەکردن و پاڵپشتیکردنی هێزە سەرکوتکەرەکان بەکاردەهێنرێت. دەرگای ڕەنگ کرێمی تەنیشت وێستگەی میترۆی مدافعان سلامت.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDA6OTY5NDc4YjA2Nzll",
+        "publicId": "NDA6OTY5NDc4YjA2Nzll",
+        "sourceId": "969478b0679e",
+        "layerId": 40,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-29T23:47:12.674Z",
+        "updatedAt": "2026-12-29T23:47:12.674Z"
+      }
     }
   ],
   "metadata": {
-    "total": 558,
+    "total": 559,
     "layerId": 40,
     "clustered": false,
     "simplified": false

@@ -15551,10 +15551,60 @@
         "createdAt": "2026-12-25T19:09:37.318Z",
         "updatedAt": "2026-12-25T19:09:37.318Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141200,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.003405041992664,
+          35.693442013399945
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "شهرستان شهریار",
+        "province": "استان تهران",
+        "date": 1798565785,
+        "description": "بعد از مدت‌ها، امشب مجدد ایست بازرسی سنگین قرار داده شد.",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "After a long time, a heavy checkpoint was set up again tonight.",
+        "city:en": "Shahriar County",
+        "province:en": "Tehran",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "بعد فترة طويلة، تم وضع نقطة تفتيش مشددة مجددا الليلة.",
+        "city:ar": "قضاء شهريار",
+        "province:ar": "طهران",
+        "name:he": "מחסום בדיקה",
+        "description:he": "לאחר זמן רב, הלילה הוצב מחדש מחסום בדיקה כבד.",
+        "city:he": "שהריאר",
+        "province:he": "טהראן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Uzun bir aradan sonra, bu gece yeniden yoğun bir kontrol noktası kuruldu.",
+        "city:tr": "Şehriyar",
+        "province:tr": "Tahran",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "دوای ماوەیەکی زۆر، ئەمشەو دیسانەوە خاڵی پشکنینی قورس دانرا.",
+        "city:ckb": "شارستانی شەهریار",
+        "province:ckb": "تاران",
+        "id": "Mzk6OWY4Yzk3MDRjMTRl",
+        "publicId": "Mzk6OWY4Yzk3MDRjMTRl",
+        "sourceId": "9f8c9704c14e",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-29T18:49:07.262Z",
+        "updatedAt": "2026-12-29T18:49:07.262Z"
+      }
     }
   ],
   "metadata": {
-    "total": 319,
+    "total": 320,
     "layerId": 39,
     "clustered": false,
     "simplified": false

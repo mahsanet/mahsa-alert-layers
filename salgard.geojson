@@ -848,10 +848,60 @@
         "createdAt": "2026-12-28T18:45:58.313Z",
         "updatedAt": "2026-12-28T18:45:58.313Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141202,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.37165268477921,
+          35.52455547301874
+        ]
+      },
+      "properties": {
+        "name:fa": "سیاوش فرخی",
+        "date": 1799233200,
+        "ceremonyTime": "14:30",
+        "ceremonyPlace": "سر مزار",
+        "deathDate": "۱۴۰۴/۱۰/۱۹",
+        "cemetery": "بهشت زهرا",
+        "grave": "قطعه ۸۷، ردیف ۳۵، شماره ۵۲۷",
+        "city": "شهرستان ری",
+        "description": "",
+        "sources": "",
+        "province": "استان تهران",
+        "name:en": "Siavash Farrokhi",
+        "city:en": "Rey County",
+        "province:en": "Tehran",
+        "name:ar": "سياوش فرخي",
+        "city:ar": "ري",
+        "province:ar": "طهران",
+        "name:he": "סיאוואש פארוכי",
+        "city:he": "נפת ריי",
+        "province:he": "טהראן",
+        "name:tr": "Siyavuş Ferruhi",
+        "city:tr": "Rey Şehristanı",
+        "province:tr": "Tahran",
+        "name:ckb": "سیاوەش فەڕۆخی",
+        "city:ckb": "شارستانی ری",
+        "province:ckb": "تاران",
+        "id": "NTA6MjYxOWRiZGIzYTAz",
+        "publicId": "NTA6MjYxOWRiZGIzYTAz",
+        "sourceId": "2619dbdb3a03",
+        "layerId": 50,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-29T18:51:35.816Z",
+        "updatedAt": "2026-12-29T18:51:35.816Z"
+      }
     }
   ],
   "metadata": {
-    "total": 17,
+    "total": 18,
     "layerId": 50,
     "clustered": false,
     "simplified": false
