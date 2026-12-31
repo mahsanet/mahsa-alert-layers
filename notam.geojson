@@ -3,962 +3,6 @@
   "features": [
     {
       "type": "Feature",
-      "id": 138759,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              48.61381,
-              29.925023
-            ],
-            [
-              48.658639,
-              29.938191
-            ],
-            [
-              48.633231,
-              29.966377
-            ],
-            [
-              48.685111,
-              30.020705
-            ],
-            [
-              48.8792,
-              30.01314
-            ],
-            [
-              48.928601,
-              30.034824
-            ],
-            [
-              48.951514,
-              30.18637
-            ],
-            [
-              48.922851,
-              30.246492
-            ],
-            [
-              48.82202,
-              30.335616
-            ],
-            [
-              48.877697,
-              30.318631
-            ],
-            [
-              48.88051,
-              30.361605
-            ],
-            [
-              48.925427,
-              30.410026
-            ],
-            [
-              49.009811,
-              30.400425
-            ],
-            [
-              49.051542,
-              30.423214
-            ],
-            [
-              49.031771,
-              30.456116
-            ],
-            [
-              49.064861,
-              30.424538
-            ],
-            [
-              49.111699,
-              30.428711
-            ],
-            [
-              49.099567,
-              30.519525
-            ],
-            [
-              49.168168,
-              30.514467
-            ],
-            [
-              49.194248,
-              30.48712
-            ],
-            [
-              49.208059,
-              30.511614
-            ],
-            [
-              49.197349,
-              30.46793
-            ],
-            [
-              49.246282,
-              30.464739
-            ],
-            [
-              49.241144,
-              30.430236
-            ],
-            [
-              49.269812,
-              30.465476
-            ],
-            [
-              49.321618,
-              30.472672
-            ],
-            [
-              49.293731,
-              30.456409
-            ],
-            [
-              49.310693,
-              30.436803
-            ],
-            [
-              49.285553,
-              30.447291
-            ],
-            [
-              49.251757,
-              30.428283
-            ],
-            [
-              49.261579,
-              30.410039
-            ],
-            [
-              49.212763,
-              30.400926
-            ],
-            [
-              49.215259,
-              30.395922
-            ],
-            [
-              49.225778,
-              30.394699
-            ],
-            [
-              49.239667,
-              30.384183
-            ],
-            [
-              49.259894,
-              30.395278
-            ],
-            [
-              49.268892,
-              30.391902
-            ],
-            [
-              49.241358,
-              30.373204
-            ],
-            [
-              49.221742,
-              30.392019
-            ],
-            [
-              49.214332,
-              30.377703
-            ],
-            [
-              49.247323,
-              30.363095
-            ],
-            [
-              49.2285,
-              30.344669
-            ],
-            [
-              49.266775,
-              30.312065
-            ],
-            [
-              49.238286,
-              30.305867
-            ],
-            [
-              49.2598,
-              30.291388
-            ],
-            [
-              49.229908,
-              30.220716
-            ],
-            [
-              49.252274,
-              30.192456
-            ],
-            [
-              49.247135,
-              30.137324
-            ],
-            [
-              49.466195,
-              30.156972
-            ],
-            [
-              49.498663,
-              30.137789
-            ],
-            [
-              49.511679,
-              30.057684
-            ],
-            [
-              49.559418,
-              30.005343
-            ],
-            [
-              49.921749,
-              30.200449
-            ],
-            [
-              50.014471,
-              30.212758
-            ],
-            [
-              50.08484,
-              30.188067
-            ],
-            [
-              50.168367,
-              30.04392
-            ],
-            [
-              50.142624,
-              29.986645
-            ],
-            [
-              50.156276,
-              29.934998
-            ],
-            [
-              50.23413,
-              29.89706
-            ],
-            [
-              50.324775,
-              29.735758
-            ],
-            [
-              50.470845,
-              29.624539
-            ],
-            [
-              50.530887,
-              29.556539
-            ],
-            [
-              50.513878,
-              29.54774
-            ],
-            [
-              50.653733,
-              29.45852
-            ],
-            [
-              50.661361,
-              29.134644
-            ],
-            [
-              50.685888,
-              29.11417
-            ],
-            [
-              50.819756,
-              29.156
-            ],
-            [
-              50.848098,
-              29.104884
-            ],
-            [
-              50.922984,
-              29.06859
-            ],
-            [
-              50.900548,
-              28.935033
-            ],
-            [
-              50.83104,
-              28.993708
-            ],
-            [
-              50.810676,
-              28.918342
-            ],
-            [
-              50.892577,
-              28.821552
-            ],
-            [
-              50.960854,
-              28.820712
-            ],
-            [
-              50.929238,
-              28.840571
-            ],
-            [
-              50.96174,
-              28.877955
-            ],
-            [
-              51.002126,
-              28.860165
-            ],
-            [
-              51.069724,
-              28.697732
-            ],
-            [
-              51.097262,
-              28.496353
-            ],
-            [
-              51.176144,
-              28.351716
-            ],
-            [
-              51.287237,
-              28.229727
-            ],
-            [
-              51.274646,
-              28.165734
-            ],
-            [
-              51.295907,
-              28.159946
-            ],
-            [
-              51.300613,
-              28.152299
-            ],
-            [
-              51.276259,
-              28.131668
-            ],
-            [
-              51.332581,
-              28.088445
-            ],
-            [
-              51.398384,
-              27.929558
-            ],
-            [
-              51.431211,
-              27.92069
-            ],
-            [
-              51.445849,
-              27.952283
-            ],
-            [
-              51.502957,
-              27.882059
-            ],
-            [
-              51.548266,
-              27.888398
-            ],
-            [
-              51.701947,
-              27.824298
-            ],
-            [
-              51.831208,
-              27.847306
-            ],
-            [
-              52.039739,
-              27.84103
-            ],
-            [
-              52.200969,
-              27.701554
-            ],
-            [
-              52.434604,
-              27.646847
-            ],
-            [
-              52.493341,
-              27.610782
-            ],
-            [
-              52.61128,
-              27.466716
-            ],
-            [
-              52.673515,
-              27.450043
-            ],
-            [
-              52.667781,
-              27.396654
-            ],
-            [
-              52.576502,
-              27.385523
-            ],
-            [
-              52.695332,
-              27.292683
-            ],
-            [
-              52.955274,
-              27.140779
-            ],
-            [
-              53.460476,
-              26.979357
-            ],
-            [
-              53.495872,
-              26.846628
-            ],
-            [
-              53.723775,
-              26.705326
-            ],
-            [
-              53.938557,
-              26.721396
-            ],
-            [
-              54.010645,
-              26.757703
-            ],
-            [
-              54.191183,
-              26.704955
-            ],
-            [
-              54.286604,
-              26.732242
-            ],
-            [
-              54.405731,
-              26.595207
-            ],
-            [
-              54.55954,
-              26.590413
-            ],
-            [
-              54.621207,
-              26.500852
-            ],
-            [
-              54.724402,
-              26.514819
-            ],
-            [
-              54.793198,
-              26.496383
-            ],
-            [
-              54.971735,
-              26.618675
-            ],
-            [
-              55.061804,
-              26.646058
-            ],
-            [
-              55.09942,
-              26.696389
-            ],
-            [
-              55.213033,
-              26.731002
-            ],
-            [
-              55.23823,
-              26.777923
-            ],
-            [
-              55.333557,
-              26.787397
-            ],
-            [
-              55.378327,
-              26.752158
-            ],
-            [
-              55.465038,
-              26.751305
-            ],
-            [
-              55.559356,
-              26.806782
-            ],
-            [
-              55.562611,
-              26.871147
-            ],
-            [
-              55.59029,
-              26.892575
-            ],
-            [
-              55.560614,
-              26.899077
-            ],
-            [
-              55.535554,
-              26.868785
-            ],
-            [
-              55.493504,
-              26.885235
-            ],
-            [
-              55.541014,
-              26.887165
-            ],
-            [
-              55.638935,
-              26.980152
-            ],
-            [
-              55.746242,
-              26.973419
-            ],
-            [
-              55.782454,
-              27.001114
-            ],
-            [
-              55.94986,
-              27.022197
-            ],
-            [
-              55.982579,
-              27.069653
-            ],
-            [
-              56.13513,
-              27.152977
-            ],
-            [
-              56.217897,
-              27.145044
-            ],
-            [
-              56.220516,
-              27.163109
-            ],
-            [
-              56.371029,
-              27.188743
-            ],
-            [
-              56.718208,
-              27.149602
-            ],
-            [
-              56.802693,
-              27.122901
-            ],
-            [
-              56.882795,
-              26.997374
-            ],
-            [
-              56.952405,
-              26.994961
-            ],
-            [
-              56.953166,
-              26.941916
-            ],
-            [
-              56.925611,
-              26.947305
-            ],
-            [
-              57.035581,
-              26.787124
-            ],
-            [
-              57.075058,
-              26.642158
-            ],
-            [
-              57.082412,
-              26.50632
-            ],
-            [
-              57.052374,
-              26.455442
-            ],
-            [
-              57.091903,
-              26.440277
-            ],
-            [
-              57.067886,
-              26.430928
-            ],
-            [
-              57.069704,
-              26.365981
-            ],
-            [
-              57.138749,
-              26.239044
-            ],
-            [
-              57.222646,
-              26.175116
-            ],
-            [
-              57.190514,
-              26.038127
-            ],
-            [
-              57.253686,
-              25.975728
-            ],
-            [
-              57.304112,
-              25.870411
-            ],
-            [
-              57.299101,
-              25.823457
-            ],
-            [
-              57.347135,
-              25.782392
-            ],
-            [
-              57.628201,
-              25.735508
-            ],
-            [
-              57.634393,
-              25.741823
-            ],
-            [
-              57.626708,
-              25.753434
-            ],
-            [
-              57.626851,
-              25.759498
-            ],
-            [
-              57.702493,
-              25.760334
-            ],
-            [
-              57.818725,
-              25.696575
-            ],
-            [
-              57.77859,
-              25.642478
-            ],
-            [
-              57.94339,
-              25.701144
-            ],
-            [
-              58.027442,
-              25.603098
-            ],
-            [
-              58.121765,
-              25.559009
-            ],
-            [
-              58.385982,
-              25.600746
-            ],
-            [
-              58.795581,
-              25.574307
-            ],
-            [
-              58.914616,
-              25.514724
-            ],
-            [
-              59,
-              25.428909
-            ],
-            [
-              59,
-              24.870985
-            ],
-            [
-              57.500009,
-              25.000022
-            ],
-            [
-              56.75002,
-              25.583343
-            ],
-            [
-              56.749696,
-              26.167038
-            ],
-            [
-              56.450058,
-              26.680195
-            ],
-            [
-              55.333326,
-              25.633363
-            ],
-            [
-              51.167017,
-              26.91656
-            ],
-            [
-              50.916536,
-              27.083514
-            ],
-            [
-              49.450986,
-              29.002852
-            ],
-            [
-              49.663303,
-              29.222503
-            ],
-            [
-              48.61381,
-              29.925023
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name:fa": "اطلاعیه هوانوردی · تغییر در منطقه پروازی · خلیج فارس و دریای عمان، غرب نصف‌النهار ۵۹ درجه شرقی",
-        "description": "به همه پروازها هشدار داده می‌شود که به دلیل مسائل امنیتی، ممکن است محدوده خطر یا درگیری به آب‌های آزاد در منطقه اطلاعات پروازی تهران، شامل خلیج فارس و بخش غربی دریای عمان (غرب مدار ۵۹ درجه شرقی) گسترش یابد.",
-        "notamNumber": "A2748/26",
-        "fir": "منطقه پروازی تهران (ایران)",
-        "notamCategory": "تغییر در منطقه اطلاعات پرواز (FIR)",
-        "validFrom": "۱۴۰۵/۰۹/۱۵، ۰۹:۲۷",
-        "validTo": "۱۴۰۵/۱۰/۲۱، ۰۰:۰۰",
-        "shapeSource": "پهنه دریایی نام‌برده در نوتام (در محدوده منطقه پروازی)",
-        "notamSource": "FAA NMS-API",
-        "date": 1796536620,
-        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
-        "replaces": "A2571/26",
-        "fir:en": "Tehran FIR (Iran)",
-        "notamCategory:en": "Change in the flight information region (FIR)",
-        "validFrom:en": "2026-12-06 09:27",
-        "validTo:en": "2027-01-11 00:00",
-        "flBand:en": "From ground level to unlimited",
-        "shapeSource:en": "The sea area named in the NOTAM (within the flight region)",
-        "fir:ar": "منطقة طيران طهران (إيران)",
-        "notamCategory:ar": "تغيير في منطقة معلومات الطيران (FIR)",
-        "validFrom:ar": "2026-12-06 09:27",
-        "validTo:ar": "2027-01-11 00:00",
-        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
-        "shapeSource:ar": "المنطقة البحرية المذكورة في الإشعار (ضمن منطقة الطيران)",
-        "fir:he": "מרחב הטיסה טהראן (איראן)",
-        "notamCategory:he": "שינוי באזור מידע הטיסה (FIR)",
-        "validFrom:he": "2026-12-06 09:27",
-        "validTo:he": "2027-01-11 00:00",
-        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
-        "shapeSource:he": "אזור הים הנזכר בנוטאם (בתוך מרחב הטיסה)",
-        "fir:tr": "Tahran uçuş bölgesi (İran)",
-        "notamCategory:tr": "Uçuş bilgi bölgesinde (FIR) değişiklik",
-        "validFrom:tr": "2026-12-06 09:27",
-        "validTo:tr": "2027-01-11 00:00",
-        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
-        "shapeSource:tr": "NOTAM'da adı geçen deniz alanı (uçuş bölgesi içinde)",
-        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
-        "notamCategory:ckb": "گۆڕانکاری لە ناوچەی زانیاری فڕین (FIR)",
-        "validFrom:ckb": "2026-12-06 09:27",
-        "validTo:ckb": "2027-01-11 00:00",
-        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
-        "shapeSource:ckb": "ناوچە دەریاییەکەی ناو نۆتام (لە سنووری ناوچەی فڕین)",
-        "name:en": "Aeronautical Notice · Change in Flight Zone · Persian Gulf and Sea of Oman, West of 59 Degrees East Meridian",
-        "description:en": "All flights are warned that due to security issues, the danger or conflict zone may expand to international waters in the Tehran Flight Information Region, including the Persian Gulf and the western part of the Sea of Oman (west of the 59 degrees east parallel).",
-        "name:ar": "إشعار طيران · تغيير في منطقة الطيران · الخليج العربي وبحر عمان، غرب خط الطول 59 درجة شرقاً",
-        "description:ar": "يتم تحذير جميع الرحلات الجوية من أنه لأسباب أمنية، قد تتوسع منطقة الخطر أو النزاع إلى المياه الدولية في منطقة معلومات الطيران بطهران، بما في ذلك الخليج العربي والجزء الغربي من بحر عمان (غرب خط الطول 59 درجة شرقاً).",
-        "name:he": "הודעה לתעופה (NOTAM) · שינוי באזור הטיסה · המפרץ הפרסי ומפרץ עומאן, ממערב לקו האורך 59 מעלות מזרח",
-        "description:he": "כל הטיסות מוזהרות כי מסיבות ביטחוניות, אזור הסכנה או העימות עשוי להתרחב למים הבינלאומיים באזור מידע הטיסה של טהראן, כולל המפרץ הפרסי והחלק המערבי של מפרץ עומאן (ממערב לקו האורך 59 מעלות מזרח).",
-        "name:tr": "Havacılık Bildirisi · Uçuş Bölgesinde Değişiklik · Basra Körfezi ve Umman Denizi, 59 Doğu Meridyeninin Batısı",
-        "description:tr": "Tüm uçuşlara, güvenlik sorunları nedeniyle tehlike veya çatışma bölgesinin Tahran Uçuş Bilgi Bölgesindeki açık denizlere, Basra Körfezi ve Umman Denizi'nin batı kısmını (59 Doğu meridyeninin batısı) kapsayacak şekilde genişleyebileceği konusunda uyarıda bulunulmaktadır.",
-        "name:ckb": "ئاگاداریی فڕۆکەوانی · گۆڕانکاری لە ناوچەی فڕیندا · کەنداوی فارس و دەریای عومان، ڕۆژئاوای هێڵی درێژیی ٥٩ی ڕۆژهەڵات",
-        "description:ckb": "هۆشداری دراوە بە هەموو فڕۆکەکان کە بەهۆی کێشە ئەمنییەکانەوە، ڕەنگە مەودای مەترسی یان پێکدادان بۆ سەر ئاوە نێودەوڵەتییەکانی ناوچەی زانیاریی فڕینی تاران، لەوانەش کەنداوی فارس و بەشی ڕۆژئاوایی دەریای عومان (ڕۆژئاوای بازنەی پانیی ٥٩ی ڕۆژهەڵات) پەرە بسێنێت.",
-        "id": "Mzg6bm90YW0tb2lpeC1hMjc0OC0yNg",
-        "publicId": "Mzg6bm90YW0tb2lpeC1hMjc0OC0yNg",
-        "sourceId": "notam-oiix-a2748-26",
-        "layerId": 38,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": "2027-01-10T20:30:00.000Z",
-        "createdAt": "2026-12-06T06:34:26.967Z",
-        "updatedAt": "2026-12-06T06:34:26.967Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 138760,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              57.133333,
-              25.766667
-            ],
-            [
-              56.833333,
-              25.716667
-            ],
-            [
-              57.183333,
-              25.2
-            ],
-            [
-              57.8,
-              24.666667
-            ],
-            [
-              58.8,
-              24.366667
-            ],
-            [
-              59.35,
-              23.983333
-            ],
-            [
-              60.9,
-              22.733333
-            ],
-            [
-              61.383333,
-              20.716667
-            ],
-            [
-              64.2,
-              20.5
-            ],
-            [
-              64.916667,
-              22.733333
-            ],
-            [
-              65.666667,
-              23.433333
-            ],
-            [
-              61.35,
-              24.7
-            ],
-            [
-              61.416667,
-              24.8
-            ],
-            [
-              59.433333,
-              25.133333
-            ],
-            [
-              58.966667,
-              25.116667
-            ],
-            [
-              57.5,
-              25.483333
-            ],
-            [
-              57.133333,
-              25.766667
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name:fa": "اطلاعیه هوانوردی · تغییر در منطقه پروازی · منطقه پروازی تهران (ایران)",
-        "description": "سازمان هواپیمایی کشوری ایران هشدار ایمنی و امنیتی حریم هوایی صادر کرده است. وضعیت خطرناکی بر فراز آب‌های آزاد در محدوده مشخص‌شده، از سطح دریا تا سطح پرواز ۱۰۰ وجود دارد. این هشدار به دلیل افزایش فعالیت‌های نظامی و نیروی دریایی، جنگ الکترونیک و آمادگی دفاع هوایی صادر شده که موجب افزایش خطراتی مانند اشتباه در شناسایی هواپیماهای مسافربری، محدودیت‌ها یا تغییر مسیرهای ناگهانی حریم هوایی، اختلال در سامانه ناوبری ماهواره‌ای و ارتباطات، افزایش رهگیری‌های نظامی و بستن مسیرهای هوایی با اطلاع قبلی کوتاه شده است. تمامی شرکت‌های هواپیمایی ایرانی باید احتیاط کامل را رعایت کرده، پیش از هر پرواز ارزیابی‌های ریسک بیشتری انجام دهند و دستورالعمل‌های کنترل ترافیک هوایی نظامی و کشوری را فوراً اجرا کنند.",
-        "notamNumber": "A2749/26",
-        "fir": "منطقه پروازی تهران (ایران)",
-        "notamCategory": "تغییر در منطقه اطلاعات پرواز (FIR)",
-        "validFrom": "۱۴۰۵/۰۹/۱۵، ۰۹:۴۶",
-        "validTo": "۱۴۰۵/۱۰/۲۱، ۰۰:۰۰",
-        "shapeSource": "محدوده‌ای با مختصات اعلام‌شده در نوتام",
-        "notamSource": "FAA NMS-API",
-        "date": 1796537760,
-        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
-        "replaces": "A2641/26",
-        "fir:en": "Tehran FIR (Iran)",
-        "notamCategory:en": "Change in the flight information region (FIR)",
-        "validFrom:en": "2026-12-06 09:46",
-        "validTo:en": "2027-01-11 00:00",
-        "flBand:en": "From ground level to unlimited",
-        "shapeSource:en": "Area with the coordinates stated in the NOTAM",
-        "fir:ar": "منطقة طيران طهران (إيران)",
-        "notamCategory:ar": "تغيير في منطقة معلومات الطيران (FIR)",
-        "validFrom:ar": "2026-12-06 09:46",
-        "validTo:ar": "2027-01-11 00:00",
-        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
-        "shapeSource:ar": "منطقة بالإحداثيات المذكورة في الإشعار",
-        "fir:he": "מרחב הטיסה טהראן (איראן)",
-        "notamCategory:he": "שינוי באזור מידע הטיסה (FIR)",
-        "validFrom:he": "2026-12-06 09:46",
-        "validTo:he": "2027-01-11 00:00",
-        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
-        "shapeSource:he": "אזור לפי הקואורדינטות שבנוטאם",
-        "fir:tr": "Tahran uçuş bölgesi (İran)",
-        "notamCategory:tr": "Uçuş bilgi bölgesinde (FIR) değişiklik",
-        "validFrom:tr": "2026-12-06 09:46",
-        "validTo:tr": "2027-01-11 00:00",
-        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
-        "shapeSource:tr": "NOTAM'da belirtilen koordinatlara göre alan",
-        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
-        "notamCategory:ckb": "گۆڕانکاری لە ناوچەی زانیاری فڕین (FIR)",
-        "validFrom:ckb": "2026-12-06 09:46",
-        "validTo:ckb": "2027-01-11 00:00",
-        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
-        "shapeSource:ckb": "ناوچەیەک بە کۆردیناتە ڕاگەیەنراوەکانی ناو نۆتام",
-        "name:en": "Aviation Notice · Change in Flight Zone · Tehran Flight Zone (Iran)",
-        "description:en": "The Civil Aviation Organization of Iran has issued a safety and security warning for the airspace. A hazardous situation exists over international waters within the designated area, from sea level up to flight level 100. This warning has been issued due to increased military and naval activities, electronic warfare, and air defense readiness, which have led to increased risks such as misidentification of passenger aircraft, airspace restrictions or sudden route changes, disruption of satellite navigation and communication systems, increased military interceptions, and the closure of air routes with short prior notice. All Iranian airlines must exercise extreme caution, conduct additional risk assessments prior to each flight, and immediately implement military and civil air traffic control instructions.",
-        "name:ar": "إشعار طيران · تغيير في منطقة الطيران · منطقة طهران الجوية (إيران)",
-        "description:ar": "أصدرت سازمان الطيران المدني الإيراني تحذيرًا بشأن سلامة وأمن المجال الجوي. يوجد وضع خطير فوق المياه الدولية في المنطقة المحspecifiedد، من مستوى البحر حتى مستوى الطيران 100. تم إصدار هذا التحذير بسبب زيادة الأنشطة العسكرية والبحرية، والحرب الإلكترونية، والجاهزية للدفاع الجوي، مما يؤدي إلى زيادة المخاطر مثل الخطأ في التعرف على طائرات الركاب، أو القيود، أو التغييرات المفاجئة في مسارات المجال الجوي، والاضطراب في نظام الملاحة عبر الأقمار الصناعية والاتصالات، وزيادة الاعتراضات العسكرية، وإغلاق المسارات الجوية بإشعار مسبق قصير. يجب على جميع شركات الطيران الإيرانية توخي الحذر التام، وإجراء المزيد من تقييمات المخاطر قبل كل رحلة، وتنفيذ تعليمات مراقبة الحركة الجوية العسكرية والمدنية فورًا.",
-        "name:he": "הודעה לתעופה · שינוי באזור הטיסה · אזור הטיסה טהראן (איראן)",
-        "description:he": "ארגון התעופה האזרחית של איראן הנפיק אזהרת בטיחות ואבטחה למרחב האווירי. קיים מצב מסוכן מעל המים הבינלאומיים במתחם המוגדר, מגובה הים ועד לנתיב טיסה 100. אזהרה זו הונפקה עקב עלייה בפעילויות הצבאיות והימיות, לוחמה אלקטרונית ומוכנות של ההגנה האווירית, המגבירות סיכונים כגון טעות בזיהוי מטוסים אזרחיים, הגבלות או שינויי מסלול פתאומיים במרחב האווירי, שיבושים במערכות הניווט הלווייני והתקשורת, עלייה ביירוטים צבאיים וסגירת נתיבי אוויר בהתרעה קצרה מראש. על כל חברות התעופה האיראניות לנקוט משנה זהירות, לבצע הערכות סיכון נוספות לפני כל טיסה וליישם מיד את הנחיות בקרת התנועה האווירית הצבאית והאזרחית.",
-        "name:tr": "Havacılık Bildirisi · Uçuş Bölgesinde Değişiklik · Tahran Uçuş Bölgesi (İran)",
-        "description:tr": "İran Sivil Havacılık Kurumu hava sahası güvenlik ve emniyet uyarısı yayınlamıştır. Belirlenen sınır içerisindeki açık denizler üzerinde, deniz seviyesinden 100 uçuş seviyesine kadar tehlikeli bir durum söz konusudur. Bu uyarı; askeri ve deniz kuvvetleri faaliyetlerinin artması, elektronik harp ve hava savunma hazırlığı nedeniyle; yolcu uçaklarının teşhisinde hata riski, hava sahası kısıtlamaları veya ani rota değişiklikleri, uydu seyrüsefer sistemi ve iletişimde aksamalar, askeri önlemelerin artması ve kısa önceden bildirimle hava yollarının kapatılması gibi risklerin artması sebebiyle yayınlanmıştır. Tüm İran havayolu şirketleri tam bir ihtiyat göstermeli, her uçuş öncesinde daha fazla risk değerlendirmesi yapmalı ve askeri ile sivil hava trafik kontrol talimatlarını derhal uygulamalıdır.",
-        "name:ckb": "ئاگاداریی فڕۆکەوانی · گۆڕانکاری لە ناوچەی فڕیندا · ناوچەی فڕینی تاران (ئایران)",
-        "description:ckb": "ڕێکخراوی فڕۆکەوانیی مەدەنیی ئایران هۆشداریی سەلامەتی و ئەمنیی بۆ سنووری ئاسمانی دەرکردووە. دۆخێکی مەترسیدار لەسەر ئاوە نێودەوڵەتییەکان لە ناوچەی دیاریکراودا، لە ئاستی دەریاوە هەتا ئاستی فڕینی 100 بوونی هەیە. ئەم هۆشدارییە بەهۆی زیادبوونی چالاکییە سەربازییەکان و هێزی دەریایی، جەنگی ئەلیکترۆنی و ئامادەییی بەرگریی ئاسمانی دەرچووە کە بووەتە هۆی زیادبوونی مەترسییەکان وەک هەڵە لە ناسینەوەی فڕۆکە نەفەرھەڵگرەکان، سنووردارکردن یان گۆڕینی لەناکاوی ڕێڕەوەکانی سنووری ئاسمانی، تێکچوون لە سیستەمی ناوبریی مانگی دەستکرد و پەیوەندییەکان، زیادبوونی بەدواداچوونە سەربازییەکان و داخستنی ڕێڕەوە ئاسمانییەکان بە ئاگاداری پێشوەختەی کورت. هەموو کۆمپانیا فڕۆکەوانییە ئ ایرانییەکان دەبێت زۆرترین وریا بگرنە بەر، پێش هەر فڕینێک هەسەنگاندنی مەترسیی زیاتر ئەنجام بدەن و ڕێنماییەکانی کۆنتڕۆڵی هاتوچۆی ئاسمانیی سەربازی و مەدەنی دەستبەجێ جێبەجێ بکەن.",
-        "id": "Mzg6bm90YW0tb2lpeC1hMjc0OS0yNg",
-        "publicId": "Mzg6bm90YW0tb2lpeC1hMjc0OS0yNg",
-        "sourceId": "notam-oiix-a2749-26",
-        "layerId": 38,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": "2027-01-10T20:30:00.000Z",
-        "createdAt": "2026-12-06T06:34:32.159Z",
-        "updatedAt": "2026-12-06T06:34:32.159Z"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 138849,
       "geometry": {
         "type": "Polygon",
@@ -1649,114 +693,6 @@
         "expirationDate": "2027-01-16T14:30:00.000Z",
         "createdAt": "2026-12-13T11:21:31.828Z",
         "updatedAt": "2026-12-13T11:21:31.828Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 139932,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              46,
-              35.85
-            ],
-            [
-              46.1,
-              35.93333
-            ],
-            [
-              46.11667,
-              36
-            ],
-            [
-              46,
-              36
-            ],
-            [
-              46,
-              35.85
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · بانه (OID125)",
-        "description": "پیرو صفحه کتابراهنمای اطلاعات هوانوردی (AIP)، منطقه ممنوعه مشخص‌شده فعال شده است.",
-        "notamNumber": "A2890/26",
-        "fir": "منطقه پروازی تهران (ایران)",
-        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
-        "validFrom": "۱۴۰۵/۱۰/۰۱، ۰۸:۰۰",
-        "validTo": "۱۴۰۵/۱۰/۱۰، ۲۲:۰۰",
-        "shapeSource": "منطقه OID125 طبق AIP ایران",
-        "notamSource": "FAA NMS-API",
-        "date": 1797913800,
-        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
-        "areaCodes": "OID125",
-        "city": "شهرستان بانه",
-        "province": "استان کردستان",
-        "fir:en": "Tehran FIR (Iran)",
-        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
-        "validFrom:en": "2026-12-22 08:00",
-        "validTo:en": "2026-12-31 22:00",
-        "flBand:en": "From ground level to unlimited",
-        "shapeSource:en": "Area OID125 per Iran AIP",
-        "fir:ar": "منطقة طيران طهران (إيران)",
-        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
-        "validFrom:ar": "2026-12-22 08:00",
-        "validTo:ar": "2026-12-31 22:00",
-        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
-        "shapeSource:ar": "المنطقة OID125 وفق AIP إيران",
-        "fir:he": "מרחב הטיסה טהראן (איראן)",
-        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
-        "validFrom:he": "2026-12-22 08:00",
-        "validTo:he": "2026-12-31 22:00",
-        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
-        "shapeSource:he": "אזור OID125 לפי AIP איראן",
-        "fir:tr": "Tahran uçuş bölgesi (İran)",
-        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
-        "validFrom:tr": "2026-12-22 08:00",
-        "validTo:tr": "2026-12-31 22:00",
-        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
-        "shapeSource:tr": "İran AIP'ye göre OID125 bölgesi",
-        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
-        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
-        "validFrom:ckb": "2026-12-22 08:00",
-        "validTo:ckb": "2026-12-31 22:00",
-        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
-        "shapeSource:ckb": "ناوچەی OID125 بەپێی AIP ئێران",
-        "name:en": "Aeronautical Notice · Airspace Restriction · Baneh (OID125)",
-        "description:en": "Pursuant to the Aeronautical Information Publication (AIP) manual page, the specified prohibited area has been activated.",
-        "city:en": "Baneh County",
-        "province:en": "Kurdistan",
-        "name:ar": "إشعار الطيران · قيود المجال الجوي · بانه (OID125)",
-        "description:ar": "وفقاً لصفحة دليل معلومات الطيران (AIP)، تم تفعيل المنطقة المحظورة المحمية المحددة.",
-        "city:ar": "مقاطعة بانه",
-        "province:ar": "كردستان",
-        "name:he": "הודעת תעופה · הגבלת המרחב האווירי · באנה (OID125)",
-        "description:he": "בהמשך לפרק מדריך המידע התעופתי (AIP), האזור האסור שצוין הופעל.",
-        "city:he": "באנה",
-        "province:he": "כורדיסטאן",
-        "name:tr": "Havacılık Bildirisi · Hava Sahası Kısıtlaması · Bane (OID125)",
-        "description:tr": "Havacılık Bilgi El Kitabı (AIP) sayfasına istinaden, belirlenen yasak bölge aktif hale getirilmiştir.",
-        "city:tr": "Bane",
-        "province:tr": "Kürdistan",
-        "name:ckb": "ئاگاداریی فڕۆکەوانی · سنووردارکردنی بۆشاییی ئاسمانی · بانە (OID125)",
-        "description:ckb": "بەپێی پەڕەی کتێبی ڕێنوێنیی زانیاریی فڕۆکەوانی (AIP)، ناوچە قەدەغەکراوە دیاریکراوەکە چالاک کراوە.",
-        "city:ckb": "بانە",
-        "province:ckb": "کوردستان",
-        "id": "Mzg6bm90YW0tb2lpeC1hMjg5MC0yNg",
-        "publicId": "Mzg6bm90YW0tb2lpeC1hMjg5MC0yNg",
-        "sourceId": "notam-oiix-a2890-26",
-        "layerId": 38,
-        "type": "location",
-        "status": "active",
-        "urgency": null,
-        "verificationTag": null,
-        "expirationDate": "2026-12-31T18:30:00.000Z",
-        "createdAt": "2026-12-19T07:12:13.192Z",
-        "updatedAt": "2026-12-19T07:12:13.192Z"
       }
     },
     {
@@ -5875,10 +4811,2762 @@
         "createdAt": "2026-12-28T08:16:49.780Z",
         "updatedAt": "2026-12-28T08:16:49.780Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141281,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              57.133333,
+              25.766667
+            ],
+            [
+              56.833333,
+              25.716667
+            ],
+            [
+              57.183333,
+              25.2
+            ],
+            [
+              57.8,
+              24.666667
+            ],
+            [
+              58.8,
+              24.366667
+            ],
+            [
+              59.35,
+              23.983333
+            ],
+            [
+              60.9,
+              22.733333
+            ],
+            [
+              61.383333,
+              20.716667
+            ],
+            [
+              64.2,
+              20.5
+            ],
+            [
+              64.916667,
+              22.733333
+            ],
+            [
+              65.666667,
+              23.433333
+            ],
+            [
+              61.35,
+              24.7
+            ],
+            [
+              61.416667,
+              24.8
+            ],
+            [
+              59.433333,
+              25.133333
+            ],
+            [
+              58.966667,
+              25.116667
+            ],
+            [
+              57.5,
+              25.483333
+            ],
+            [
+              57.133333,
+              25.766667
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · تغییر در منطقه پروازی · منطقه پروازی تهران (ایران)",
+        "description": "سازمان هواپیمایی کشوری ایران هشدار ایمنی و امنیتی فضای حوزه‌ای صادر کرده است. وضعیت خطرناکی آب‌های آزاد را در محدوده مشخص‌شده از سطح دریا تا سطح پرواز ۱۰۰ تهدید می‌کند. این هشدار به دلیل افزایش فعالیت‌های نظامی و نیروی دریایی، جنگ الکترونیک و آمادگی دفاع هوایی صادر شده و مخاطراتی مانند شناسایی اشتباه هواپیماهای مسافربری، محدودیت یا تغییر مسیر ناگهانی، اختلال در سامانه ناوبری و ارتباطات، رهگیری‌های نظامی و بسته‌شدن کوتاه‌مدت مسیرها را به همراه دارد. کلیه شرکت‌های هواپیمایی ایرانی باید احتیاط کامل را رعایت کنند، ارزیابی مخاطرات انجام دهند و دستورالعمل‌های کنترل ترافیک هوایی را بلافاصله اجرا نمایند.",
+        "notamNumber": "A2973/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "تغییر در منطقه اطلاعات پرواز (FIR)",
+        "validFrom": "۱۴۰۵/۱۰/۰۹، ۱۲:۳۰",
+        "validTo": "۱۴۰۵/۱۱/۱۱، ۰۰:۰۰",
+        "shapeSource": "محدوده‌ای با مختصات اعلام‌شده در نوتام",
+        "notamSource": "FAA NMS-API",
+        "date": 1798621200,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "replaces": "A2749/26",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Change in the flight information region (FIR)",
+        "validFrom:en": "2026-12-30 12:30",
+        "validTo:en": "2027-01-31 00:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area with the coordinates stated in the NOTAM",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تغيير في منطقة معلومات الطيران (FIR)",
+        "validFrom:ar": "2026-12-30 12:30",
+        "validTo:ar": "2027-01-31 00:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "منطقة بالإحداثيات المذكورة في الإشعار",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "שינוי באזור מידע הטיסה (FIR)",
+        "validFrom:he": "2026-12-30 12:30",
+        "validTo:he": "2027-01-31 00:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור לפי הקואורדינטות שבנוטאם",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Uçuş bilgi bölgesinde (FIR) değişiklik",
+        "validFrom:tr": "2026-12-30 12:30",
+        "validTo:tr": "2027-01-31 00:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "NOTAM'da belirtilen koordinatlara göre alan",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "گۆڕانکاری لە ناوچەی زانیاری فڕین (FIR)",
+        "validFrom:ckb": "2026-12-30 12:30",
+        "validTo:ckb": "2027-01-31 00:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەیەک بە کۆردیناتە ڕاگەیەنراوەکانی ناو نۆتام",
+        "name:en": "Aviation Notice · Change in Flight Zone · Tehran Flight Zone (Iran)",
+        "description:en": "The Civil Aviation Organization of Iran has issued a safety and security advisory for its airspace. A hazardous situation threatens open waters within the designated area from sea level up to flight level 100. This warning has been issued due to increased military and naval activities, electronic warfare, and air defense readiness, and carries risks such as misidentification of passenger aircraft, sudden restrictions or rerouting, disruption of navigation and communication systems, military interceptions, and short-term route closures. All Iranian airlines must exercise extreme caution, conduct risk assessments, and immediately follow air traffic control instructions.",
+        "name:ar": "إشعار طيران · تغيير في منطقة الطيران · منطقة طيران طهران (إيران)",
+        "description:ar": "أصدرت منظمة الطيران المدني الإيرانية تحذيرا لسلامة وأمن المجال الجوي الإقليمي. يهدد وضع خطير المياه الدولية في النطاق المحدد من مستوى البحر حتى مستوى الطيران 100. تم إصدار هذا التحذير بسبب زيادة الأنشطة العسكرية والبحرية، والحرب الإلكترونية، والجاهزية للدفاع الجوي، ويحمل معه مخاطر مثل التعرف الخاطئ على طائرات الركاب، أو القيود أو التغيير المفاجئ للمسار، والاضطراب في نظام الملاحة والاتصالات، والاعتراضات العسكرية، وإغلاق المسارات لفترات قصيرة. يجب على جميع شركات الطيران الإيرانية توخي الحذر التام، وإجراء تقييم للمخاطر، وتنفيذ تعليمات مراقبة الحركة الجوية فوراً.",
+        "name:he": "הודעת תעופה · שינוי באזור הטיסה · אזור הטיסה טהראן (איראן)",
+        "description:he": "רשות התעופה האזרחית של איראן הנפיקה אזהרת בטיחות וביטחון במרחב האווירי האזורי. מצב מסוכן מאיים על המים הבינלאומיים במתחם המוגדר מפני הים ועד לגובה טיסה 100. אזהרה זו הונפקה עקב עלייה בפעילויות הצבאיות והימיות, לוחמה אלקטרונית וכושר כוננות של ההגנה האווירית, והיא טומנת בחובה סיכונים כגון זיהוי שגוי של מטוסים אזרחיים, הגבלות או שינויי נתיב פתאומיים, שיבוש במערכות הניווט והתקשורת, יירוטים צבאיים וסגירה לפרק זמן קצר של נתיבים. על כל חברות התעופה האיראניות לנקוט זהירות מרבית, לבצע הערכת סיכונים וליישם באופן מיידי את הנחיות בקרת התעופה האווירית.",
+        "name:tr": "Havacılık Duyurusu · Uçuş Bölgesinde Değişiklik · Tahran Uçuş Bölgesi (İran)",
+        "description:tr": "İran Sivil Havacılık Kurumu bir bölge hava sahası için güvenlik ve emniyet uyarısı yayınladı. Deniz seviyesinden 100. uçuş seviyesine kadar belirlenen alanda açık suları tehlikeli bir durum tehdit ediyor. Bu uyarı; artan askeri ve donanma faaliyetleri, elektronik harp ve hava savunma hazırlığı nedeniyle yayınlanmış olup yolcu uçaklarının yanlış tanımlanması, kısıtlamalar veya ani rota değişiklikleri, seyrüsefer ve iletişim sistemlerinde parazit, askeri önlemeler ve rotaların kısa süreli kapatılması gibi riskler barındırmaktadır. Tüm İran havayolu şirketleri azami dikkat göstermeli, risk değerlendirmesi yapmalı ve hava trafik kontrol talimatlarını derhal uygulamalıdır.",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · گۆڕانکاری لە ناوچەی فڕیندا · ناوچەی فڕینی تاران (ئایران)",
+        "description:ckb": "رێکخراوی فڕۆکەوانیی مەدەنیی ئایران هۆشدارییەکی سەلامەتی و ئەمنیی بۆ ئاسمانی ناوچەکە دەرکردووە. دۆخێکی مەترسیدار دەریائازادەکان لەو سنوورە دیاریکراوەدا لە ڕووی دەریاوە هەتا بەرزیی فڕینی 100 دەخاتە مەترسییەوە. ئەم هۆشدارییە بەهۆی زیادبوونی چالاکییە سەربازییەکان و هێزی دەریایی، جەنگی ئەلیکترۆنی و ئامادەییی بەرگریی ئاسمانییەوە دەرچووە و مەترسیی وەکوو ناسینەوەی هەڵەی فڕۆکە گەشتیارییەکان، سنووردارکردن یان گۆڕینی لەکاوپڕی ڕێڕەو، تێکچوون لە سیستەمی ئاراستەپێکردن و پەیوەندییەکان، بەدواداچوونی سەربازی و داخستنی کورتخایەنی ڕێڕەکەکان بەدوای خۆیدا دەهێنێت. گشت کۆمپانیا فڕۆکەوانییە ئایرانییەکان دەبێت تەواوی وریايی بپارێزن، هەڵسەنگاندنی مەترسییەکان ئەنجام بدەن و ڕێنماییەکانی کۆنتڕۆڵی هاتوچۆی ئاسمانی دەستبەجێ جێبەجێ بکەن.",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjk3My0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjk3My0yNg",
+        "sourceId": "notam-oiix-a2973-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-30T20:30:00.000Z",
+        "createdAt": "2026-12-30T09:33:52.332Z",
+        "updatedAt": "2026-12-30T09:33:52.332Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141282,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              48.61381,
+              29.925023
+            ],
+            [
+              48.658639,
+              29.938191
+            ],
+            [
+              48.633231,
+              29.966377
+            ],
+            [
+              48.685111,
+              30.020705
+            ],
+            [
+              48.8792,
+              30.01314
+            ],
+            [
+              48.928601,
+              30.034824
+            ],
+            [
+              48.951514,
+              30.18637
+            ],
+            [
+              48.922851,
+              30.246492
+            ],
+            [
+              48.82202,
+              30.335616
+            ],
+            [
+              48.877697,
+              30.318631
+            ],
+            [
+              48.88051,
+              30.361605
+            ],
+            [
+              48.925427,
+              30.410026
+            ],
+            [
+              49.009811,
+              30.400425
+            ],
+            [
+              49.051542,
+              30.423214
+            ],
+            [
+              49.031771,
+              30.456116
+            ],
+            [
+              49.064861,
+              30.424538
+            ],
+            [
+              49.111699,
+              30.428711
+            ],
+            [
+              49.099567,
+              30.519525
+            ],
+            [
+              49.168168,
+              30.514467
+            ],
+            [
+              49.194248,
+              30.48712
+            ],
+            [
+              49.208059,
+              30.511614
+            ],
+            [
+              49.197349,
+              30.46793
+            ],
+            [
+              49.246282,
+              30.464739
+            ],
+            [
+              49.241144,
+              30.430236
+            ],
+            [
+              49.269812,
+              30.465476
+            ],
+            [
+              49.321618,
+              30.472672
+            ],
+            [
+              49.293731,
+              30.456409
+            ],
+            [
+              49.310693,
+              30.436803
+            ],
+            [
+              49.285553,
+              30.447291
+            ],
+            [
+              49.251757,
+              30.428283
+            ],
+            [
+              49.261579,
+              30.410039
+            ],
+            [
+              49.212763,
+              30.400926
+            ],
+            [
+              49.215259,
+              30.395922
+            ],
+            [
+              49.225778,
+              30.394699
+            ],
+            [
+              49.239667,
+              30.384183
+            ],
+            [
+              49.259894,
+              30.395278
+            ],
+            [
+              49.268892,
+              30.391902
+            ],
+            [
+              49.241358,
+              30.373204
+            ],
+            [
+              49.221742,
+              30.392019
+            ],
+            [
+              49.214332,
+              30.377703
+            ],
+            [
+              49.247323,
+              30.363095
+            ],
+            [
+              49.2285,
+              30.344669
+            ],
+            [
+              49.266775,
+              30.312065
+            ],
+            [
+              49.238286,
+              30.305867
+            ],
+            [
+              49.2598,
+              30.291388
+            ],
+            [
+              49.229908,
+              30.220716
+            ],
+            [
+              49.252274,
+              30.192456
+            ],
+            [
+              49.247135,
+              30.137324
+            ],
+            [
+              49.466195,
+              30.156972
+            ],
+            [
+              49.498663,
+              30.137789
+            ],
+            [
+              49.511679,
+              30.057684
+            ],
+            [
+              49.559418,
+              30.005343
+            ],
+            [
+              49.921749,
+              30.200449
+            ],
+            [
+              50.014471,
+              30.212758
+            ],
+            [
+              50.08484,
+              30.188067
+            ],
+            [
+              50.168367,
+              30.04392
+            ],
+            [
+              50.142624,
+              29.986645
+            ],
+            [
+              50.156276,
+              29.934998
+            ],
+            [
+              50.23413,
+              29.89706
+            ],
+            [
+              50.324775,
+              29.735758
+            ],
+            [
+              50.470845,
+              29.624539
+            ],
+            [
+              50.530887,
+              29.556539
+            ],
+            [
+              50.513878,
+              29.54774
+            ],
+            [
+              50.653733,
+              29.45852
+            ],
+            [
+              50.661361,
+              29.134644
+            ],
+            [
+              50.685888,
+              29.11417
+            ],
+            [
+              50.819756,
+              29.156
+            ],
+            [
+              50.848098,
+              29.104884
+            ],
+            [
+              50.922984,
+              29.06859
+            ],
+            [
+              50.900548,
+              28.935033
+            ],
+            [
+              50.83104,
+              28.993708
+            ],
+            [
+              50.810676,
+              28.918342
+            ],
+            [
+              50.892577,
+              28.821552
+            ],
+            [
+              50.960854,
+              28.820712
+            ],
+            [
+              50.929238,
+              28.840571
+            ],
+            [
+              50.96174,
+              28.877955
+            ],
+            [
+              51.002126,
+              28.860165
+            ],
+            [
+              51.069724,
+              28.697732
+            ],
+            [
+              51.097262,
+              28.496353
+            ],
+            [
+              51.176144,
+              28.351716
+            ],
+            [
+              51.287237,
+              28.229727
+            ],
+            [
+              51.274646,
+              28.165734
+            ],
+            [
+              51.295907,
+              28.159946
+            ],
+            [
+              51.300613,
+              28.152299
+            ],
+            [
+              51.276259,
+              28.131668
+            ],
+            [
+              51.332581,
+              28.088445
+            ],
+            [
+              51.398384,
+              27.929558
+            ],
+            [
+              51.431211,
+              27.92069
+            ],
+            [
+              51.445849,
+              27.952283
+            ],
+            [
+              51.502957,
+              27.882059
+            ],
+            [
+              51.548266,
+              27.888398
+            ],
+            [
+              51.701947,
+              27.824298
+            ],
+            [
+              51.831208,
+              27.847306
+            ],
+            [
+              52.039739,
+              27.84103
+            ],
+            [
+              52.200969,
+              27.701554
+            ],
+            [
+              52.434604,
+              27.646847
+            ],
+            [
+              52.493341,
+              27.610782
+            ],
+            [
+              52.61128,
+              27.466716
+            ],
+            [
+              52.673515,
+              27.450043
+            ],
+            [
+              52.667781,
+              27.396654
+            ],
+            [
+              52.576502,
+              27.385523
+            ],
+            [
+              52.695332,
+              27.292683
+            ],
+            [
+              52.955274,
+              27.140779
+            ],
+            [
+              53.460476,
+              26.979357
+            ],
+            [
+              53.495872,
+              26.846628
+            ],
+            [
+              53.723775,
+              26.705326
+            ],
+            [
+              53.938557,
+              26.721396
+            ],
+            [
+              54.010645,
+              26.757703
+            ],
+            [
+              54.191183,
+              26.704955
+            ],
+            [
+              54.286604,
+              26.732242
+            ],
+            [
+              54.405731,
+              26.595207
+            ],
+            [
+              54.55954,
+              26.590413
+            ],
+            [
+              54.621207,
+              26.500852
+            ],
+            [
+              54.724402,
+              26.514819
+            ],
+            [
+              54.793198,
+              26.496383
+            ],
+            [
+              54.971735,
+              26.618675
+            ],
+            [
+              55.061804,
+              26.646058
+            ],
+            [
+              55.09942,
+              26.696389
+            ],
+            [
+              55.213033,
+              26.731002
+            ],
+            [
+              55.23823,
+              26.777923
+            ],
+            [
+              55.333557,
+              26.787397
+            ],
+            [
+              55.378327,
+              26.752158
+            ],
+            [
+              55.465038,
+              26.751305
+            ],
+            [
+              55.559356,
+              26.806782
+            ],
+            [
+              55.562611,
+              26.871147
+            ],
+            [
+              55.59029,
+              26.892575
+            ],
+            [
+              55.560614,
+              26.899077
+            ],
+            [
+              55.535554,
+              26.868785
+            ],
+            [
+              55.493504,
+              26.885235
+            ],
+            [
+              55.541014,
+              26.887165
+            ],
+            [
+              55.638935,
+              26.980152
+            ],
+            [
+              55.746242,
+              26.973419
+            ],
+            [
+              55.782454,
+              27.001114
+            ],
+            [
+              55.94986,
+              27.022197
+            ],
+            [
+              55.982579,
+              27.069653
+            ],
+            [
+              56.13513,
+              27.152977
+            ],
+            [
+              56.217897,
+              27.145044
+            ],
+            [
+              56.220516,
+              27.163109
+            ],
+            [
+              56.371029,
+              27.188743
+            ],
+            [
+              56.718208,
+              27.149602
+            ],
+            [
+              56.802693,
+              27.122901
+            ],
+            [
+              56.882795,
+              26.997374
+            ],
+            [
+              56.952405,
+              26.994961
+            ],
+            [
+              56.953166,
+              26.941916
+            ],
+            [
+              56.925611,
+              26.947305
+            ],
+            [
+              57.035581,
+              26.787124
+            ],
+            [
+              57.075058,
+              26.642158
+            ],
+            [
+              57.082412,
+              26.50632
+            ],
+            [
+              57.052374,
+              26.455442
+            ],
+            [
+              57.091903,
+              26.440277
+            ],
+            [
+              57.067886,
+              26.430928
+            ],
+            [
+              57.069704,
+              26.365981
+            ],
+            [
+              57.138749,
+              26.239044
+            ],
+            [
+              57.222646,
+              26.175116
+            ],
+            [
+              57.190514,
+              26.038127
+            ],
+            [
+              57.253686,
+              25.975728
+            ],
+            [
+              57.304112,
+              25.870411
+            ],
+            [
+              57.299101,
+              25.823457
+            ],
+            [
+              57.347135,
+              25.782392
+            ],
+            [
+              57.628201,
+              25.735508
+            ],
+            [
+              57.634393,
+              25.741823
+            ],
+            [
+              57.626708,
+              25.753434
+            ],
+            [
+              57.626851,
+              25.759498
+            ],
+            [
+              57.702493,
+              25.760334
+            ],
+            [
+              57.818725,
+              25.696575
+            ],
+            [
+              57.77859,
+              25.642478
+            ],
+            [
+              57.94339,
+              25.701144
+            ],
+            [
+              58.027442,
+              25.603098
+            ],
+            [
+              58.121765,
+              25.559009
+            ],
+            [
+              58.385982,
+              25.600746
+            ],
+            [
+              58.795581,
+              25.574307
+            ],
+            [
+              58.914616,
+              25.514724
+            ],
+            [
+              59,
+              25.428909
+            ],
+            [
+              59,
+              24.870985
+            ],
+            [
+              57.500009,
+              25.000022
+            ],
+            [
+              56.75002,
+              25.583343
+            ],
+            [
+              56.749696,
+              26.167038
+            ],
+            [
+              56.450058,
+              26.680195
+            ],
+            [
+              55.333326,
+              25.633363
+            ],
+            [
+              51.167017,
+              26.91656
+            ],
+            [
+              50.916536,
+              27.083514
+            ],
+            [
+              49.450986,
+              29.002852
+            ],
+            [
+              49.663303,
+              29.222503
+            ],
+            [
+              48.61381,
+              29.925023
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · تغییر در منطقه پروازی · خلیج فارس و دریای عمان، غرب نصف‌النهار ۵۹ درجه شرقی",
+        "description": "هشدار به تمامی پروازها: به دلیل مسائل امنیتی، احتمال گسترش محدوده نزدیک به منطقه درگیری بر فراز آب‌های آزاد در محدوده اطلاعات پروازی تهران، واقع در خلیج فارس و بخش غربی مدار ۰۵۹ درجه شرقی در دریای عمان وجود دارد.",
+        "notamNumber": "A2974/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "تغییر در منطقه اطلاعات پرواز (FIR)",
+        "validFrom": "۱۴۰۵/۱۰/۰۹، ۱۲:۴۹",
+        "validTo": "۱۴۰۵/۱۱/۱۱، ۰۰:۰۰",
+        "shapeSource": "پهنه دریایی نام‌برده در نوتام (در محدوده منطقه پروازی)",
+        "notamSource": "FAA NMS-API",
+        "date": 1798622340,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "replaces": "A2748/26",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Change in the flight information region (FIR)",
+        "validFrom:en": "2026-12-30 12:49",
+        "validTo:en": "2027-01-31 00:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "The sea area named in the NOTAM (within the flight region)",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تغيير في منطقة معلومات الطيران (FIR)",
+        "validFrom:ar": "2026-12-30 12:49",
+        "validTo:ar": "2027-01-31 00:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "المنطقة البحرية المذكورة في الإشعار (ضمن منطقة الطيران)",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "שינוי באזור מידע הטיסה (FIR)",
+        "validFrom:he": "2026-12-30 12:49",
+        "validTo:he": "2027-01-31 00:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור הים הנזכר בנוטאם (בתוך מרחב הטיסה)",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Uçuş bilgi bölgesinde (FIR) değişiklik",
+        "validFrom:tr": "2026-12-30 12:49",
+        "validTo:tr": "2027-01-31 00:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "NOTAM'da adı geçen deniz alanı (uçuş bölgesi içinde)",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "گۆڕانکاری لە ناوچەی زانیاری فڕین (FIR)",
+        "validFrom:ckb": "2026-12-30 12:49",
+        "validTo:ckb": "2027-01-31 00:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچە دەریاییەکەی ناو نۆتام (لە سنووری ناوچەی فڕین)",
+        "name:en": "Aeronautical Notice · Change in Flight Zone · Persian Gulf and Sea of Oman, West of 59 Degrees East Meridian",
+        "description:en": "Warning to all flights: Due to security issues, there is a possibility of the expansion of the restricted area close to the conflict zone over international waters within the Tehran Flight Information Region, located in the Persian Gulf and the western part of the 059 degree east parallel in the Sea of Oman.",
+        "name:ar": "إشعار الطيران · تغيير في منطقه الطيران · الخليج العربي وبحر عمان، غرب خط الطول 59 درجة شرقاً",
+        "description:ar": "تحذير لجميع الرحلات الجوية: نظرًا لدواعٍ أمنية، هناك احتمال لتردي الأوضاع وتوسع النطاق القريب من منطقة النزاع فوق المياه الدولية ضمن منطقه معلومات الطيران بطهران، الواقعة في الخليج العربي والجزء الغربي من خط الطول 059 درجة شرقاً في بحر عمان.",
+        "name:he": "הודעת תעופה · שינוי באזור הטיסה · המפרץ הפרסי וים עומאן, ממערב לקו האורך 59 מזרח",
+        "description:he": "אזהרה לכל הטיסות: בשל סיבות ביטחוניות, קיימת אפשרות להתרחבות האזור הסמוך לאזור העימות מעל המים הבינלאומיים בתחום אזור מידע הטיסה (FIR) של טהראן, הממוקם במפרץ הפרסי ובחלק המערבי של קו הרוחב 059 מעלות מזרח בים עומאן.",
+        "name:tr": "Havacılık Bildirisi · Uçuş Bölgesinde Değişiklik · Basra Körfezi ve Umman Denizi, 59 Doğu Meridyeninin Batısı",
+        "description:tr": "Tüm uçuşlara uyarı: Güvenlik sorunları nedeniyle, Tahran Uçuş Bilgi Bölgesi dahilinde, Basra Körfezi'nde ve Umman Denizi'nde 059 derece doğu meridyeninin batı kısmında açık sular üzerinde çatışma bölgesine yakın alanın genişleme olasılığı bulunmaktadır.",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · گۆڕانکاری لە ناوچەی فڕیندا · کەنداوی فارس و دەریای عومان، ڕۆژئاوای هێڵی کاتی ٥٩ی ڕۆژهەڵات",
+        "description:ckb": "هۆشداری بۆ سەرجەم فڕۆکەکان: بەهۆی بابەتە ئەمنییەکانەوە، ئەگەری په‌ڕه‌سه‌ندن و فراوانبوونی سنوورەکە نزیک لە ناوچەی پێکدادان بەسەر ئاوە نێودەوڵەتییەکان لە سنووری زانیاری فڕینی تاران، کە دەكه‌وێته‌ کەنداوی فارس و بەشی ڕۆژئاوای هێڵی پانی ٠٥٩ی ڕۆژهەڵات لە دەریای عومان، بوونی هەیە.",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjk3NC0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjk3NC0yNg",
+        "sourceId": "notam-oiix-a2974-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-30T20:30:00.000Z",
+        "createdAt": "2026-12-30T09:33:55.381Z",
+        "updatedAt": "2026-12-30T09:33:55.381Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141307,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              46,
+              35.85
+            ],
+            [
+              46.1,
+              35.93333
+            ],
+            [
+              46.11667,
+              36
+            ],
+            [
+              46,
+              36
+            ],
+            [
+              46,
+              35.85
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · محدودیت فضای هوایی · بانه (OID125)",
+        "description": "منطقه OID125 فعال شده است.",
+        "notamNumber": "A2988/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "محدودیت فضای هوایی (منطقه ممنوعه، محدود یا خطر)",
+        "validFrom": "۱۴۰۵/۱۰/۰۹، ۱۵:۳۵",
+        "validTo": "۱۴۰۵/۱۰/۳۰، ۲۲:۰۰",
+        "shapeSource": "منطقه OID125 طبق AIP ایران",
+        "notamSource": "FAA NMS-API",
+        "date": 1798632300,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "replaces": "A2890/26",
+        "areaCodes": "OID125",
+        "city": "شهرستان بانه",
+        "province": "استان کردستان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Airspace restriction (prohibited, restricted or danger area)",
+        "validFrom:en": "2026-12-30 15:35",
+        "validTo:en": "2027-01-20 22:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Area OID125 per Iran AIP",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تقييد المجال الجوي (منطقة محظورة أو مقيدة أو خطرة)",
+        "validFrom:ar": "2026-12-30 15:35",
+        "validTo:ar": "2027-01-20 22:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "المنطقة OID125 وفق AIP إيران",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "הגבלת מרחב אווירי (אזור אסור, מוגבל או מסוכן)",
+        "validFrom:he": "2026-12-30 15:35",
+        "validTo:he": "2027-01-20 22:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "אזור OID125 לפי AIP איראן",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Hava sahası kısıtlaması (yasak, kısıtlı veya tehlikeli bölge)",
+        "validFrom:tr": "2026-12-30 15:35",
+        "validTo:tr": "2027-01-20 22:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "İran AIP'ye göre OID125 bölgesi",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "سنووردارکردنی بۆشایی ئاسمانی (ناوچەی قەدەغەکراو، سنووردار یان مەترسیدار)",
+        "validFrom:ckb": "2026-12-30 15:35",
+        "validTo:ckb": "2027-01-20 22:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "ناوچەی OID125 بەپێی AIP ئێران",
+        "name:en": "Aviation Notice · Airspace Restriction · Baneh (OID125)",
+        "description:en": "The OID125 zone has been activated.",
+        "city:en": "Baneh County",
+        "province:en": "Kurdistan",
+        "name:ar": "إشعار الطيران · قيود المجال الجوي · بانه (OID125)",
+        "description:ar": "تم تفعيل المنطقة OID125.",
+        "city:ar": "بانه",
+        "province:ar": "كردستان",
+        "name:he": "הודעת תעופה · הגבלת המרחב האווירי · באנה (OID125)",
+        "description:he": "אזור OID125 הופעל.",
+        "city:he": "באנה",
+        "province:he": "כורדיסטאן",
+        "name:tr": "Havacılık Bildirisi · Hava Sahası Kısıtlaması · Bane (OID125)",
+        "description:tr": "OID125 bölgesi etkinleştirilmiştir.",
+        "city:tr": "Bane",
+        "province:tr": "Kürdistan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · سنووردارکردنی بۆشایی ئاسمانی · بانە (OID125)",
+        "description:ckb": "ناوچەی OID125 چالاک کراوە.",
+        "city:ckb": "بانە",
+        "province:ckb": "کوردستان",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjk4OC0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjk4OC0yNg",
+        "sourceId": "notam-oiix-a2988-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-20T18:30:00.000Z",
+        "createdAt": "2026-12-30T12:18:52.726Z",
+        "updatedAt": "2026-12-30T12:18:52.726Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141308,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.783333,
+              26.583277
+            ],
+            [
+              54.79246,
+              26.582876
+            ],
+            [
+              54.8015,
+              26.581676
+            ],
+            [
+              54.810364,
+              26.579689
+            ],
+            [
+              54.818967,
+              26.576934
+            ],
+            [
+              54.827226,
+              26.573437
+            ],
+            [
+              54.835062,
+              26.569233
+            ],
+            [
+              54.842399,
+              26.564362
+            ],
+            [
+              54.849166,
+              26.558871
+            ],
+            [
+              54.855298,
+              26.552812
+            ],
+            [
+              54.860736,
+              26.546245
+            ],
+            [
+              54.865427,
+              26.539233
+            ],
+            [
+              54.869327,
+              26.531843
+            ],
+            [
+              54.872399,
+              26.524146
+            ],
+            [
+              54.874612,
+              26.516218
+            ],
+            [
+              54.875945,
+              26.508133
+            ],
+            [
+              54.876387,
+              26.49997
+            ],
+            [
+              54.875932,
+              26.491808
+            ],
+            [
+              54.874586,
+              26.483724
+            ],
+            [
+              54.872361,
+              26.475798
+            ],
+            [
+              54.86928,
+              26.468106
+            ],
+            [
+              54.865371,
+              26.46072
+            ],
+            [
+              54.860673,
+              26.453713
+            ],
+            [
+              54.855232,
+              26.447152
+            ],
+            [
+              54.849098,
+              26.441099
+            ],
+            [
+              54.842333,
+              26.435614
+            ],
+            [
+              54.835,
+              26.430748
+            ],
+            [
+              54.82717,
+              26.426549
+            ],
+            [
+              54.818919,
+              26.423058
+            ],
+            [
+              54.810326,
+              26.420306
+            ],
+            [
+              54.801474,
+              26.418322
+            ],
+            [
+              54.792447,
+              26.417124
+            ],
+            [
+              54.783333,
+              26.416723
+            ],
+            [
+              54.774219,
+              26.417124
+            ],
+            [
+              54.765192,
+              26.418322
+            ],
+            [
+              54.75634,
+              26.420306
+            ],
+            [
+              54.747747,
+              26.423058
+            ],
+            [
+              54.739496,
+              26.426549
+            ],
+            [
+              54.731666,
+              26.430748
+            ],
+            [
+              54.724333,
+              26.435614
+            ],
+            [
+              54.717568,
+              26.441099
+            ],
+            [
+              54.711434,
+              26.447152
+            ],
+            [
+              54.705993,
+              26.453713
+            ],
+            [
+              54.701295,
+              26.46072
+            ],
+            [
+              54.697386,
+              26.468106
+            ],
+            [
+              54.694305,
+              26.475798
+            ],
+            [
+              54.69208,
+              26.483724
+            ],
+            [
+              54.690734,
+              26.491808
+            ],
+            [
+              54.690279,
+              26.49997
+            ],
+            [
+              54.690721,
+              26.508133
+            ],
+            [
+              54.692054,
+              26.516218
+            ],
+            [
+              54.694267,
+              26.524146
+            ],
+            [
+              54.697339,
+              26.531843
+            ],
+            [
+              54.701239,
+              26.539233
+            ],
+            [
+              54.70593,
+              26.546245
+            ],
+            [
+              54.711368,
+              26.552812
+            ],
+            [
+              54.7175,
+              26.558871
+            ],
+            [
+              54.724267,
+              26.564362
+            ],
+            [
+              54.731604,
+              26.569233
+            ],
+            [
+              54.73944,
+              26.573437
+            ],
+            [
+              54.747699,
+              26.576934
+            ],
+            [
+              54.756302,
+              26.579689
+            ],
+            [
+              54.765166,
+              26.581676
+            ],
+            [
+              54.774206,
+              26.582876
+            ],
+            [
+              54.783333,
+              26.583277
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · منطقه پروازی تهران (ایران)",
+        "description": "تیراندازی در دایره‌ای به شعاع ۵ مایل دریایی در محدوده مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "A2989/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۱۰/۲۰، ۱۴:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۲۱، ۱۷:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۵ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1799577000,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2027-01-10 14:00",
+        "validTo:en": "2027-01-11 17:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 5 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2027-01-10 14:00",
+        "validTo:ar": "2027-01-11 17:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 5 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2027-01-10 14:00",
+        "validTo:he": "2027-01-11 17:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 5 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2027-01-10 14:00",
+        "validTo:tr": "2027-01-11 17:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "5 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2027-01-10 14:00",
+        "validTo:ckb": "2027-01-11 17:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 5 میلی دەریایی",
+        "name:en": "Aeronautical Notice · Navigation Warning · Tehran Flight Zone (Iran)",
+        "description:en": "Shooting will be conducted within a circle with a radius of 5 nautical miles in the designated area.",
+        "name:ar": "إشعار الطيران · تحذير الملاحة · منطقة الطيران في طهران (إيران)",
+        "description:ar": "سيتم إجراء إطلاق النار في دائرة بنصف قطر 5 أميال بحرية ضمن المنطقة المحcostمحددة.",
+        "name:he": "הודעת תעופה · אזהרת ניווט · אזור הטיסה טהראן (איראן)",
+        "description:he": "ירי יבוצע במעגל ברדיוס של 5 מילים ימיים באזור המוגדר.",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Tahran Uçuş Bölgesi (İran)",
+        "description:tr": "Belirtilen sınır içindeki 5 deniz mili yarıçapındaki bir dairede ateş edilecektir.",
+        "name:ckb": "ئاگاداری فڕۆکەوانی · هۆشداریی ناوبەری · ناوچەی فڕینی تاران (ئێران)",
+        "description:ckb": "تەقەکردن لە بازنەیەکدا بە تیشکۆی ٥ مایلی دەریایی لە سنووری دیاریکراودا ئەنجام درێت.",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjk4OS0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjk4OS0yNg",
+        "sourceId": "notam-oiix-a2989-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-11T13:30:00.000Z",
+        "createdAt": "2026-12-30T12:18:55.945Z",
+        "updatedAt": "2026-12-30T12:18:55.945Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141310,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              55.3,
+              26.349944
+            ],
+            [
+              55.309109,
+              26.349543
+            ],
+            [
+              55.31813,
+              26.348343
+            ],
+            [
+              55.326976,
+              26.346356
+            ],
+            [
+              55.335562,
+              26.343601
+            ],
+            [
+              55.343804,
+              26.340104
+            ],
+            [
+              55.351624,
+              26.3359
+            ],
+            [
+              55.358946,
+              26.331029
+            ],
+            [
+              55.3657,
+              26.325538
+            ],
+            [
+              55.371819,
+              26.31948
+            ],
+            [
+              55.377246,
+              26.312913
+            ],
+            [
+              55.381928,
+              26.3059
+            ],
+            [
+              55.385821,
+              26.29851
+            ],
+            [
+              55.388886,
+              26.290814
+            ],
+            [
+              55.391094,
+              26.282885
+            ],
+            [
+              55.392425,
+              26.2748
+            ],
+            [
+              55.392866,
+              26.266637
+            ],
+            [
+              55.392412,
+              26.258475
+            ],
+            [
+              55.391069,
+              26.250392
+            ],
+            [
+              55.388849,
+              26.242466
+            ],
+            [
+              55.385773,
+              26.234773
+            ],
+            [
+              55.381873,
+              26.227387
+            ],
+            [
+              55.377185,
+              26.22038
+            ],
+            [
+              55.371754,
+              26.213819
+            ],
+            [
+              55.365633,
+              26.207766
+            ],
+            [
+              55.358881,
+              26.202281
+            ],
+            [
+              55.351563,
+              26.197415
+            ],
+            [
+              55.343749,
+              26.193217
+            ],
+            [
+              55.335515,
+              26.189725
+            ],
+            [
+              55.326939,
+              26.186973
+            ],
+            [
+              55.318105,
+              26.184989
+            ],
+            [
+              55.309096,
+              26.183791
+            ],
+            [
+              55.3,
+              26.18339
+            ],
+            [
+              55.290904,
+              26.183791
+            ],
+            [
+              55.281895,
+              26.184989
+            ],
+            [
+              55.273061,
+              26.186973
+            ],
+            [
+              55.264485,
+              26.189725
+            ],
+            [
+              55.256251,
+              26.193217
+            ],
+            [
+              55.248437,
+              26.197415
+            ],
+            [
+              55.241119,
+              26.202281
+            ],
+            [
+              55.234367,
+              26.207766
+            ],
+            [
+              55.228246,
+              26.213819
+            ],
+            [
+              55.222815,
+              26.22038
+            ],
+            [
+              55.218127,
+              26.227387
+            ],
+            [
+              55.214227,
+              26.234773
+            ],
+            [
+              55.211151,
+              26.242466
+            ],
+            [
+              55.208931,
+              26.250392
+            ],
+            [
+              55.207588,
+              26.258475
+            ],
+            [
+              55.207134,
+              26.266637
+            ],
+            [
+              55.207575,
+              26.2748
+            ],
+            [
+              55.208906,
+              26.282885
+            ],
+            [
+              55.211114,
+              26.290814
+            ],
+            [
+              55.214179,
+              26.29851
+            ],
+            [
+              55.218072,
+              26.3059
+            ],
+            [
+              55.222754,
+              26.312913
+            ],
+            [
+              55.228181,
+              26.31948
+            ],
+            [
+              55.2343,
+              26.325538
+            ],
+            [
+              55.241054,
+              26.331029
+            ],
+            [
+              55.248376,
+              26.3359
+            ],
+            [
+              55.256196,
+              26.340104
+            ],
+            [
+              55.264438,
+              26.343601
+            ],
+            [
+              55.273024,
+              26.346356
+            ],
+            [
+              55.28187,
+              26.348343
+            ],
+            [
+              55.290891,
+              26.349543
+            ],
+            [
+              55.3,
+              26.349944
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · منطقه پروازی تهران (ایران)",
+        "description": "تیراندازی در محدوده‌ای دایره‌ای به شعاع ۵ مایل دریایی در نقطه مشخص‌شده انجام خواهد شد.",
+        "notamNumber": "A2991/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۱۰/۲۰، ۱۴:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۲۱، ۱۷:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۵ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1799577000,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2027-01-10 14:00",
+        "validTo:en": "2027-01-11 17:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 5 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2027-01-10 14:00",
+        "validTo:ar": "2027-01-11 17:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 5 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2027-01-10 14:00",
+        "validTo:he": "2027-01-11 17:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 5 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2027-01-10 14:00",
+        "validTo:tr": "2027-01-11 17:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "5 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2027-01-10 14:00",
+        "validTo:ckb": "2027-01-11 17:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 5 میلی دەریایی",
+        "name:en": "Aviation Notice · Navigation Warning · Tehran Flight Zone (Iran)",
+        "description:en": "Shooting will be conducted in a circular area with a radius of 5 nautical miles at the specified location.",
+        "name:ar": "إشعار الطيران · تحذير الملاحة الجوية · منطقة طيران طهران (إيران)",
+        "description:ar": "سيتم إجراء إطلاق نار في منطقة دائرية لنصف قطر 5 أميال بحرية في النقطة المحمدة.",
+        "name:he": "הודעת תעופה · אזהרת ניווט · אזור הטיסה טהראן (איראן)",
+        "description:he": "ירי יבוצע באזור מעגלי ברדיוס של 5 מיל ימי בנקודה המצוינת.",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Tahran Uçuş Bölgesi (İran)",
+        "description:tr": "Belirtilen noktada 5 deniz mili yarıçapındaki dairesel bir alanda atış yapılacaktır.",
+        "name:ckb": "ئاستانەی فڕۆکەوانی · هۆشداریی ناوبەری · ناوچەی فڕینی تاران (ئێران)",
+        "description:ckb": "تەقەکردن لە سنوورێکی بازنەییدا بە تیشکی ٥ مایلی دەریایی لەو خاڵە دیاریکراوەدا ئەنجام دەدرێت.",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjk5MS0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjk5MS0yNg",
+        "sourceId": "notam-oiix-a2991-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-11T13:30:00.000Z",
+        "createdAt": "2026-12-30T12:33:52.406Z",
+        "updatedAt": "2026-12-30T12:33:52.406Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141311,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              55.033333,
+              25.949944
+            ],
+            [
+              55.042411,
+              25.949543
+            ],
+            [
+              55.051401,
+              25.948343
+            ],
+            [
+              55.060217,
+              25.946356
+            ],
+            [
+              55.068773,
+              25.943601
+            ],
+            [
+              55.076988,
+              25.940104
+            ],
+            [
+              55.084781,
+              25.9359
+            ],
+            [
+              55.092078,
+              25.931029
+            ],
+            [
+              55.098808,
+              25.925538
+            ],
+            [
+              55.104907,
+              25.91948
+            ],
+            [
+              55.110315,
+              25.912913
+            ],
+            [
+              55.114981,
+              25.905901
+            ],
+            [
+              55.118861,
+              25.898511
+            ],
+            [
+              55.121915,
+              25.890814
+            ],
+            [
+              55.124117,
+              25.882885
+            ],
+            [
+              55.125443,
+              25.874801
+            ],
+            [
+              55.125882,
+              25.866638
+            ],
+            [
+              55.12543,
+              25.858475
+            ],
+            [
+              55.124092,
+              25.850392
+            ],
+            [
+              55.121879,
+              25.842466
+            ],
+            [
+              55.118814,
+              25.834773
+            ],
+            [
+              55.114927,
+              25.827388
+            ],
+            [
+              55.110255,
+              25.82038
+            ],
+            [
+              55.104843,
+              25.813819
+            ],
+            [
+              55.098743,
+              25.807767
+            ],
+            [
+              55.092014,
+              25.802281
+            ],
+            [
+              55.084721,
+              25.797416
+            ],
+            [
+              55.076933,
+              25.793217
+            ],
+            [
+              55.068727,
+              25.789725
+            ],
+            [
+              55.060181,
+              25.786973
+            ],
+            [
+              55.051376,
+              25.784989
+            ],
+            [
+              55.042398,
+              25.783791
+            ],
+            [
+              55.033333,
+              25.78339
+            ],
+            [
+              55.024268,
+              25.783791
+            ],
+            [
+              55.01529,
+              25.784989
+            ],
+            [
+              55.006485,
+              25.786973
+            ],
+            [
+              54.997939,
+              25.789725
+            ],
+            [
+              54.989733,
+              25.793217
+            ],
+            [
+              54.981945,
+              25.797416
+            ],
+            [
+              54.974652,
+              25.802281
+            ],
+            [
+              54.967923,
+              25.807767
+            ],
+            [
+              54.961823,
+              25.813819
+            ],
+            [
+              54.956411,
+              25.82038
+            ],
+            [
+              54.951739,
+              25.827388
+            ],
+            [
+              54.947852,
+              25.834773
+            ],
+            [
+              54.944787,
+              25.842466
+            ],
+            [
+              54.942574,
+              25.850392
+            ],
+            [
+              54.941236,
+              25.858475
+            ],
+            [
+              54.940784,
+              25.866638
+            ],
+            [
+              54.941223,
+              25.874801
+            ],
+            [
+              54.942549,
+              25.882885
+            ],
+            [
+              54.944751,
+              25.890814
+            ],
+            [
+              54.947805,
+              25.898511
+            ],
+            [
+              54.951685,
+              25.905901
+            ],
+            [
+              54.956351,
+              25.912913
+            ],
+            [
+              54.961759,
+              25.91948
+            ],
+            [
+              54.967858,
+              25.925538
+            ],
+            [
+              54.974588,
+              25.931029
+            ],
+            [
+              54.981885,
+              25.9359
+            ],
+            [
+              54.989678,
+              25.940104
+            ],
+            [
+              54.997893,
+              25.943601
+            ],
+            [
+              55.006449,
+              25.946356
+            ],
+            [
+              55.015265,
+              25.948343
+            ],
+            [
+              55.024255,
+              25.949543
+            ],
+            [
+              55.033333,
+              25.949944
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · منطقه پروازی تهران (ایران)",
+        "description": "تیراندازی در یک محدوده دایره‌ای به شعاع ۵ مایل دریایی انجام خواهد شد.",
+        "notamNumber": "A2993/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۱۰/۲۰، ۱۴:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۲۱، ۱۷:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۵ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1799577000,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2027-01-10 14:00",
+        "validTo:en": "2027-01-11 17:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 5 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2027-01-10 14:00",
+        "validTo:ar": "2027-01-11 17:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 5 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2027-01-10 14:00",
+        "validTo:he": "2027-01-11 17:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 5 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2027-01-10 14:00",
+        "validTo:tr": "2027-01-11 17:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "5 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2027-01-10 14:00",
+        "validTo:ckb": "2027-01-11 17:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 5 میلی دەریایی",
+        "name:en": "Aviation Notice · Navigation Warning · Tehran Flight Zone (Iran)",
+        "description:en": "Shooting will take place in a circular area with a radius of 5 nautical miles.",
+        "name:ar": "إشعار للطيارين · تحذير ملاحي · منطقة طهران الجوية (إيران)",
+        "description:ar": "سيتم إجراء إطلاق نار في منطقة دائرية بنصف قطر 5 أميال بحرية.",
+        "name:he": "הודעת תעופה · אזהרת ניווט · אזור הטיסה טהראן (איראן)",
+        "description:he": "ירי יבוצע באזור מעגלי ברדיוס של 5 מיל ימי.",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Tahran Uçuş Bölgesi (İran)",
+        "description:tr": "Atış, 5 deniz mili yarıçapında dairesel bir alanda gerçekleştirilecektir.",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی ناوبەری · ناوچەی فڕینی تاران (ئێران)",
+        "description:ckb": "تەقەکردن لە سنوورێکی بازنەییدا بە تیشکۆیی ٥ میل دەریایی ئەنجام درێت.",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjk5My0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjk5My0yNg",
+        "sourceId": "notam-oiix-a2993-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-11T13:30:00.000Z",
+        "createdAt": "2026-12-30T12:48:51.575Z",
+        "updatedAt": "2026-12-30T12:48:51.575Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141313,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              55.15,
+              26.31661
+            ],
+            [
+              55.159106,
+              26.316209
+            ],
+            [
+              55.168125,
+              26.315009
+            ],
+            [
+              55.176968,
+              26.313022
+            ],
+            [
+              55.185552,
+              26.310267
+            ],
+            [
+              55.193792,
+              26.30677
+            ],
+            [
+              55.20161,
+              26.302566
+            ],
+            [
+              55.208929,
+              26.297695
+            ],
+            [
+              55.215681,
+              26.292204
+            ],
+            [
+              55.221798,
+              26.286146
+            ],
+            [
+              55.227224,
+              26.279579
+            ],
+            [
+              55.231905,
+              26.272566
+            ],
+            [
+              55.235796,
+              26.265176
+            ],
+            [
+              55.23886,
+              26.25748
+            ],
+            [
+              55.241068,
+              26.249551
+            ],
+            [
+              55.242399,
+              26.241466
+            ],
+            [
+              55.242839,
+              26.233303
+            ],
+            [
+              55.242386,
+              26.225141
+            ],
+            [
+              55.241043,
+              26.217058
+            ],
+            [
+              55.238823,
+              26.209132
+            ],
+            [
+              55.235749,
+              26.201439
+            ],
+            [
+              55.231849,
+              26.194053
+            ],
+            [
+              55.227162,
+              26.187046
+            ],
+            [
+              55.221733,
+              26.180485
+            ],
+            [
+              55.215614,
+              26.174432
+            ],
+            [
+              55.208864,
+              26.168947
+            ],
+            [
+              55.201548,
+              26.164081
+            ],
+            [
+              55.193737,
+              26.159883
+            ],
+            [
+              55.185505,
+              26.156391
+            ],
+            [
+              55.176931,
+              26.153639
+            ],
+            [
+              55.168099,
+              26.151655
+            ],
+            [
+              55.159093,
+              26.150457
+            ],
+            [
+              55.15,
+              26.150056
+            ],
+            [
+              55.140907,
+              26.150457
+            ],
+            [
+              55.131901,
+              26.151655
+            ],
+            [
+              55.123069,
+              26.153639
+            ],
+            [
+              55.114495,
+              26.156391
+            ],
+            [
+              55.106263,
+              26.159883
+            ],
+            [
+              55.098452,
+              26.164081
+            ],
+            [
+              55.091136,
+              26.168947
+            ],
+            [
+              55.084386,
+              26.174432
+            ],
+            [
+              55.078267,
+              26.180485
+            ],
+            [
+              55.072838,
+              26.187046
+            ],
+            [
+              55.068151,
+              26.194053
+            ],
+            [
+              55.064251,
+              26.201439
+            ],
+            [
+              55.061177,
+              26.209132
+            ],
+            [
+              55.058957,
+              26.217058
+            ],
+            [
+              55.057614,
+              26.225141
+            ],
+            [
+              55.057161,
+              26.233303
+            ],
+            [
+              55.057601,
+              26.241466
+            ],
+            [
+              55.058932,
+              26.249551
+            ],
+            [
+              55.06114,
+              26.25748
+            ],
+            [
+              55.064204,
+              26.265176
+            ],
+            [
+              55.068095,
+              26.272566
+            ],
+            [
+              55.072776,
+              26.279579
+            ],
+            [
+              55.078202,
+              26.286146
+            ],
+            [
+              55.084319,
+              26.292204
+            ],
+            [
+              55.091071,
+              26.297695
+            ],
+            [
+              55.09839,
+              26.302566
+            ],
+            [
+              55.106208,
+              26.30677
+            ],
+            [
+              55.114448,
+              26.310267
+            ],
+            [
+              55.123032,
+              26.313022
+            ],
+            [
+              55.131875,
+              26.315009
+            ],
+            [
+              55.140894,
+              26.316209
+            ],
+            [
+              55.15,
+              26.31661
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · منطقه پروازی تهران (ایران)",
+        "description": "تیراندازی در محدوده دایره‌ای به شعاع ۵ مایل دریایی انجام خواهد شد.",
+        "notamNumber": "A2995/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۱۰/۲۰، ۱۴:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۲۱، ۱۷:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۵ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1799577000,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2027-01-10 14:00",
+        "validTo:en": "2027-01-11 17:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 5 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2027-01-10 14:00",
+        "validTo:ar": "2027-01-11 17:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 5 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2027-01-10 14:00",
+        "validTo:he": "2027-01-11 17:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 5 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2027-01-10 14:00",
+        "validTo:tr": "2027-01-11 17:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "5 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2027-01-10 14:00",
+        "validTo:ckb": "2027-01-11 17:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 5 میلی دەریایی",
+        "name:en": "Aviation Notice · Navigation Warning · Tehran Flight Zone (Iran)",
+        "description:en": "Shooting will take place within a circular area with a radius of 5 nautical miles.",
+        "name:ar": "إشعار طيران · تحذير ملاحي · منطقة طهران الجوية (إيران)",
+        "description:ar": "سيتم إطلاق النار في منطقة دائرية بنصف قطر 5 أميال بحرية.",
+        "name:he": "הודעת תעופה · אזהרת ניווט · אזור הטיסה טהראן (איראן)",
+        "description:he": "ירי יבוצע באזור מעגלי ברדיוס של 5 מיל ימי.",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Tahran Uçuş Bölgesi (İran)",
+        "description:tr": "Atış, 5 deniz mili yarıçapındaki dairesel alan içerisinde gerçekleştirilecektir.",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی هاتوچۆی دەریایی و ئاسمانی · ناوچەی فڕینی تاران (ئێران)",
+        "description:ckb": "تەقەکردن لە سنووری بازنەیەک بە تیشکی ٥ مایلی دەریایی ئەنجام درێت.",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjk5NS0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjk5NS0yNg",
+        "sourceId": "notam-oiix-a2995-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-11T13:30:00.000Z",
+        "createdAt": "2026-12-30T13:03:51.412Z",
+        "updatedAt": "2026-12-30T13:03:51.412Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141318,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.533333,
+              25.999944
+            ],
+            [
+              54.542415,
+              25.999543
+            ],
+            [
+              54.551409,
+              25.998343
+            ],
+            [
+              54.560228,
+              25.996356
+            ],
+            [
+              54.568788,
+              25.993601
+            ],
+            [
+              54.577006,
+              25.990104
+            ],
+            [
+              54.584803,
+              25.9859
+            ],
+            [
+              54.592103,
+              25.981029
+            ],
+            [
+              54.598836,
+              25.975538
+            ],
+            [
+              54.604937,
+              25.96948
+            ],
+            [
+              54.610348,
+              25.962913
+            ],
+            [
+              54.615016,
+              25.955901
+            ],
+            [
+              54.618897,
+              25.948511
+            ],
+            [
+              54.621953,
+              25.940814
+            ],
+            [
+              54.624155,
+              25.932885
+            ],
+            [
+              54.625482,
+              25.9248
+            ],
+            [
+              54.625922,
+              25.916638
+            ],
+            [
+              54.625469,
+              25.908475
+            ],
+            [
+              54.62413,
+              25.900392
+            ],
+            [
+              54.621917,
+              25.892466
+            ],
+            [
+              54.618851,
+              25.884773
+            ],
+            [
+              54.614962,
+              25.877388
+            ],
+            [
+              54.610287,
+              25.87038
+            ],
+            [
+              54.604873,
+              25.863819
+            ],
+            [
+              54.59877,
+              25.857767
+            ],
+            [
+              54.592039,
+              25.852281
+            ],
+            [
+              54.584742,
+              25.847416
+            ],
+            [
+              54.576952,
+              25.843217
+            ],
+            [
+              54.568742,
+              25.839725
+            ],
+            [
+              54.560192,
+              25.836973
+            ],
+            [
+              54.551384,
+              25.834989
+            ],
+            [
+              54.542402,
+              25.833791
+            ],
+            [
+              54.533333,
+              25.83339
+            ],
+            [
+              54.524264,
+              25.833791
+            ],
+            [
+              54.515282,
+              25.834989
+            ],
+            [
+              54.506474,
+              25.836973
+            ],
+            [
+              54.497924,
+              25.839725
+            ],
+            [
+              54.489714,
+              25.843217
+            ],
+            [
+              54.481924,
+              25.847416
+            ],
+            [
+              54.474627,
+              25.852281
+            ],
+            [
+              54.467896,
+              25.857767
+            ],
+            [
+              54.461793,
+              25.863819
+            ],
+            [
+              54.456379,
+              25.87038
+            ],
+            [
+              54.451704,
+              25.877388
+            ],
+            [
+              54.447815,
+              25.884773
+            ],
+            [
+              54.444749,
+              25.892466
+            ],
+            [
+              54.442536,
+              25.900392
+            ],
+            [
+              54.441197,
+              25.908475
+            ],
+            [
+              54.440744,
+              25.916638
+            ],
+            [
+              54.441184,
+              25.9248
+            ],
+            [
+              54.442511,
+              25.932885
+            ],
+            [
+              54.444713,
+              25.940814
+            ],
+            [
+              54.447769,
+              25.948511
+            ],
+            [
+              54.45165,
+              25.955901
+            ],
+            [
+              54.456318,
+              25.962913
+            ],
+            [
+              54.461729,
+              25.96948
+            ],
+            [
+              54.46783,
+              25.975538
+            ],
+            [
+              54.474563,
+              25.981029
+            ],
+            [
+              54.481863,
+              25.9859
+            ],
+            [
+              54.48966,
+              25.990104
+            ],
+            [
+              54.497878,
+              25.993601
+            ],
+            [
+              54.506438,
+              25.996356
+            ],
+            [
+              54.515257,
+              25.998343
+            ],
+            [
+              54.524251,
+              25.999543
+            ],
+            [
+              54.533333,
+              25.999944
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "اطلاعیه هوانوردی · هشدار ناوبری · سیری",
+        "description": "تیراندازی توپخانه‌ای در یک محدوده دایره‌ای به شعاع ۵ مایل دریایی در نقطه مشخص‌شده انجام خواهد شد. بخش جنوبی خط بین دو نقطه مشخص‌شده از این محدوده مستثنی است.",
+        "notamNumber": "A2999/26",
+        "fir": "منطقه پروازی تهران (ایران)",
+        "notamCategory": "هشدار ناوبری (تیراندازی، رزمایش، پهپاد و مانند آن)",
+        "validFrom": "۱۴۰۵/۱۰/۲۰، ۱۴:۰۰",
+        "validTo": "۱۴۰۵/۱۰/۲۱، ۱۷:۰۰",
+        "shapeSource": "دایره‌ای به شعاع ۵ مایل دریایی",
+        "notamSource": "FAA NMS-API",
+        "date": 1799577000,
+        "flBand": "از سطح زمین تا بدون محدودیت ارتفاع",
+        "city": "سیری",
+        "province": "استان هرمزگان",
+        "fir:en": "Tehran FIR (Iran)",
+        "notamCategory:en": "Navigation warning (gunfire, exercise, drone and the like)",
+        "validFrom:en": "2027-01-10 14:00",
+        "validTo:en": "2027-01-11 17:00",
+        "flBand:en": "From ground level to unlimited",
+        "shapeSource:en": "Circle of 5 NM radius",
+        "fir:ar": "منطقة طيران طهران (إيران)",
+        "notamCategory:ar": "تحذير ملاحي (إطلاق نار، مناورات، طائرات مسيّرة وما شابه)",
+        "validFrom:ar": "2027-01-10 14:00",
+        "validTo:ar": "2027-01-11 17:00",
+        "flBand:ar": "من سطح الأرض إلى بلا حد للارتفاع",
+        "shapeSource:ar": "دائرة نصف قطرها 5 ميلاً بحرياً",
+        "fir:he": "מרחב הטיסה טהראן (איראן)",
+        "notamCategory:he": "אזהרת ניווט (ירי, תרגיל, כטב\"ם וכדומה)",
+        "validFrom:he": "2027-01-10 14:00",
+        "validTo:he": "2027-01-11 17:00",
+        "flBand:he": "מפני הקרקע עד ללא הגבלת גובה",
+        "shapeSource:he": "מעגל ברדיוס 5 מייל ימי",
+        "fir:tr": "Tahran uçuş bölgesi (İran)",
+        "notamCategory:tr": "Seyrüsefer uyarısı (atış, tatbikat, İHA ve benzeri)",
+        "validFrom:tr": "2027-01-10 14:00",
+        "validTo:tr": "2027-01-11 17:00",
+        "flBand:tr": "yer seviyesi ile sınırsız irtifa arası",
+        "shapeSource:tr": "5 deniz mili yarıçaplı daire",
+        "fir:ckb": "ناوچەی فڕینی تاران (ئێران)",
+        "notamCategory:ckb": "ئاگاداری ڕێنیشاندان (تەقەکردن، مانۆڕ، درۆن و هاوشێوەکانی)",
+        "validFrom:ckb": "2027-01-10 14:00",
+        "validTo:ckb": "2027-01-11 17:00",
+        "flBand:ckb": "لە ئاستی زەوی تا بێ سنووری بەرزی",
+        "shapeSource:ckb": "بازنەیەک بە نیوەتیرەی 5 میلی دەریایی",
+        "name:en": "Aeronautical Notice · Navigation Warning · Sirri",
+        "description:en": "Artillery firing will be conducted in a circular area with a radius of 5 nautical miles at the specified point. The southern part of the line between two specified points of this area is excluded.",
+        "city:en": "Sirri",
+        "province:en": "Hormozgan",
+        "name:ar": "إشعار للطيران · تحذير ملاحي · سيري",
+        "description:ar": "سيجري إطلاق نار مدفعي في منطقة دائرية لنصف قطر قدره 5 أميال بحرية عند النقطة المحددة. يستثنى من هذه المنطقة الجزء الجنوبي من الخط الواصل بين النقطتين المحددتين.",
+        "city:ar": "سيري",
+        "province:ar": "هرمزكان",
+        "name:he": "הודעת תעופה · אזהרת ניווט · סירי",
+        "description:he": "ירי תותחים יבוצע באזור מעגלי ברדיוס של 5 מיל ימי בנקודה המצוינת. החלק הדרומי של הקו שבין שתי הנקודות המצוינות מוחרג מאזור זה.",
+        "city:he": "סירי",
+        "province:he": "הורמוזגאן",
+        "name:tr": "Havacılık Bildirisi · Seyrüsefer Uyarısı · Siri",
+        "description:tr": "Belirtilen noktada 5 deniz mili yarıçapında dairesel bir alanda topçu atışı gerçekleştirilecektir. Belirtilen iki nokta arasındaki hattın güney kısmı bu alanın dışındadır.",
+        "city:tr": "Siri",
+        "province:tr": "Hürmüzgan",
+        "name:ckb": "ئاگاداریی فڕۆکەوانی · هۆشداریی کەشتیوانی · سیری",
+        "description:ckb": "تەقەی تۆپخانەیی لە ناوچەیەکی بازنەییدا بە تیشکۆمەی ٥ مایلی دەریایی لە خاڵی دیاریکراودا ئەنجام درێت. بەشی باشووری هێڵی نێوان دوو خاڵی دیاریکراوی ئەم ناوچەیە بەدەرە.",
+        "city:ckb": "سیری",
+        "province:ckb": "ھورمزگان",
+        "id": "Mzg6bm90YW0tb2lpeC1hMjk5OS0yNg",
+        "publicId": "Mzg6bm90YW0tb2lpeC1hMjk5OS0yNg",
+        "sourceId": "notam-oiix-a2999-26",
+        "layerId": 38,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": "2027-01-11T13:30:00.000Z",
+        "createdAt": "2026-12-30T13:18:51.651Z",
+        "updatedAt": "2026-12-30T13:18:51.651Z"
+      }
     }
   ],
   "metadata": {
-    "total": 21,
+    "total": 26,
     "layerId": 38,
     "clustered": false,
     "simplified": false
