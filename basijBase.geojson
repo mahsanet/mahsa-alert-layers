@@ -109549,10 +109549,110 @@
         "createdAt": "2026-12-29T23:43:38.542Z",
         "updatedAt": "2026-12-29T23:43:38.542Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141418,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.829754114151,
+          36.78354578591748
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج در بخش هلالی، دهستان پائین جوین",
+        "date": 1798645367,
+        "city": "فرآشیان",
+        "province": "استان خراسان شمالی",
+        "name:en": "Basij Base",
+        "description:en": "Basij base located in Helali District, Pain Jovin Rural District.",
+        "city:en": "Farashian",
+        "province:en": "North Khorasan",
+        "name:ar": "قاعدة التعبئة (البسيج)",
+        "description:ar": "قاعدة التعبئة (البسيج) في ناحية هلالي، قضاء باين جوين.",
+        "city:ar": "فراشيان",
+        "province:ar": "خراسان الشمالية",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג' במחוז משנה הלאלי, במועצה האזורית פאיין ג'וויין",
+        "city:he": "פראשיאן",
+        "province:he": "ח'וראסאן הצפונית",
+        "name:tr": "Besih Üssü",
+        "description:tr": "Helali ilçesinde, Payin Covin kırsalında bulunan Besih üssü.",
+        "city:tr": "Feraşiyan",
+        "province:tr": "Kuzey Horasan",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج لە ناوچەی هیلالی، گوندەواری پاییین جوین",
+        "city:ckb": "فەڕاشیان",
+        "province:ckb": "خوراسانی باکوور",
+        "id": "MTo5MGUzOGZjZWMzOTI",
+        "publicId": "MTo5MGUzOGZjZWMzOTI",
+        "sourceId": "90e38fcec392",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-31T09:25:41.232Z",
+        "updatedAt": "2026-12-31T09:25:41.232Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141504,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.86479056626558,
+          29.456934204621504
+        ]
+      },
+      "properties": {
+        "name:fa": "پایگاه بسیج ",
+        "unofficial_name:fa": "",
+        "description": "پایگاه بسیج دارای مهمات زیاد و تجهیزات سرکوب",
+        "date": 1798756287,
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Basij Base",
+        "description:en": "Basij base containing a large amount of ammunition and suppression equipment",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "قاعدة التعبئة (البسيج)",
+        "description:ar": "قاعدة تعبئة (بسيج) تحتوي على كميات كبيرة من الذخيرة ومعدات القمع.",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "בסיס באסיג'",
+        "description:he": "בסיס באסיג' המכיל תחמושת רבה וציוד דיכוי",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Besih Üssü",
+        "description:tr": "Besih üssü çok sayıda mühimmat ve bastırma ekipmanına sahip",
+        "city:tr": "Zahedan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "بنکەی بسیج",
+        "description:ckb": "بنکەی بسیج خاوەنی تەقەمەنیی زۆر و ئامێری سەرکوتکردنە",
+        "city:ckb": "زایەدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MToxYmNmNWFkMjMzN2Q",
+        "publicId": "MToxYmNmNWFkMjMzN2Q",
+        "sourceId": "1bcf5ad2337d",
+        "layerId": 1,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-31T23:07:51.319Z",
+        "updatedAt": "2026-12-31T23:07:51.319Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2451,
+    "total": 2453,
     "layerId": 1,
     "clustered": false,
     "simplified": false

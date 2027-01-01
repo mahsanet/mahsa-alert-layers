@@ -820311,10 +820311,61 @@
         "createdAt": "2026-12-29T23:50:53.390Z",
         "updatedAt": "2026-12-29T23:51:08.576Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141507,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.840490985661745,
+          35.70466888292076
+        ]
+      },
+      "properties": {
+        "name:fa": "دوربین ایران خودرو",
+        "lastReport": "",
+        "date": 1798726204,
+        "addressDescription": "",
+        "description": "دوربین ایران خودرو",
+        "city": "فریمان",
+        "province": "استان خراسان رضوی",
+        "name:en": "Iran Khodro Camera",
+        "description:en": "Iran Khodro camera",
+        "city:en": "Fariman",
+        "province:en": "Razavi Khorasan",
+        "name:ar": "كاميرا إران خودرو",
+        "description:ar": "كاميرا إران خودرو",
+        "city:ar": "فريمان",
+        "province:ar": "خراسان رضوي",
+        "name:he": "מצלמת איראן ח'ודרו",
+        "description:he": "מצלמת איראן ח'ודרו",
+        "city:he": "פרימאן",
+        "province:he": "ח'וראסאן רזאווי",
+        "name:tr": "İran Khodro Kamerası",
+        "description:tr": "İran Khodro kamerası",
+        "city:tr": "Fariman",
+        "province:tr": "Razavi Horasan",
+        "name:ckb": "کامێرا ئەن ایران خودرۆ",
+        "description:ckb": "کامێرا ئەن ایران خودرۆ",
+        "city:ckb": "فەریمان",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "MjA6MGRiNDY1NDEzY2M5",
+        "publicId": "MjA6MGRiNDY1NDEzY2M5",
+        "sourceId": "0db465413cc9",
+        "layerId": 20,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-31T23:15:42.211Z",
+        "updatedAt": "2026-12-31T23:15:42.211Z"
+      }
     }
   ],
   "metadata": {
-    "total": 18714,
+    "total": 18715,
     "layerId": 20,
     "clustered": false,
     "simplified": false

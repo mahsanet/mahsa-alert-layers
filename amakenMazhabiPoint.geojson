@@ -239380,25 +239380,30 @@
         ]
       },
       "properties": {
-        "city": "بندر انزلی",
-        "date": "",
         "name:fa": "مصلی نمازجمعه هفتگی",
+        "description": "محل برگزاری نماز جمعه با مشارکت افراد مذهبی، نظامی و حکومتی.",
+        "date": "",
+        "city": "بندر انزلی",
         "province": "استان گیلان",
-        "description": "",
         "name:en": "Weekly Friday Prayer Mosalla",
+        "description:en": "The venue for holding Friday prayers with the participation of religious, military, and governmental individuals.",
         "city:en": "Bandar Anzali",
         "province:en": "Gilan",
         "name:ar": "مصلى صلاة الجمعة الأسبوعية",
-        "city:ar": "بندرانزلي",
+        "description:ar": "مكان إقامة صلاة الجمعة بمشاركة أفراد من الفئات الدينية والعسكرية والحكومية.",
+        "city:ar": "بندر أنزلي",
         "province:ar": "جيلان",
-        "name:he": "מוסאלא לתפילת שישי השבועית",
-        "city:he": "בנדר אנזלי",
+        "name:he": "מוסאלא לתפילת יום שישי השבועית",
+        "description:he": "מקום קיומה של תפילת יום שישי בהשתתפות גורמים דתיים, אנשי צבא וגורמי ממשל.",
+        "city:he": "בנדר אנזאלי",
         "province:he": "גילאן",
         "name:tr": "Haftalık Cuma Namazı Musallası",
-        "city:tr": "Bandar Anzali",
+        "description:tr": "Dini, askeri ve hükümet mensuplarının katılımıyla cuma namazının kılndığı yer.",
+        "city:tr": "Bender Enzeli",
         "province:tr": "Gilan",
-        "name:ckb": "موسەڵای نوێژی هەینیی هەفتانە",
-        "city:ckb": "بەندەر ئەنزەلی",
+        "name:ckb": "موسەڵای نوێژی جومعەی هەفتانە",
+        "description:ckb": "شوێنی بەڕێوەچوونی نوێژی جومعە بە بەشداریی کەسانی ئایینی، سەربازی و حکوومی.",
+        "city:ckb": "بەندەری ئەنزەلی",
         "province:ckb": "گیلان",
         "id": "NDo0YTJkMDE4MWRhYWY",
         "publicId": "NDo0YTJkMDE4MWRhYWY",
@@ -239410,7 +239415,7 @@
         "verificationTag": "verified",
         "expirationDate": null,
         "createdAt": "2026-04-06T12:22:15.071Z",
-        "updatedAt": "2026-04-08T20:49:25.587Z"
+        "updatedAt": "2026-12-31T09:27:49.758Z"
       }
     },
     {
@@ -259610,10 +259615,318 @@
         "createdAt": "2026-12-29T23:50:32.351Z",
         "updatedAt": "2026-12-29T23:50:32.351Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141420,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.450427250217615,
+          37.47825184003652
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد امام سجاد",
+        "description": "",
+        "date": "",
+        "city": "بندر انزلی",
+        "province": "استان گیلان",
+        "name:en": "Imam Sajjad Mosque",
+        "city:en": "Bandar Anzali",
+        "province:en": "Gilan",
+        "name:ar": "مسجد الإمام السجاد",
+        "city:ar": "بندر أنزلي",
+        "province:ar": "جيلان",
+        "name:he": "מסגד אימאם סג'אד",
+        "city:he": "בנדר אנזלי",
+        "province:he": "גילאן",
+        "name:tr": "İmam Seccad Mescidi",
+        "city:tr": "Bandar Enzeli",
+        "province:tr": "Gilan",
+        "name:ckb": "مزگەوتی ئیمام سەجاد",
+        "city:ckb": "بەندەری ئەنزەلی",
+        "province:ckb": "گیلان",
+        "id": "NDo2Y2Y0NTcxOGUyYjY",
+        "publicId": "NDo2Y2Y0NTcxOGUyYjY",
+        "sourceId": "6cf45718e2b6",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T09:27:08.575Z",
+        "updatedAt": "2026-12-31T09:27:08.575Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141484,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.3665330524735,
+              35.71628625497645
+            ],
+            [
+              51.366997317898296,
+              35.716329065924455
+            ],
+            [
+              51.366962594445454,
+              35.71584456994735
+            ],
+            [
+              51.3665330524735,
+              35.71628625497645
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد مکتب صادق",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Maktab-e Sadegh Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مسجد مدرسة الصادق",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מסג'ד מכזב צאדק",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Sadık Mektep Camii",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "مسگی مەکتەب سادق",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDowYTMwM2EzYjU5YTk",
+        "publicId": "NDowYTMwM2EzYjU5YTk",
+        "sourceId": "0a303a3b59a9",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T20:51:41.055Z",
+        "updatedAt": "2026-12-31T20:51:41.055Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141498,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.4668787914317,
+              35.66318701409358
+            ],
+            [
+              51.467075874293045,
+              35.663118201474106
+            ],
+            [
+              51.467251782962364,
+              35.66337095522864
+            ],
+            [
+              51.46712148024494,
+              35.66343182774136
+            ],
+            [
+              51.4668787914317,
+              35.66318701409358
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "هیئت لزوریها",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Lezouriha Heiat",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "هيئة اللزوريين",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "הייאת לזוריג'ה",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Lezuriye Heyeti",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "دەستەی لەزوورییەکان",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDowYjBkNWYxODQ4ZjU",
+        "publicId": "NDowYjBkNWYxODQ4ZjU",
+        "sourceId": "0b0d5f1848f5",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T23:02:39.208Z",
+        "updatedAt": "2026-12-31T23:02:39.208Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141499,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              51.46762055840503,
+              35.66334421560401
+            ],
+            [
+              51.46770392888837,
+              35.6635117701972
+            ],
+            [
+              51.46785823741453,
+              35.66343452876173
+            ],
+            [
+              51.4679028479361,
+              35.66331866646868
+            ],
+            [
+              51.46778583673108,
+              35.66328658149622
+            ],
+            [
+              51.46775877789133,
+              35.66332401396269
+            ],
+            [
+              51.46762055840503,
+              35.66334421560401
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد میثم",
+        "description": "",
+        "date": "",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Meysam Mosque",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "مسجد ميثم",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מסג'ד מיסם",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Meysam Mescidi",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "مزگەوتی مەیسەم",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDoxNWRiZDBjYWViNjg",
+        "publicId": "NDoxNWRiZDBjYWViNjg",
+        "sourceId": "15dbd0caeb68",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T23:03:23.520Z",
+        "updatedAt": "2026-12-31T23:03:23.520Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141502,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60.86420990229129,
+              29.457084116362424
+            ],
+            [
+              60.86422472074088,
+              29.457102884046307
+            ],
+            [
+              60.86448606429698,
+              29.457102884046307
+            ],
+            [
+              60.86460057049382,
+              29.45684834704437
+            ],
+            [
+              60.86434596259642,
+              29.45677210311827
+            ],
+            [
+              60.86420990229129,
+              29.457084116362424
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد پیامبر اعظم زیباشهر",
+        "description": "",
+        "date": "",
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Payambar-e Azam Mosque of Ziba Shahr",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "مسجد النبي الأعظم زيباشهر",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "מסגד פיאמבר-א-אזאם זיבאשהר",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Zibaşehr Yüce Peygamber Camisi",
+        "city:tr": "Zahidan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "مەسجیدی پێغەمبەری ئەعزەم لە زیباشەهر",
+        "city:ckb": "زاهیدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "NDo5ZTVkODE5ZjBjZWY",
+        "publicId": "NDo5ZTVkODE5ZjBjZWY",
+        "sourceId": "9e5d819f0cef",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T23:07:18.014Z",
+        "updatedAt": "2026-12-31T23:07:18.014Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5935,
+    "total": 5940,
     "layerId": 4,
     "clustered": false,
     "simplified": false

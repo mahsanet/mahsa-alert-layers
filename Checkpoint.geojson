@@ -15601,10 +15601,110 @@
         "createdAt": "2026-12-29T18:49:07.262Z",
         "updatedAt": "2026-12-29T18:49:07.262Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141477,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.989238522946835,
+          35.26848436798339
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "سنندج",
+        "province": "استان کردستان",
+        "date": 1798746909,
+        "description": "هر شب ایست بازرسی میذارن و مخصوصا به پسرهای جوان گیر میدن و میگردن.",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "They set up a checkpoint every night, specifically targeting and searching young men.",
+        "city:en": "Sanandaj",
+        "province:en": "Kurdistan",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "يقيمون نقطة تفتيش كل ليلة، ويضايقون الشباب الشبان بشكل خاص ويفتشونهم.",
+        "city:ar": "سنندج",
+        "province:ar": "كردستان",
+        "name:he": "מחסום בדיקה",
+        "description:he": "מדי לילה הם מציבים מחסום בדיקה, נטפלים במיוחד לצעירים ועורכים עליהם חיפוש.",
+        "city:he": "סננדג'",
+        "province:he": "כורדיסטאן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Her gece kontrol noktası kuruyorlar ve özellikle genç erkeklere takılıp üstlerini arıyorlar.",
+        "city:tr": "Sanandaj",
+        "province:tr": "Kürdistan",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "هەموو شەوێک خاڵی پشکنین دەنێن و بەتایبەت بە کوڕە گەنجەکان هەڵدەستن و دەگەڕێن.",
+        "city:ckb": "سنە",
+        "province:ckb": "کوردستان",
+        "id": "Mzk6YWJhOTUyZjgwMmI5",
+        "publicId": "Mzk6YWJhOTUyZjgwMmI5",
+        "sourceId": "aba952f802b9",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-31T20:44:11.193Z",
+        "updatedAt": "2026-12-31T20:44:11.193Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141508,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.71129231527448,
+          35.200410150754166
+        ]
+      },
+      "properties": {
+        "name:fa": "ایست بازرسی",
+        "city": "کبودرآهنگ",
+        "province": "استان همدان",
+        "date": 1798735341,
+        "description": "ایست بازرسی بسیج",
+        "sources": "",
+        "name:en": "Checkpoint",
+        "description:en": "Basij checkpoint",
+        "city:en": "Kabudarahang",
+        "province:en": "Hamadan",
+        "name:ar": "نقطة تفتيش",
+        "description:ar": "نقطة تفتيش التعبئة (البسيج)",
+        "city:ar": "كبودرآهنغ",
+        "province:ar": "همدان",
+        "name:he": "מחסום בדיקה",
+        "description:he": "מחסום בדיקה של הבסיג'",
+        "city:he": "כבודראהנג",
+        "province:he": "המדאן",
+        "name:tr": "Kontrol Noktası",
+        "description:tr": "Besic kontrol noktası",
+        "city:tr": "Kabudarahand",
+        "province:tr": "Hemedan",
+        "name:ckb": "خاڵی پشکنین",
+        "description:ckb": "خاڵی پشکنینی بەسیج",
+        "city:ckb": "کەبوودارآهەنگ",
+        "province:ckb": "ھەمەدان",
+        "id": "Mzk6ODZkYjI3MmJkZGZh",
+        "publicId": "Mzk6ODZkYjI3MmJkZGZh",
+        "sourceId": "86db272bddfa",
+        "layerId": 39,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-31T23:18:39.074Z",
+        "updatedAt": "2026-12-31T23:18:39.074Z"
+      }
     }
   ],
   "metadata": {
-    "total": 320,
+    "total": 322,
     "layerId": 39,
     "clustered": false,
     "simplified": false

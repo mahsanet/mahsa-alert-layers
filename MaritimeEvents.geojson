@@ -13363,10 +13363,71 @@
         "createdAt": "2026-12-30T09:03:41.131Z",
         "updatedAt": "2026-12-30T09:03:41.131Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141511,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.733333333333334,
+          24.5
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · دریای عمان",
+        "description": "گزارشی از یک حادثه در ۹ مایل دریایی شمال صحار، عمان دریافت شده است. یک نفتکش از وقوع انفجاری ناشی از یک پرتابه ناشناس در سمت چپ (پورت) سمت شناور خبر داده است. میزان خسارت و تاثیرات محیط‌زیستی در حال حاضر نامشخص است. هیچ تلفاتی گزارش نشده است.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1798757760,
+        "area": "دریای عمان",
+        "flags": "تلفات",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Gulf of Oman",
+        "flags:en": "Casualties",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "خليج عمان",
+        "flags:ar": "إصابات",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "מפרץ עומאן",
+        "flags:he": "נפגעים",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Umman Körfezi",
+        "flags:tr": "Kayıplar",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "کەنداوی عومان",
+        "flags:ckb": "قوربانی",
+        "name:en": "Maritime Report · Attack · Sea of Oman",
+        "description:en": "A report of an incident has been received 9 nautical miles north of Sohar, Oman. An oil tanker has reported an explosion caused by an unknown projectile on the port side of the vessel. The extent of damage and environmental impacts are currently unclear. No casualties have been reported.",
+        "name:ar": "تقرير بحري · هجوم · بحر عمان",
+        "description:ar": "تم تلقي تقرير عن حادث وقع على بعد 9 أميال بحرية شمال صحار، عمان. أفادت ناقلة نفط بوقوع انفجار ناتج عن مقذوف مجهول الهوية في الجانب الأيسر (ميناء) من السفينة. إن حجم الأضرار والآثار البيئية غير معروف في الوقت الحالي. ولم يتم الإبلاغ عن وقوع أي إصابات.",
+        "name:he": "דיווח ימי · תקיפה · מפרץ עומאן",
+        "description:he": "התקבל דיווח על תקרית 9 מיל ימי מצפון לסחאר, עומאן. מיכלית נפט דיווחה על פיצוץ שנגרם כתוצאה ממקלע/קליע לא מזוהה בצד שמאל (פורט) של כלי השיט. היקף הנזק וההשלכות הסביבתיות אינם ידועים כעת. לא דווח על נפגעים.",
+        "name:tr": "Deniz Raporu · Saldırı · Umman Denizi",
+        "description:tr": "Umman'ın Sahar kentinin 9 deniz mili kuzeyinde bir olay raporu alınmıştır. Bir tanker, teknenin sol tarafında (iskele) bilinmeyen bir mermiden kaynaklanan patlama meydana geldiğini bildirdi. Hasarın boyutu ve çevresel etkileri şu anda belirsizdir. Herhangi bir can kaybı bildirilmemiştir.",
+        "name:ckb": "ڕاپۆرت دەریایی · هێرش · دەریای عومان",
+        "description:ckb": "ڕاپۆرتێک لە بارەی ڕووداوێک لە ٩ میل دەریایی باکووری سەحار، عومان پێگەیشتووە. نەوتکێشێک هەواڵی داوە لە ڕوودانی تەقینەوەیەک کە بەهۆی مووشەک یان مادەیەکی فڕێدراوی نەناسراو لە لای چەپی (پۆرت)ی کەشتییەکە ڕووی داوە. قەبارەی زیانەکان و کاریگەرییە ژینگەییەکان لە ئێستادا نادیارن. هیچ قوربانییەک ڕاپۆرت نەکراوە.",
+        "id": "Mzc6bWFyLTI4Mw",
+        "publicId": "Mzc6bWFyLTI4Mw",
+        "sourceId": "mar-283",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2027-01-01T00:34:43.016Z",
+        "updatedAt": "2027-01-01T00:34:43.016Z"
+      }
     }
   ],
   "metadata": {
-    "total": 224,
+    "total": 225,
     "layerId": 37,
     "clustered": false,
     "simplified": false

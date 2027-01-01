@@ -94475,10 +94475,411 @@
         "createdAt": "2026-12-28T07:14:21.928Z",
         "updatedAt": "2026-12-28T07:14:35.462Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141419,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.45049185305834,
+          37.4783052304562
+        ]
+      },
+      "properties": {
+        "name:fa": "مسجد مورد استفاده نیروهای بسیج بندرانزلی",
+        "unofficial_name:fa": "",
+        "description": "استفاده از مسجد برای هماهنگی نیروهای بسیجی، انبار سلاح ساچمه‌ای و تغییر ظاهر از ۱۹ دی به بعد.",
+        "date": 1798696151,
+        "city": "بندر انزلی",
+        "province": "استان گیلان",
+        "name:en": "Mosque used by Basij forces in Bandar Anzali",
+        "description:en": "Use of the mosque for coordination of Basij forces, as a storage for shotgun ammunition, and for changing appearance from January 9 onwards.",
+        "city:en": "Bandar Anzali",
+        "province:en": "Gilan",
+        "name:ar": "مسجد مستخدم من قبل قوات البسيج في بندر انزلي",
+        "description:ar": "تنسيق قوات البسيج واستخدام المسجد كمستودع للأسلحة الخرطوش وتغيير المظهر الخارجي ابتداءً من 19 دي وما بعده.",
+        "city:ar": "بندر انزلي",
+        "province:ar": "جيلان",
+        "name:he": "מסגד בשימוש כוחות הבסיג' בבנדר אנזאלי",
+        "description:he": "שימוש במסגד לתיאום כוחות הבסיג', מחסן לנשק כדוריות (רובי ציד/אוויר) ושינוי המראה החיצוני מ-19 בדיי ואילך.",
+        "city:he": "בנדר אנזאלי",
+        "province:he": "גילאן",
+        "name:tr": "Bandıranzeli Besyç Güçleri Tarafından Kullanılan Cami",
+        "description:tr": "Besyç güçlerinin koordinasyonu, saçmalı silah deposu ve 19 Ocak'tan sonra görünümün değiştirilmesi için caminin kullanılması.",
+        "city:tr": "Bandıranzeli",
+        "province:tr": "Gilan",
+        "name:ckb": "مسجدی کە لەلایەن هێزەکانی بەسیجی بەندەر ئەنزەلییەوە بەکاردەهێنرێت",
+        "description:ckb": "بەکارهێنانی مسجد بۆ هەماهەنگی هێزەکانی بەسیجی، کۆگای چەکی ساچمەیی و گۆڕینی دیمەن لە ١٩ی ڕێبەندانەوە بە دواوە.",
+        "city:ckb": "بەندەر ئەنزەلی",
+        "province:ckb": "گیلان",
+        "id": "MTI6YTJhMmIxYzc3NmYz",
+        "publicId": "MTI6YTJhMmIxYzc3NmYz",
+        "sourceId": "a2a2b1c776f3",
+        "layerId": 12,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-31T09:26:40.199Z",
+        "updatedAt": "2026-12-31T09:26:40.199Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141421,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.83916138857603,
+          29.389192237305494
+        ]
+      },
+      "properties": {
+        "name:fa": "زاغه مهمات و تونل زیرزمینی",
+        "unofficial_name:fa": "",
+        "description": "یکی از ورودی‌های زاغه مهمات و تونل‌های زیرزمینی",
+        "date": 1798407845,
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Ammunition Depot and Underground Tunnel",
+        "description:en": "One of the entrances to the ammunition depot and underground tunnels",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "مستودع ذخيره ونفق تحت الأرض",
+        "description:ar": "أحد مداخل مستودع الذخيرة والأنفاق تحت الأرض",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "מחסן תחמושת ומנהרה תת-קרקעית",
+        "description:he": "אחת הכניסות למחסן התחמושת ולמנהרות התת-קרקעיות",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Mühimmat Deposu ve Yeraltı Tüneli",
+        "description:tr": "Mühimmat deposunun ve yeraltı tünellerinin girişlerinden biri",
+        "city:tr": "Zahidan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "گۆڕەپانی تەقەمەنی و تونێلی ژێرزەمینی",
+        "description:ckb": "یەکێک لە دەروازەکانی گۆڕەپانی تەقەمەنی و تونێلە ژێرزەمینییەکان",
+        "city:ckb": "زایەدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MTI6NDUwZjM3Y2IxOTIz",
+        "publicId": "MTI6NDUwZjM3Y2IxOTIz",
+        "sourceId": "450f37cb1923",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "verified",
+        "expirationDate": null,
+        "createdAt": "2026-12-31T09:28:34.651Z",
+        "updatedAt": "2026-12-31T09:28:34.651Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141422,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60.8337067358182,
+              29.395358858885047
+            ],
+            [
+              60.836782704072704,
+              29.396243369415146
+            ],
+            [
+              60.83963123505535,
+              29.39727815110966
+            ],
+            [
+              60.84617094126267,
+              29.39546190901372
+            ],
+            [
+              60.84807817567503,
+              29.39625625055217
+            ],
+            [
+              60.851044984760875,
+              29.395612190321145
+            ],
+            [
+              60.850640868007474,
+              29.39358985523309
+            ],
+            [
+              60.85055215943089,
+              29.39319482175229
+            ],
+            [
+              60.85011847305262,
+              29.39255074213436
+            ],
+            [
+              60.85019732517827,
+              29.391395985643967
+            ],
+            [
+              60.84909832447036,
+              29.389777162487448
+            ],
+            [
+              60.846338502097495,
+              29.38852758797968
+            ],
+            [
+              60.84531835345837,
+              29.388025183176495
+            ],
+            [
+              60.83975381569746,
+              29.385826596195898
+            ],
+            [
+              60.83823582669365,
+              29.384005855389915
+            ],
+            [
+              60.836737637387955,
+              29.38392855906929
+            ],
+            [
+              60.83535772618441,
+              29.383469074176006
+            ],
+            [
+              60.83152835047284,
+              29.387810372953496
+            ],
+            [
+              60.83350458049895,
+              29.391083870631874
+            ],
+            [
+              60.833506568555634,
+              29.39287909999298
+            ],
+            [
+              60.833496712047776,
+              29.393033678974746
+            ],
+            [
+              60.8337067358182,
+              29.395358858885047
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "city:tr": "Zahidan",
+        "province:tr": "Sistan ve Belucistan",
+        "city:ckb": "زایەدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MTI6MzAyZDU1NmU5NjAx",
+        "publicId": "MTI6MzAyZDU1NmU5NjAx",
+        "sourceId": "302d556e9601",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T09:29:34.384Z",
+        "updatedAt": "2026-12-31T09:29:34.384Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141423,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60.82863519159545,
+              29.383961480169503
+            ],
+            [
+              60.82807949498613,
+              29.382826839754358
+            ],
+            [
+              60.83109113456857,
+              29.381614338593735
+            ],
+            [
+              60.8318597099784,
+              29.382168417467682
+            ],
+            [
+              60.83557818559083,
+              29.380766351181123
+            ],
+            [
+              60.836150470159794,
+              29.381917877838646
+            ],
+            [
+              60.83475977701437,
+              29.382524893266506
+            ],
+            [
+              60.83219140810593,
+              29.38357281312942
+            ],
+            [
+              60.83216099684873,
+              29.38369567199325
+            ],
+            [
+              60.83135146961581,
+              29.383891238891024
+            ],
+            [
+              60.83146672949877,
+              29.38345894411536
+            ],
+            [
+              60.83120113063629,
+              29.382655482277798
+            ],
+            [
+              60.82863519159545,
+              29.383961480169503
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "میدان تیر",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "name:en": "Tir Square",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "name:ar": "ميدان الرماية",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "name:he": "מיידאן תיר",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "name:tr": "Atış Poligonu",
+        "city:tr": "Zahidan",
+        "province:tr": "Sistan ve Belucistan",
+        "name:ckb": "مەیدانی تەقە",
+        "city:ckb": "زاهیدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MTI6YWIyMDg3NDliNGQy",
+        "publicId": "MTI6YWIyMDg3NDliNGQy",
+        "sourceId": "ab208749b4d2",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T09:30:22.523Z",
+        "updatedAt": "2026-12-31T09:30:22.523Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141505,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              60.86433371086366,
+              29.456765329105707
+            ],
+            [
+              60.86460582161641,
+              29.456844920557828
+            ],
+            [
+              60.864493818420726,
+              29.457104847667495
+            ],
+            [
+              60.86487794369387,
+              29.45711634928749
+            ],
+            [
+              60.864912816140134,
+              29.45709564637025
+            ],
+            [
+              60.86492285517312,
+              29.45665674243625
+            ],
+            [
+              60.86490383383966,
+              29.456629138420823
+            ],
+            [
+              60.86443450884289,
+              29.45649755918774
+            ],
+            [
+              60.86433371086366,
+              29.456765329105707
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name:fa": "",
+        "unofficial_name:fa": "",
+        "description": "",
+        "date": "",
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "city:tr": "Zahedan",
+        "province:tr": "Sistan ve Belucistan",
+        "city:ckb": "زایەدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MTI6NmU4MzY4YTNmYThh",
+        "publicId": "MTI6NmU4MzY4YTNmYThh",
+        "sourceId": "6e8368a3fa8a",
+        "layerId": 12,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T23:08:26.950Z",
+        "updatedAt": "2026-12-31T23:08:26.950Z"
+      }
     }
   ],
   "metadata": {
-    "total": 1144,
+    "total": 1149,
     "layerId": 12,
     "clustered": false,
     "simplified": false

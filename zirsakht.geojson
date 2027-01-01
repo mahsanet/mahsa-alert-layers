@@ -94539,10 +94539,49 @@
         "createdAt": "2026-12-28T07:08:29.640Z",
         "updatedAt": "2026-12-28T07:08:29.640Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141503,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.86485202772124,
+          29.456673145670706
+        ]
+      },
+      "properties": {
+        "name": "دکل",
+        "description": "",
+        "date": "",
+        "city": "زاهدان",
+        "province": "استان سیستان و بلوچستان",
+        "city:en": "Zahedan",
+        "province:en": "Sistan and Baluchestan",
+        "city:ar": "زاهدان",
+        "province:ar": "سيستان وبلوشستان",
+        "city:he": "זאהדאן",
+        "province:he": "סיסתאן ובלוצ'יסתאן",
+        "city:tr": "Zahedan",
+        "province:tr": "Sistan ve Belucistan",
+        "city:ckb": "زایەدان",
+        "province:ckb": "سیستان و بەلووچستان",
+        "id": "MzU6YzY3NTIwMjNmNzE4",
+        "publicId": "MzU6YzY3NTIwMjNmNzE4",
+        "sourceId": "c6752023f718",
+        "layerId": 35,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2026-12-31T23:07:32.840Z",
+        "updatedAt": "2026-12-31T23:07:32.840Z"
+      }
     }
   ],
   "metadata": {
-    "total": 2042,
+    "total": 2043,
     "layerId": 35,
     "clustered": false,
     "simplified": false
