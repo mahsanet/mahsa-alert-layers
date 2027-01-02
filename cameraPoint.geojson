@@ -820362,10 +820362,112 @@
         "createdAt": "2026-12-31T23:15:42.211Z",
         "updatedAt": "2026-12-31T23:15:42.211Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141574,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.48438682034612,
+          36.67356183450141
+        ]
+      },
+      "properties": {
+        "name:fa": "دوربین امنیتی",
+        "lastReport": "",
+        "date": 1798831284,
+        "addressDescription": "",
+        "description": "دوربین امنیتی مشرف به کوچه‌ها و خیابان اصلی",
+        "city": "زنجان",
+        "province": "استان زنجان",
+        "name:en": "Security Camera",
+        "description:en": "Security camera overlooking the alleys and the main street",
+        "city:en": "Zanjan",
+        "province:en": "Zanjan",
+        "name:ar": "كاميرا مراقبة",
+        "description:ar": "كاميرا مراقبة مطلة على الأزقة والشارع الرئيسي",
+        "city:ar": "زنجان",
+        "province:ar": "زنجان",
+        "name:he": "מצלמת אבטחה",
+        "description:he": "מצלמת אבטחה המשקיפה על הסמטאות והרחוב הראשי",
+        "city:he": "זנג'אן",
+        "province:he": "זנג'אן",
+        "name:tr": "Güvenlik Kamerası",
+        "description:tr": "Sokaklara ve ana caddeye bakan güvenlik kamerası",
+        "city:tr": "Zencan",
+        "province:tr": "Zencan",
+        "name:ckb": "كامێرای ئاساییش",
+        "description:ckb": "كامێرای ئاساییش کە بەسەر کۆڵانەکان و شەقامی سەرەکیدا دەڕوانێت",
+        "city:ckb": "زەنگان",
+        "province:ckb": "زەنجان",
+        "id": "MjA6OGM2ZGQ4MTlmNzI2",
+        "publicId": "MjA6OGM2ZGQ4MTlmNzI2",
+        "sourceId": "8c6dd819f726",
+        "layerId": 20,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2027-01-01T21:09:55.892Z",
+        "updatedAt": "2027-01-01T21:09:55.892Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 141704,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.39002602547407,
+          35.62956010235044
+        ]
+      },
+      "properties": {
+        "name:fa": "دوربین راهور",
+        "lastReport": "",
+        "date": 1798838530,
+        "addressDescription": "",
+        "description": "دوربین راهور در این محل که چند سال خراب بود، حدود هفته اول دی‌ماه تعویض و دوربین جدید نصب شد.",
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Traffic Police Camera",
+        "description:en": "The traffic police camera at this location, which had been broken for several years, was replaced around the first week of Dey and a new camera was installed.",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "كاميرا المرور",
+        "description:ar": "كاميرا المرور في هذا الموقع، والتي كانت معطلة لعدة سنوات، تم استبدالها وتركيب كاميرا جديدة في الأسبوع الأول من شهر دي تقريباً.",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "מצלמת תנועה",
+        "description:he": "מצלמת התנועה במיקום זה, שהייתה מקולקלת במשך מספר שנים, הוחלפה בסביבות השבוע הראשון של חודש די (שלהי דצמבר-תחילת ינואר) והותקנה מצלמה חדשה.",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Trafik Polisi Kamerası",
+        "description:tr": "Bu konumda birkaç yıldır bozuk olan trafik polisi kamerası, yaklaşık Ocak ayının ilk haftasında değiştirildi ve yeni kamera takıldı.",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "کامیرای هاتوچۆ",
+        "description:ckb": "کامیرای هاتوچۆ لەم شوێنەدا کە چەند ساڵێک تێکشکابوو، نزیکەی هەفتەی یەکەمی مانگی دی گۆڕدرا و کامیرای نوێ دابەزێنرا.",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "MjA6YzljM2ZmYjRhZGMx",
+        "publicId": "MjA6YzljM2ZmYjRhZGMx",
+        "sourceId": "c9c3ffb4adc1",
+        "layerId": 20,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2027-01-02T00:55:51.475Z",
+        "updatedAt": "2027-01-02T00:55:51.475Z"
+      }
     }
   ],
   "metadata": {
-    "total": 18715,
+    "total": 18717,
     "layerId": 20,
     "clustered": false,
     "simplified": false

@@ -259923,10 +259923,59 @@
         "createdAt": "2026-12-31T23:07:18.014Z",
         "updatedAt": "2026-12-31T23:07:18.014Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141710,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.32228398695588,
+          35.76887900688182
+        ]
+      },
+      "properties": {
+        "name:fa": "هیئت روضه الشهدا",
+        "description": "هیئت روضه الشهدا و احتمالا پایگاه بسیج",
+        "date": 1798837927,
+        "city": "تهران",
+        "province": "استان تهران",
+        "name:en": "Rozheh al-Shohada Religious Gathering",
+        "description:en": "Rozheh al-Shohada religious gathering and likely a Basij base",
+        "city:en": "Tehran",
+        "province:en": "Tehran",
+        "name:ar": "هيئة روضة الشهداء",
+        "description:ar": "هيئة روضة الشهداء ورجح أنه قاعدة للبسيج",
+        "city:ar": "طهران",
+        "province:ar": "طهران",
+        "name:he": "הייאת רוזאת אל-שוהדא",
+        "description:he": "הייאת רוזאת אל-שוהדא וכנראה בסיס באסיג'",
+        "city:he": "טהראן",
+        "province:he": "טהראן",
+        "name:tr": "Ruzve-i Şüheda Heyeti",
+        "description:tr": "Ruzve-i Şüheda Heyeti ve muhtemelen Besic üssü",
+        "city:tr": "Tahran",
+        "province:tr": "Tahran",
+        "name:ckb": "هەیئەتی ڕەوزەتولشوهەدا",
+        "description:ckb": "هەیئەتی ڕەوزەتولشوهەدا و بە ئەگەری زۆرەوە بنکەی بەسیج",
+        "city:ckb": "تاران",
+        "province:ckb": "تاران",
+        "id": "NDpjMmI2ZmJiZjVmZTM",
+        "publicId": "NDpjMmI2ZmJiZjVmZTM",
+        "sourceId": "c2b6fbbf5fe3",
+        "layerId": 4,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2027-01-02T01:04:54.854Z",
+        "updatedAt": "2027-01-02T01:04:54.854Z"
+      }
     }
   ],
   "metadata": {
-    "total": 5940,
+    "total": 5941,
     "layerId": 4,
     "clustered": false,
     "simplified": false

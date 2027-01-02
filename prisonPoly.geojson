@@ -13222,10 +13222,77 @@
         "createdAt": "2026-11-19T20:13:43.583Z",
         "updatedAt": "2026-11-19T20:13:43.583Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141568,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              57.230793041645285,
+              36.77338781849764
+            ],
+            [
+              57.231298229919446,
+              36.77436285168035
+            ],
+            [
+              57.23225087066555,
+              36.774004441715164
+            ],
+            [
+              57.23177158881674,
+              36.77313558605702
+            ],
+            [
+              57.23140889020857,
+              36.77316043743467
+            ],
+            [
+              57.23077632575183,
+              36.77336043448797
+            ],
+            [
+              57.230793041645285,
+              36.77338781849764
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "زندان",
+        "description": "",
+        "date": "",
+        "city": "شهرستان جوین",
+        "province": "استان خراسان رضوی",
+        "city:en": "Joveyn",
+        "province:en": "Razavi Khorasan",
+        "city:ar": "مقاطعة جوين",
+        "province:ar": "خراسان رضوي",
+        "city:he": "מחוז ג'וויין",
+        "province:he": "ח'וראסאן רזאווי",
+        "city:tr": "Cüveyn",
+        "province:tr": "Razavi Horasan",
+        "city:ckb": "جۆین",
+        "province:ckb": "خوراسانی ڕەزەوی",
+        "id": "NTozZDU3MjQzN2RiZjQ",
+        "publicId": "NTozZDU3MjQzN2RiZjQ",
+        "sourceId": "3d572437dbf4",
+        "layerId": 5,
+        "type": "location",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2027-01-01T20:40:41.272Z",
+        "updatedAt": "2027-01-01T20:40:41.272Z"
+      }
     }
   ],
   "metadata": {
-    "total": 190,
+    "total": 191,
     "layerId": 5,
     "clustered": false,
     "simplified": false

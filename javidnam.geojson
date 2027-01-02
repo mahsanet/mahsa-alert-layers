@@ -13304,7 +13304,8 @@
             "name:ar": "ميلاد جهانكيري بيرسرا",
             "name:he": "מילאד ג'האנגירי פירסרא",
             "name:tr": "Milat Cihangiri Pirsera",
-            "name:ckb": "میلاد جەهانگیری پیرسرا"
+            "name:ckb": "میلاد جەهانگیری پیرسرا",
+            "image": "photos/photo_1798835640523_86fb8a83.jpg"
           },
           {
             "name:fa": "مهیار کاکازاده",
@@ -13410,7 +13411,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.906Z",
-        "updatedAt": "2026-12-31T08:27:57.517Z"
+        "updatedAt": "2027-01-01T20:34:01.210Z"
       }
     },
     {
@@ -13929,7 +13930,7 @@
       "properties": {
         "id": "MTY6MTAyMjE",
         "city": "تهران",
-        "count": 969,
+        "count": 970,
         "people": [
           {
             "date": "1767889845-1768161645",
@@ -23486,7 +23487,7 @@
             "image": "photos/photo_3058@15-03-2026_11-19-49.jpg",
             "rtn_id": "3071",
             "name:fa": "آمیتیس صادقی ۱۷ساله",
-            "sources": "https://t.me/RememberTheirNames/3274 https://dey1404.org/person.html?id=iv-9770",
+            "sources": "https://t.me/RememberTheirNames/3274",
             "name:en": "Amitis Sadeghi (17)",
             "name:he": "אמיתיס צאדקי (17)",
             "name:tr": "Amitis Sadeği (17)",
@@ -26367,17 +26368,17 @@
             "name:ckb": "سید مەهدی حسێنی"
           },
           {
-            "name:fa": "علی اروجی",
+            "name:fa": "علیرضا اروجی",
             "sources": "https://dey1404.org/person.html?id=iv-4341",
             "date": "1767889800",
-            "image": "photos/photo_1797635210644_d601d366.jpg",
+            "image": "photos/photo_1798835642894_bb3573ee.jpg",
             "age": 53,
             "gender": "m",
-            "name:en": "Ali Oroji",
-            "name:ar": "علي أروجي",
-            "name:he": "עלי ארוג'י",
-            "name:tr": "Ali Uruci",
-            "name:ckb": "علی ئاروجی"
+            "name:en": "Alireza Oroji",
+            "name:ar": "عليرضا أروجي",
+            "name:he": "עלירזא אורוג'י",
+            "name:tr": "Alireza Oruji",
+            "name:ckb": "عەلیڕەزا ئاڕووجی"
           },
           {
             "name:fa": "اسماعیل کوسه‌جمهور",
@@ -26830,6 +26831,19 @@
             "name:he": "חסן רמזאן-ניא כרדח'ילי",
             "name:tr": "Hasan Ramazanniya Kurdheyili",
             "name:ckb": "حەسەن ڕەمەزان‌نیا کەردخیلی"
+          },
+          {
+            "name:fa": "میلاد برقکار",
+            "sources": "https://dey1404.org/person.html?id=iv-3932",
+            "date": "1768149000",
+            "image": "photos/photo_1798835642103_6554c55c.jpg",
+            "age": 28,
+            "gender": "m",
+            "name:en": "Milad Barghkar",
+            "name:ar": "ميلاد برقكار",
+            "name:he": "מילאד ברקכאר",
+            "name:tr": "Milad Barkar",
+            "name:ckb": "میلاد بەرقکار"
           }
         ],
         "province": "استان تهران",
@@ -26855,7 +26869,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.911Z",
-        "updatedAt": "2026-12-31T20:29:48.680Z"
+        "updatedAt": "2027-01-01T20:34:03.599Z"
       }
     },
     {
@@ -43027,12 +43041,14 @@
             "image": "photos/photo_1738@30-01-2026_22-45-30.jpg",
             "rtn_id": "1749",
             "name:fa": "میلاد باغ‌فلکی",
-            "sources": "https://t.me/RememberTheirNames/1846",
+            "sources": "https://t.me/RememberTheirNames/1846 https://dey1404.org/person.html?id=iv-2345",
             "name:he": "מילאד באע'-פלכי",
             "name:tr": "Milad Bağ-Feleki",
             "name:ckb": "میلاد باغ‌فلکی",
             "name:en": "Milad Baghfalaki",
-            "name:ar": "ميلاد باغ فلكي"
+            "name:ar": "ميلاد باغ فلكي",
+            "age": 35,
+            "gender": "m"
           },
           {
             "date": "1767976200",
@@ -45498,7 +45514,7 @@
         "verificationTag": null,
         "expirationDate": null,
         "createdAt": "2026-03-11T20:43:09.953Z",
-        "updatedAt": "2026-12-31T18:29:26.831Z"
+        "updatedAt": "2027-01-01T20:34:01.298Z"
       }
     },
     {

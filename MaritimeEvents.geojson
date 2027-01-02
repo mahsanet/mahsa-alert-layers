@@ -13424,10 +13424,71 @@
         "createdAt": "2027-01-01T00:34:43.016Z",
         "updatedAt": "2027-01-01T00:34:43.016Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141542,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.483333333333334,
+          26.55
+        ]
+      },
+      "properties": {
+        "name:fa": "گزارش دریایی · حمله · تنگه هرمز",
+        "description": "گزارشی با تأخیر از وقوع یک حادثه در تنگه هرمز دریافت شده است. یک منبع تأییدشده گزارش می‌دهد که یک نفتکش هنگام عبور از تنگه هرمز مورد اصابت یک پرتابه ناشناخته قرار گرفته است. وضعیت خدمه و ارزیابی خسارت در حال حاضر نامشخص است.",
+        "incidentKind": "حمله",
+        "vesselType": "نفت‌کش",
+        "date": 1798718400,
+        "area": "تنگه هرمز",
+        "flags": "گزارش با تأخیر",
+        "incidentKind:en": "Attack",
+        "vesselType:en": "Tanker",
+        "area:en": "Strait of Hormuz",
+        "flags:en": "Delayed report",
+        "incidentKind:ar": "هجوم",
+        "vesselType:ar": "ناقلة",
+        "area:ar": "مضيق هرمز",
+        "flags:ar": "بلاغ متأخر",
+        "incidentKind:he": "תקיפה",
+        "vesselType:he": "מכלית",
+        "area:he": "מצר הורמוז",
+        "flags:he": "דיווח מאוחר",
+        "incidentKind:tr": "Saldırı",
+        "vesselType:tr": "Tanker",
+        "area:tr": "Hürmüz Boğazı",
+        "flags:tr": "Gecikmeli bildirim",
+        "incidentKind:ckb": "هێرش",
+        "vesselType:ckb": "تانکەر",
+        "area:ckb": "گەرووی هورمز",
+        "flags:ckb": "ڕاپۆرتی دواکەوتوو",
+        "name:en": "Maritime Report · Attack · Strait of Hormuz",
+        "description:en": "A delayed report has been received regarding an incident in the Strait of Hormuz. A verified source reports that an oil tanker was struck by an unknown projectile while passing through the Strait of Hormuz. The status of the crew and the damage assessment are currently unclear.",
+        "name:ar": "تقرير بحري · هجوم · مضيق هرمز",
+        "description:ar": "تم تلقي تقرير متأخر عن وقوع حادث في مضيق هرمز. أفاد مصدر موثوق بأن ناقلة نفط تعرضت للإصابة بمقذوف مجهول أثناء عبورها مضيق هرمز. ولا تزال حالة الطاقم وتقييم الأضرار غير معروفة في الوقت الحالي.",
+        "name:he": "דיווח ימי · תקיפה · מצירי הורמוז",
+        "description:he": "דיווח באיחור התקבל על אירוע במצרי הורמוז. מקור מאומת מדווח כי מכלית נפט נפגעה מקציע לא מזוהה בעת שחצתה את מצרי הורמוז. מצב הצוות והערכת הנזק אינם ברורים כעת.",
+        "name:tr": "Deniz Raporu · Saldırı · Hürmüz Boğazı",
+        "description:tr": "Hürmüz Boğazı'nda bir olayın meydana geldiğine dair gecikmeli bir rapor alınmıştır. Onaylanmış bir kaynak, bir petrol tankerinin Hürmüz Boğazı'ndan geçişi sırasında kimliği belirsiz bir merminin isabet ettiğini bildirmektedir. Mürettebatın durumu ve hasar tespiti şu anda belirsizdir.",
+        "name:ckb": "ڕاپۆرتی دەریایی · هێرش · تەنگەی هورمز",
+        "description:ckb": "ڕاپۆرتێکی دواکەوتوو لە ڕوودانی رووداوێک لە تەنگەی هورمز پێگەیشتووە. سەرچاوەیەکی پشتڕاستکراوە ڕاپۆرت دەکات کە نەوتکێشێک لە کاتی تێپەڕبوون لە تەنگەی هورمز کەوتووەتە بەر هێرشی مووشەک یان تەقەمەنییەکی نەناسراو. دۆخی ستاف و هەڵسەنگاندنی زیانەکان لە ئێستادا نەناسراوە.",
+        "id": "Mzc6bWFyLTI",
+        "publicId": "Mzc6bWFyLTI",
+        "sourceId": "mar-2",
+        "layerId": 37,
+        "type": "event",
+        "status": "active",
+        "urgency": null,
+        "verificationTag": null,
+        "expirationDate": null,
+        "createdAt": "2027-01-01T20:07:02.640Z",
+        "updatedAt": "2027-01-01T20:07:02.640Z"
+      }
     }
   ],
   "metadata": {
-    "total": 225,
+    "total": 226,
     "layerId": 37,
     "clustered": false,
     "simplified": false

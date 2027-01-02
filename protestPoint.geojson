@@ -13253,10 +13253,61 @@
         "createdAt": "2026-12-07T19:46:11.321Z",
         "updatedAt": "2026-12-07T19:47:09.528Z"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 141682,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.984897843894174,
+          35.829445264754725
+        ]
+      },
+      "properties": {
+        "status": "active",
+        "name:fa": "اعتراضات و شعاردهی در جهانشهر",
+        "date": 1798844939,
+        "sources": "",
+        "geolocates": "",
+        "description": "همزمان با شنیده شدن صدای انفجارها، مردم شعار مرگ بر دیکتاتور سر دادند.",
+        "city": "کرج",
+        "province": "استان البرز",
+        "name:en": "Protests and slogan chanting in Jahanshahr",
+        "description:en": "Simultaneously with the sound of explosions being heard, people chanted slogans of death to the dictator.",
+        "city:en": "Karaj",
+        "province:en": "Alborz",
+        "name:ar": "احتجاجات وترديد هتافات في جَهانشَهر",
+        "description:ar": "بالتزامن مع سماع دوي الانفجارات، هتف المواطنون \"الموت للديكتاتور\".",
+        "city:ar": "كرج",
+        "province:ar": "ألبرز",
+        "name:he": "מחאה וקריאת סיסמאות בג'האנשהר",
+        "description:he": "במקביל לשמיעת קולות הפיצוצים, האנשים צעקו סיסמאות \"מוות לדיקטטור\".",
+        "city:he": "כרג'",
+        "province:he": "אלבורז",
+        "name:tr": "Cihandşehr'de protestolar ve sloganlar",
+        "description:tr": "Patlama seslerinin duyulmasıyla eş zamanlı olarak halk 'Diktatöre ölüm' sloganları attı.",
+        "city:tr": "Kereç",
+        "province:tr": "Elburz",
+        "name:ckb": "نیشانداندان و دروشموتنەوە لە جیهانشار",
+        "description:ckb": "هاوکات لەگەڵ بیستنی دەنگی تەقینەوەکان، خەڵک دروشمی مەرگ بۆ دیکتاتۆریان وتەوە.",
+        "city:ckb": "کەرەج",
+        "province:ckb": "ئەلبورز",
+        "id": "MTU6YTQ3MmU2N2ZiMjky",
+        "publicId": "MTU6YTQ3MmU2N2ZiMjky",
+        "sourceId": "a472e67fb292",
+        "layerId": 15,
+        "type": "event",
+        "urgency": null,
+        "verificationTag": "not-verified",
+        "expirationDate": null,
+        "createdAt": "2027-01-02T00:21:08.272Z",
+        "updatedAt": "2027-01-02T00:21:12.514Z"
+      }
     }
   ],
   "metadata": {
-    "total": 292,
+    "total": 293,
     "layerId": 15,
     "clustered": false,
     "simplified": false
